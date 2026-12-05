@@ -6,7 +6,7 @@ export function parseHash(hash) {
 }
 export function parseQuery(search) {
   const q = new URLSearchParams(search || '');
-  return { date: q.get('date') || '', time: q.get('time') || '', page: q.get('page') || '' };
+  return { date: q.get('date') || '', time: q.get('time') || '', page: q.get('page') || '', debug: q.get('debug') || '' };
 }
 export async function getJSON(url, { timeout = 10_000, signal } = {}) {
   const ctl = new AbortController();

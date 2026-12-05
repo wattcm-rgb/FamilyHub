@@ -41,6 +41,29 @@ function goTo(id) {
   const now = Date.now(); standby.touch(now); show(rot.go(i, now)); rot.pause(now);
 }
 document.addEventListener('click', (e) => { const t = e.target.closest('[data-go]'); if (t) goTo(t.dataset.go); });
+// Tap fallback that doesn't depend on a synthesised click (some touch drivers jitter and suppress it)
+let tapStart = null;
+const tapPoint = (e) => (e.changedTouches ? e.changedTouches[0] : e.touches?.[0]) || e;
+document.addEventListener('pointerdown', (e) => { tapStart = { x: e.clientX, y: e.clientY }; }, true);
+document.addEventListener('touchstart', (e) => { const t = tapPoint(e); tapStart = { x: t.clientX, y: t.clientY }; }, { capture: true, passive: true });
+function tapEnd(e) {
+  if (!tapStart) return; const t = tapPoint(e); const moved = Math.hypot(t.clientX - tapStart.x, t.clientY - tapStart.y); tapStart = null;
+  if (moved > 40) return;
+  const el = document.elementFromPoint(t.clientX, t.clientY)?.closest('[data-go]'); if (el) goTo(el.dataset.go);
+}
+document.addEventListener('pointerup', tapEnd, true);
+document.addEventListener('touchend', tapEnd, { capture: true, passive: true });
+
+// ?debug=1 shows the last touch events on screen (for diagnosing the tablet)
+if (q.debug) {
+  const box = document.createElement('div');
+  box.style.cssText = 'position:fixed;left:0;bottom:0;right:0;z-index:99;background:#000c;color:#0f0;font:16px monospace;padding:6px;white-space:pre-wrap';
+  document.body.appendChild(box); const log = [];
+  for (const n of ['pointerdown', 'pointerup', 'pointercancel', 'touchstart', 'touchend', 'touchcancel', 'click']) {
+    document.addEventListener(n, (e) => { const t = tapPoint(e); log.push(`${n}@${Math.round(t.clientX)},${Math.round(t.clientY)}${e.touches ? ' n=' + e.touches.length : ''}`); if (log.length > 8) log.shift(); box.textContent = log.join('\n'); }, true);
+  }
+}
+
 
 // Input: tap pauses, swipe moves
 const standby = new Standby();
