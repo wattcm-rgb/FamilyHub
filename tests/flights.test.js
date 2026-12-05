@@ -16,8 +16,8 @@ test('route progress', () => {
   assert.ok(haversineKm({ lat: 0, lon: 0 }, { lat: 0, lon: 1 }) > 110);
 });
 test('render', () => {
-  assert.match(renderFlight(null), /No aircraft/);
+  assert.match(renderFlight(null, { planes: [], count: 0, closest: null }, '12:00'), /Quiet skies/);
   const route = parseRoute({ response: { flightroute: { airline: { name: 'British Airways' }, origin: { iata_code: 'GLA', municipality: 'Glasgow', latitude: 55.87, longitude: -4.43 }, destination: { iata_code: 'LHR', municipality: 'London', latitude: 51.47, longitude: -0.45 } } } });
   const h = renderFlight({ ac: normalise({ hex: 'x', flight: 'BAW1', lat: 54, lon: -3, dst: 2, alt_baro: 20000, gs: 300, track: 180, baro_rate: 0 }), route, type: { manufacturer: 'Airbus', type: 'A320' } });
-  assert.match(h, /British Airways/); assert.match(h, /LHR/); assert.match(h, /Airbus A320/); assert.match(h, /f-bar/);
+  assert.match(h, /British Airways/); assert.match(h, /LHR/); assert.match(h, /Airbus A320/); assert.match(h, /of-track/); assert.match(h, /aircraft in range/);
 });
