@@ -16,7 +16,7 @@ export function renderChristmas(sleeps, entry, revealed) {
 }
 
 export default {
-  id: 'christmas', tab: 'Xmas', title: 'Christmas',
+  id: 'christmas', tab: 'Christmas', title: 'Christmas',
   create(ctx) {
     const el = document.createElement('section'); el.className = 'page';
     let data = null, revealed = false, key = '';

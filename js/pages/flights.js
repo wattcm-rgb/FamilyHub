@@ -30,7 +30,7 @@ export function renderFlight(f) {
 }
 
 export default {
-  id: 'flights', tab: 'Flights', title: 'Overhead',
+  id: 'flights', tab: 'Overhead', title: 'Overhead',
   create(ctx) {
     const el = document.createElement('section'); el.className = 'page';
     el.innerHTML = '<div class="empty">Scanning the sky…</div>';

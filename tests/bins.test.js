@@ -14,6 +14,15 @@ test('labels', () => {
 });
 test('render', () => {
   const h = renderBins({ collections: C, colours: { blue: '#00f' } }, '2026-12-09');
-  assert.match(h, /TOMORROW/); assert.match(h, /Blue bin/); assert.match(h, /Food waste/);
+  assert.match(h, /Tomorrow/); assert.match(h, /Paper/); assert.match(h, /Food Waste/); assert.match(h, /Put them out tonight/); assert.match(h, /General/);
   assert.match(renderBins({ collections: [] }, '2026-12-09'), /No upcoming/);
+});
+
+import { binName, joinNames, nightBefore, upcoming } from '../js/logic/binsSchedule.js';
+test('bin labels', () => {
+  assert.deepEqual(['grey', 'green', 'blue', 'orange', 'food'].map(binName), ['General', 'Garden', 'Paper', 'Other Recycling', 'Food Waste']);
+  assert.equal(joinNames(['blue', 'orange', 'food']), 'Paper, Other Recycling and Food Waste');
+  assert.equal(joinNames(['grey']), 'General');
+  assert.equal(nightBefore('2026-12-09'), 'Tuesday');
+  assert.deepEqual(upcoming(C, '2026-12-10', 4).map((c) => c.date), ['2026-12-20']);
 });
