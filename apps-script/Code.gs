@@ -70,6 +70,7 @@ function processInbox() {
   const bySender = senders.length ? ' OR (in:inbox from:(' + senders.join(' OR ') + '))' : '';
   const query = '(label:' + L.toCalendar + ' OR label:' + L.school + bySender + ') -label:' + L.added + ' -label:' + L.error;
   const threads = GmailApp.search(query, 0, CONFIG.maxThreadsPerRun);
+  Logger.log('Found ' + threads.length + ' thread(s) to process: ' + threads.map(t => '"' + t.getFirstMessageSubject() + '"').join(', '));
 
   threads.forEach(thread => {
     const labelNames = thread.getLabels().map(l => l.getName());
@@ -110,6 +111,8 @@ function extractEvents_(message, isSchool) {
     '{"title": string, "date": "YYYY-MM-DD", "start": "HH:MM" or null, "end": "HH:MM" or null,',
     ' "allDay": boolean, "person": one of the family names or null, "location": string or null, "notes": string or null}',
     'Rules:',
+    '- Be relaxed about formats: dates and times can be written any informal way ("Mon 7 Dec", "7/12", "Monday 7 December 2026", "9am-3pm", "09:00-15:00"). A list with one event per line is common: return one item per line.',
+    '- Person may appear before or after the title ("Alexa - P6 party" or "P6 party (Alexa)"). Put it in the person field, not the title.',
     '- Resolve relative dates ("next Friday", "tomorrow") against the date the email was received.',
     '- If no year is given, use the next occurrence on or after the received date.',
     '- No time given -> allDay true, start and end null.',
