@@ -12,9 +12,12 @@ export class Scheduler {
   isStale(now) { return !this.everSucceeded() || now - this.lastSuccess > this.interval * STALE_MULT; }
 }
 
+export const sources = [];
+
 /** Runs fetchFn for a source whenever due. Returns {tick, sched}. */
 export function makeSource({ id, interval, fetchFn, onData, onError, cache }) {
   const sched = new Scheduler(interval);
+  sched.id = id; sched.lastError = ''; sources.push(sched);
   let busy = false;
   if (cache) { const c = cache.load(id); if (c) onData?.(c.data, { cached: true, t: c.t }); }
   async function tick(now = Date.now()) {
@@ -22,8 +25,8 @@ export function makeSource({ id, interval, fetchFn, onData, onError, cache }) {
     busy = true; sched.noteAttempt(now);
     try {
       const data = await fetchFn();
-      sched.noteSuccess(Date.now()); cache?.save(id, data); onData?.(data, { cached: false, t: Date.now() });
-    } catch (e) { sched.noteFailure(); onError?.(e); }
+      sched.noteSuccess(Date.now()); sched.lastError = ''; cache?.save(id, data); onData?.(data, { cached: false, t: Date.now() });
+    } catch (e) { sched.noteFailure(); sched.lastError = (e && e.message) || String(e); onError?.(e); }
     finally { busy = false; }
   }
   return { id, tick, sched };

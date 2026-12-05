@@ -3,6 +3,7 @@ import { parseHash, parseQuery } from './core/api.js';
 import { Rotation } from './core/rotation.js';
 import { Standby } from './core/standby.js';
 import * as cache from './core/cache.js';
+import { sources } from './core/scheduler.js';
 import { ui } from './ui/icons.js';
 import { renderNight } from './ui/night.js';
 import { openAddEvent } from './ui/addEventSheet.js';
@@ -107,11 +108,12 @@ function drawStatus() {
   st.classList.toggle('stale', anyStale);
   if (p.def.id === 'home') {
     const mins = Math.max(0, Math.round((now - ls) / 60000));
-    const late = staleNames.join(', ');
-    const text = anyStale ? (navigator.onLine ? `${late} not updating · last sync ${clock.hhmm(new Date(ls || now))}` : `Offline · last update ${clock.hhmm(new Date(ls || now))}`) : (!ls ? 'Connecting…' : mins < 1 ? 'Synced just now' : `Synced ${mins} min ago`);
+    const bad = sources.filter(x => x.lastError).map(x => `${x.id}: ${x.lastError}`).join(' · ');
+    const late = bad || staleNames.join(', ');
+    const text = anyStale ? `${late || 'Not updating'} · last sync ${clock.hhmm(new Date(ls || now))}` : (!ls ? 'Connecting…' : mins < 1 ? 'Synced just now' : `Synced ${mins} min ago`);
     st.innerHTML = `<span class="dot"></span><span>${text}</span>`;
   } else {
-    st.innerHTML = `<span class="clk">${clock.hhmm(d)}</span><span style="color:${anyStale || !navigator.onLine ? 'var(--stale)' : 'var(--text-3)'}">${ui('wifi', 20)}</span>`;
+    st.innerHTML = `<span class="clk">${clock.hhmm(d)}</span><span style="color:${anyStale ? 'var(--stale)' : 'var(--text-3)'}">${ui('wifi', 20)}</span>`;
   }
 }
 let nightShown = false;
@@ -127,7 +129,7 @@ function tick() {
   const n = rot.tick(now); if (n !== null) show(n);
   const names = [];
   for (const p of pages) { p.inst.tick(now); if (p.inst.isStale()) names.push(p.def.tab || p.def.title); }
-  staleNames = names; anyStale = names.length > 0;
+  staleNames = names; anyStale = names.length > 0 || sources.some(x => x.lastError);
   drawStatus();
 }
 $('night').addEventListener('pointerup', () => standby.touch(Date.now()));
