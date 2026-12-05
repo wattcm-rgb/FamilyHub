@@ -100,14 +100,15 @@ stage.addEventListener('touchend', (e) => { const t = e.changedTouches[0]; endSw
 function lastSync() {
   let t = 0; for (const k of ['weather', 'bins', 'calendar']) t = Math.max(t, cache.load(k)?.t || 0); return t;
 }
-var anyStale = false;
+var anyStale = false, staleNames = [];
 function drawStatus() {
   const st = $('status'), p = pages[current]; if (!p) return;
   const now = Date.now(), d = clock.now(), ls = lastSync();
   st.classList.toggle('stale', anyStale);
   if (p.def.id === 'home') {
     const mins = Math.max(0, Math.round((now - ls) / 60000));
-    const text = anyStale ? `Offline · last update ${clock.hhmm(new Date(ls || now))}` : (!ls ? 'Connecting…' : mins < 1 ? 'Synced just now' : `Synced ${mins} min ago`);
+    const late = staleNames.join(', ');
+    const text = anyStale ? (navigator.onLine ? `${late} not updating · last sync ${clock.hhmm(new Date(ls || now))}` : `Offline · last update ${clock.hhmm(new Date(ls || now))}`) : (!ls ? 'Connecting…' : mins < 1 ? 'Synced just now' : `Synced ${mins} min ago`);
     st.innerHTML = `<span class="dot"></span><span>${text}</span>`;
   } else {
     st.innerHTML = `<span class="clk">${clock.hhmm(d)}</span><span style="color:${anyStale || !navigator.onLine ? 'var(--stale)' : 'var(--text-3)'}">${ui('wifi', 20)}</span>`;
@@ -124,9 +125,9 @@ function tick() {
   nt.hidden = !dim; nightShown = dim;
   document.documentElement.classList.toggle('is-night', dim);
   const n = rot.tick(now); if (n !== null) show(n);
-  let stale = false;
-  for (const p of pages) { p.inst.tick(now); if (p.inst.isStale()) stale = true; }
-  anyStale = stale;
+  const names = [];
+  for (const p of pages) { p.inst.tick(now); if (p.inst.isStale()) names.push(p.def.tab || p.def.title); }
+  staleNames = names; anyStale = names.length > 0;
   drawStatus();
 }
 $('night').addEventListener('pointerup', () => standby.touch(Date.now()));
