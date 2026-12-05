@@ -6,6 +6,7 @@ import * as cache from './core/cache.js';
 import { ui } from './ui/icons.js';
 import { renderNight } from './ui/night.js';
 import { openAddEvent } from './ui/addEventSheet.js';
+var anyStale = false, staleNames = [];
 
 const cfg = parseHash(location.hash);
 const q = parseQuery(location.search);
@@ -100,7 +101,6 @@ stage.addEventListener('touchend', (e) => { const t = e.changedTouches[0]; endSw
 function lastSync() {
   let t = 0; for (const k of ['weather', 'bins', 'calendar']) t = Math.max(t, cache.load(k)?.t || 0); return t;
 }
-var anyStale = false, staleNames = [];
 function drawStatus() {
   const st = $('status'), p = pages[current]; if (!p) return;
   const now = Date.now(), d = clock.now(), ls = lastSync();
