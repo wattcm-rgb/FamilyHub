@@ -79,9 +79,8 @@ function processInbox() {
 
     try {
       // Latest message in the thread that the hub didn't send itself (its own summary replies land in the same thread)
-      const me = Session.getEffectiveUser().getEmail().toLowerCase();
       const msgs = thread.getMessages();
-      const fromOthers = msgs.filter(m => m.getFrom().toLowerCase().indexOf(me) === -1);
+      const fromOthers = msgs.filter(m => (m.getPlainBody() || '').indexOf('- Family Hub') === -1);
       const message = (fromOthers.length ? fromOthers : msgs).pop();
       const events = extractEvents_(message, isSchool);
       const created = events.map(e => createEventIfNew_(calendarName, e, message)).filter(Boolean);
