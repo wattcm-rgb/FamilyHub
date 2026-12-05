@@ -37,7 +37,7 @@ export function renderMonth(events, todayISO, state = {}) {
     const cls = ['cal-cell', iso.slice(0, 7) !== cur ? 'other' : '', iso === todayISO ? 'today' : '', iso === sel ? 'sel' : ''].join(' ');
     return `<div class="${cls}" data-day="${iso}"><div class="dn"><b>${+iso.slice(8)}</b></div>${pills}${more}</div>`;
   }).join('')).join('');
-  return `<div class="cal-grid" style="grid-template-rows:26px repeat(${weeks.length},${weeks.length > 5 ? 92 : 104}px)">${head}${cells}</div>`;
+  return `<div class="cal-grid${weeks.length > 5 ? ' tight' : ''}" style="grid-template-rows:26px repeat(${weeks.length},${weeks.length > 5 ? 92 : 104}px)">${head}${cells}</div>`;
 }
 
 export function renderSuggested(suggested, idx = 0) {
