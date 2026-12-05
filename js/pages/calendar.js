@@ -28,7 +28,7 @@ export function renderSuggested(suggested) {
 }
 
 export default {
-  id: 'calendar', title: 'Calendar',
+  id: 'calendar', tab: 'Calendar', title: 'Calendar',
   create(ctx) {
     const el = document.createElement('section'); el.className = 'page';
     let data = null, open = false;

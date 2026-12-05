@@ -26,7 +26,7 @@ export function renderBins(data, todayISO) {
 }
 
 export default {
-  id: 'bins',
+  id: 'bins', tab: 'Bins',
   title: 'Bins',
   create(ctx) {
     const el = document.createElement('section');

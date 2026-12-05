@@ -31,7 +31,7 @@ export function renderWeather(d, clock) {
 }
 
 export default {
-  id: 'weather', title: 'Weather',
+  id: 'weather', tab: 'Weather', title: 'Weather',
   create(ctx) {
     const el = document.createElement('section'); el.className = 'page';
     el.innerHTML = '<div class="empty">Loading…</div>';

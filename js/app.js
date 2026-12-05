@@ -20,7 +20,7 @@ function inSeason() {
 }
 pages = pages.filter((p) => p.def.id !== 'christmas' || inSeason() || q.page === 'christmas');
 for (const p of pages) stage.appendChild(p.inst.el);
-$('dots').innerHTML = pages.map(() => '<i></i>').join('');
+$('dots').innerHTML = pages.map((p, i) => `<button data-go="${p.def.id}" data-i="${i}">${p.def.tab || p.def.title}</button>`).join('');
 
 const rot = new Rotation({ count: pages.length });
 let current = -1;
@@ -34,6 +34,13 @@ function show(i) {
 }
 const startIdx = Math.max(0, pages.findIndex((p) => p.def.id === q.page));
 rot.index = startIdx; rot.start(Date.now()); show(startIdx);
+
+// Tap any [data-go="pageId"] (tabs, home tiles) to jump to that page
+function goTo(id) {
+  const i = pages.findIndex((p) => p.def.id === id); if (i < 0) return;
+  const now = Date.now(); standby.touch(now); show(rot.go(i, now)); rot.pause(now);
+}
+document.addEventListener('click', (e) => { const t = e.target.closest('[data-go]'); if (t) goTo(t.dataset.go); });
 
 // Input: tap pauses, swipe moves
 const standby = new Standby();
