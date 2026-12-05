@@ -15,23 +15,42 @@ const mins = (hm) => (hm ? +hm.slice(0, 2) * 60 + +hm.slice(3, 5) : null);
 
 function inLabel(diff) { return diff <= 0 ? 'NOW' : diff < 60 ? `IN ${diff} MIN` : `IN ${Math.floor(diff / 60)}H`; }
 
+const dow = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }); };
+const dowShort = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', timeZone: 'UTC' }); };
+
+/** Upcoming events for the next 7 days (today included); runs of the same all-day event on consecutive days merge into one row. */
+export function weekItems(events, t, nowMin) {
+  const by = eventsByDay(events);
+  const items = [];
+  for (let i = 0; i < 7; i++) {
+    const iso = addDaysISO(t.iso, i);
+    for (const e of by[iso] || []) {
+      if (i === 0 && !e.allDay && e.end && e.end.slice(0, 10) === iso && mins(e.end.slice(11, 16)) <= nowMin) continue;
+      const prev = items.find((x) => x.allDay && e.allDay && x.person === e.person && x.title === e.title && addDaysISO(x.last, 1) === iso);
+      if (prev) { prev.last = iso; continue; }
+      items.push({ ...e, first: iso, last: iso });
+    }
+  }
+  return items;
+}
+
 function agendaBlock(t, nowMin, calendar) {
   if (!calendar) return '<div class="h-none">Calendar not connected yet</div>';
   const events = (calendar.events || []).filter((e) => e.cal !== 'suggested');
   const review = (calendar.events || []).filter((e) => e.cal === 'suggested').length;
-  const by = eventsByDay(events);
-  const today = (by[t.iso] || []).filter((e) => e.allDay || !e.end || e.end.slice(0, 10) !== t.iso || mins(e.end.slice(11, 16)) > nowMin);
-  const nextIdx = today.findIndex((e) => !e.allDay && e.time && mins(e.time) >= nowMin);
-  const shown = today.slice(0, 3);
-  const rows = shown.map((e, i) => {
+  const items = weekItems(events, t, nowMin);
+  const nextIdx = items.findIndex((e) => e.first === t.iso && !e.allDay && e.time && mins(e.time) >= nowMin);
+  const MAX = 4;
+  const rows = items.slice(0, MAX).map((e, i) => {
     const c = personColour(e.person), isNext = i === nextIdx;
-    const when = e.allDay ? 'All day' : `${e.time}${e.end && e.end.slice(0, 10) === t.iso ? ' – ' + e.end.slice(11, 16) : ''}`;
+    const day = e.first === t.iso ? 'Today' : e.first === addDaysISO(t.iso, 1) ? 'Tomorrow' : dow(e.first);
+    const span = e.last !== e.first ? `${dowShort(e.first)} – ${dowShort(e.last)}` : day;
+    const when = e.allDay ? span : `${day} · ${e.time}${e.end && e.end.slice(0, 10) === e.first ? ' – ' + e.end.slice(11, 16) : ''}`;
     return `<div class="ag-row${isNext ? ' next' : ''}" style="${isNext ? `background:${tint(c, 0.12)}` : ''}"><div class="av" style="background:${tint(c, 0.22)};color:${c}">${esc((e.person || 'F')[0])}</div><div class="ag-t"><b>${esc(e.title)}</b><span>${when}${e.location ? ' · ' + esc(e.location) : ''}</span></div>${isNext ? `<div class="ag-in" style="color:${c}">${inLabel(mins(e.time) - nowMin)}</div>` : ''}</div>`;
-  }).join('') || '<div class="h-none">Nothing on today</div>';
-  const more = today.length > 3 ? `<div class="ag-more">+${today.length - 3} more</div>` : '';
-  const tmrw = (by[addDaysISO(t.iso, 1)] || []).slice(0, 2).map((e) => `<div class="ag-dot"><i style="background:${personColour(e.person)}"></i><span>${e.allDay ? 'All day' : e.time}</span><b>${esc(e.title)}</b></div>`).join('');
-  const sub = `${today.length} event${today.length === 1 ? '' : 's'}${review ? ` · ${review} to review` : ''}`;
-  return `<div class="ag-head"><div class="ag-title">Today</div><div class="ag-sub">${sub}</div><button class="add-btn" data-add aria-label="Add event">${ui('plus', 24)}</button></div><div class="ag-rows">${rows}${more}</div>${tmrw ? `<div class="label ag-tl">Tomorrow</div><div class="ag-tmrw">${tmrw}</div>` : ''}`;
+  }).join('') || '<div class="h-none">Nothing planned this week</div>';
+  const more = items.length > MAX ? `<div class="ag-more">+${items.length - MAX} more this week</div>` : '';
+  const sub = `${items.length} event${items.length === 1 ? '' : 's'}${review ? ` · ${review} to review` : ''}`;
+  return `<div class="ag-head"><div class="ag-title">This week</div><div class="ag-sub">${sub}</div><button class="add-btn" data-add aria-label="Add event">${ui('plus', 24)}</button></div><div class="ag-rows">${rows}${more}</div>`;
 }
 
 function binsBlock(t, bins) {

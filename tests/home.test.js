@@ -22,3 +22,12 @@ test('home countdown: Christmas in season, next birthday outside, birthday today
   assert.match(renderHome({ clock, weather: null, bins: null, calendar: { events: [], birthdays: [{ name: 'A', md: '12-31' }, { name: 'B', md: '12-31' }] } }), /A &amp; B’s birthdays/);
   clock.setOverride('');
 });
+
+import { weekItems } from '../js/pages/home.js';
+test('week view merges runs of the same all-day event and skips ended ones', () => {
+  const day = (i, d) => ({ id: String(i), cal: 'family', title: 'Scarborough', person: 'Family', allDay: true, start: d, end: d });
+  const evs = [day(1, '2026-12-22'), day(2, '2026-12-23'), day(3, '2026-12-24'), { id: '9', cal: 'family', title: 'Old', person: 'Lily', allDay: false, start: '2026-12-21T09:00', end: '2026-12-21T10:00' }, { id: '8', cal: 'family', title: 'Later', person: 'Lily', allDay: false, start: '2026-12-21T17:00', end: '2026-12-21T18:00' }];
+  const items = weekItems(evs, { iso: '2026-12-21' }, 12 * 60);
+  assert.deepEqual(items.map((e) => e.title), ['Later', 'Scarborough']);
+  assert.equal(items[1].first, '2026-12-22'); assert.equal(items[1].last, '2026-12-24');
+});
