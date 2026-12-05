@@ -26,7 +26,7 @@ export default {
       const s = sleepsUntil(ctx.clock.today().iso);
       el.innerHTML = renderChristmas(s, entryFor(s, data), revealed);
     }
-    el.addEventListener('pointerup', () => { revealed = true; draw(); });
+    el.addEventListener('click', () => { revealed = true; draw(); });
     return {
       el, onShow() { revealed = false; draw(); }, onHide() { revealed = false; },
       tick() { const k = ctx.clock.today().iso; if (k !== key) { key = k; revealed = false; draw(); } },

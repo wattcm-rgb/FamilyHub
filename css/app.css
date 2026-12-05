@@ -11,7 +11,7 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--f
 .stale{width:12px;height:12px;border-radius:50%;background:var(--warn)}
 .wifi{width:22px;height:16px;background:var(--good);-webkit-mask:radial-gradient(circle at 50% 100%,#000 0 2px,transparent 3px),radial-gradient(circle at 50% 100%,transparent 0 6px,#000 7px 9px,transparent 10px),radial-gradient(circle at 50% 100%,transparent 0 11px,#000 12px 14px,transparent 15px);mask:radial-gradient(circle at 50% 100%,#000 0 2px,transparent 3px),radial-gradient(circle at 50% 100%,transparent 0 6px,#000 7px 9px,transparent 10px),radial-gradient(circle at 50% 100%,transparent 0 11px,#000 12px 14px,transparent 15px)}
 .wifi.off{background:var(--bad)}
-#stage{position:relative;flex:1;overflow:hidden}
+#stage{position:relative;flex:1;overflow:hidden;touch-action:pan-y}
 .page{position:absolute;inset:0;padding:var(--pad);opacity:0;pointer-events:none;transition:opacity var(--fade)}
 .page.active{opacity:1;pointer-events:auto}
 .empty{display:flex;height:100%;align-items:center;justify-content:center;font-size:32px;color:var(--dim)}

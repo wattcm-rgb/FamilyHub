@@ -37,14 +37,21 @@ rot.index = startIdx; rot.start(Date.now()); show(startIdx);
 
 // Input: tap pauses, swipe moves
 const standby = new Standby();
-let x0 = null;
-stage.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
-stage.addEventListener('pointerup', (e) => {
+let x0 = null, y0 = null, t0 = 0;
+function endSwipe(x, y) {
+  if (x0 === null) return;
   const now = Date.now(); standby.touch(now);
-  const dx = e.clientX - (x0 ?? e.clientX);
-  if (Math.abs(dx) > 60) { show(rot.go(rot.index + (dx < 0 ? 1 : -1), now)); rot.pause(now); }
+  const dx = x - x0, dy = y - y0; x0 = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.2) { show(rot.go(rot.index + (dx < 0 ? 1 : -1), now)); rot.pause(now); }
   else rot.pause(now);
-});
+}
+// Pointer events with touch-action:pan-y (see CSS) so horizontal swipes reach us instead of the browser.
+stage.addEventListener('pointerdown', (e) => { x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); });
+stage.addEventListener('pointerup', (e) => endSwipe(e.clientX, e.clientY));
+stage.addEventListener('pointercancel', () => { x0 = null; });
+// Fallback for WebViews without pointer events on touch
+stage.addEventListener('touchstart', (e) => { if (x0 === null) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; } }, { passive: true });
+stage.addEventListener('touchend', (e) => { const t = e.changedTouches[0]; endSwipe(t.clientX, t.clientY); }, { passive: true });
 
 function tick() {
   const now = Date.now();
