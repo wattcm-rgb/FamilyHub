@@ -118,8 +118,13 @@ function extractEvents_(message, isSchool) {
 
   const user = 'Received: ' + received + '\nFrom: ' + message.getFrom() + '\nSubject: ' + message.getSubject() + '\n\n' + body;
   const text = callClaude_(system, user);
-  const json = text.slice(text.indexOf('['), text.lastIndexOf(']') + 1);
+  let json = text.slice(text.indexOf('['), text.lastIndexOf(']') + 1);
+  if (!json && text.indexOf('[') !== -1) {
+    // Reply was cut off mid-list: keep every complete item before the break.
+    json = text.slice(text.indexOf('['), text.lastIndexOf('}') + 1) + ']';
+  }
   const events = JSON.parse(json || '[]');
+  Logger.log('Claude returned ' + events.length + ' item(s)');
   return events.filter(e => e && e.title && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
 }
 
@@ -131,7 +136,7 @@ function callClaude_(system, user) {
     headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01' },
     payload: JSON.stringify({
       model: CONFIG.model,
-      max_tokens: 2000,
+      max_tokens: 8000,
       system: system,
       messages: [{ role: 'user', content: user }],
     }),
