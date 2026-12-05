@@ -142,7 +142,7 @@ in-memory). Mon-first grid, 5–6 rows × 92px. Today: red #FF453A filled circle
 number + subtle cell highlight. Event pills 20px (person colour at 22% + dot); suggested =
 dashed border in the person's colour. Multi-day all-day events as continuous bars (rounded only
 at start/end and week edges; label on the first cell of each week). Max 2 pills, then "+N".
-Right 330px: "New event" white pill button (disabled, title "Coming soon"); selected-day card
+Right 330px: "New event" white pill button (opens the add-event sheet, §4b); selected-day card
 (default today; tap a day to select) with 4px colour-rule rows; review card for suggested events
 from school email, one at a time ("1 of N"), pink tint, Dismiss / Add to calendar
 (existing approve/decline POST).
@@ -160,6 +160,31 @@ cracker" that reveals the punchline (scale/opacity 250ms). 25th "Merry Christmas
 Pure black. Clock 240px / 200 #6B4A26; date + temperature line #4A3A2A; tomorrow's first event
 with bell icon #5A4630; footer "TAP TO WAKE · SCREEN DIMS UNTIL 06:30" #3A3A3C.
 Replaces the current #standby overlay.
+
+## 4b. Add event from the tablet (replaces the disabled "New event" button)
+
+Enable the Calendar page's "New event" button; also show a round "+" button on Home's agenda card.
+Opens a full-screen sheet (same card style, slides up 250ms, dims the page behind):
+- **Who** (required): six large chips in the person colours, Chris, Heather, Lily, Alexa,
+  Violet and Family; single choice, Family selected by default. The sheet's accent colour
+  follows the chosen person.
+- **What**: text field (title, max 60 chars), autofocus.
+- **When**: date picker as a horizontal strip of the next 14 days ("Today", "Tomorrow",
+  then "Mon 8"...) plus a "Pick date" native `<input type="date">`; an All day toggle (default
+  on); when off, start time chips in 15-min steps via native `<input type="time">` and a
+  duration choice (30 min, 1 h, 2 h, custom end).
+- **Where** (optional) text field.
+- Save (person colour, 52px) and Cancel. Touch targets at least 52px for the fridge.
+- Saving: POST text/plain `{ key, action: "create", event: { person, title, date, start|null,
+  end|null, allDay, location } }`. Apps Script `doPost` gains `create`: writes to the Family
+  calendar with title `"<Person> - <title>"` (Family events keep "Family - " so colour parsing
+  works), reusing `createEventIfNew_`. Returns `{ ok, id }`. On success, close the sheet, show a
+  2s toast "Added to the calendar" and refresh the calendar source; on failure keep the sheet
+  open with an inline error and a Retry button.
+- Colour coding everywhere comes from the person prefix in the title (existing `splitPerson_`),
+  so events added from the tablet, by email or by hand in Google Calendar all colour the same way.
+- Tests: payload builder and validation (title required, end after start).
+- Remind Chris to re-paste Code.gs and redeploy a new version afterwards (same as for birthdays).
 
 ## 5. Birthdays (private: NEVER in this public repo)
 
