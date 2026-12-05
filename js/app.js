@@ -2,13 +2,23 @@ import * as clock from './core/clock.js';
 import { parseHash, parseQuery } from './core/api.js';
 import { Rotation } from './core/rotation.js';
 import { Standby } from './core/standby.js';
+import * as cache from './core/cache.js';
+import { ui } from './ui/icons.js';
+import { renderNight } from './ui/night.js';
 
 const cfg = parseHash(location.hash);
 const q = parseQuery(location.search);
 clock.setOverride(q.date, q.time);
 
-const ORDER = ['home', 'bins', 'weather', 'flights', 'christmas', 'calendar'];
-const ctx = { cfg, q, clock };
+const ORDER = ['home', 'calendar', 'weather', 'bins', 'flights', 'christmas'];
+const DOCK_ICON = { home: 'home', calendar: 'calendar', weather: 'weather', bins: 'bins', flights: 'plane', christmas: 'tree' };
+const app = document.getElementById('app');
+let toastTimer = 0;
+function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2000); }
+const ctx = { cfg, q, clock, toast, sheetRoot: document.getElementById('sheet-root') };
+// The UI is laid out at 1280x800 and scaled to fit whatever the WebView reports
+function fit() { const s = Math.min(innerWidth / 1280, innerHeight / 800); app.style.transform = `translate(${(innerWidth - 1280 * s) / 2}px,${(innerHeight - 800 * s) / 2}px) scale(${s})`; }
+addEventListener('resize', fit); fit();
 const $ = (id) => document.getElementById(id);
 const stage = $('stage');
 
@@ -20,7 +30,7 @@ function inSeason() {
 }
 pages = pages.filter((p) => p.def.id !== 'christmas' || inSeason() || q.page === 'christmas');
 for (const p of pages) stage.appendChild(p.inst.el);
-$('dots').innerHTML = pages.map((p, i) => `<button data-go="${p.def.id}" data-i="${i}">${p.def.tab || p.def.title}</button>`).join('');
+$('dock').innerHTML = pages.map((p, i) => `<button data-go="${p.def.id}" data-i="${i}">${ui(DOCK_ICON[p.def.id], 20)}<span>${p.def.tab || p.def.title}</span></button>`).join('');
 
 const rot = new Rotation({ count: pages.length });
 let current = -1;
@@ -29,8 +39,8 @@ function show(i) {
   current = i;
   const p = pages[i];
   p.inst.el.classList.add('active'); p.inst.onShow();
-  $('title').textContent = p.def.title;
-  [...$('dots').children].forEach((d, k) => d.classList.toggle('on', k === i));
+  [...$('dock').children].forEach((d, k) => d.classList.toggle('on', k === i));
+  drawStatus();
 }
 const startIdx = Math.max(0, pages.findIndex((p) => p.def.id === q.page));
 rot.index = startIdx; rot.start(Date.now()); show(startIdx);
@@ -83,19 +93,39 @@ stage.addEventListener('pointercancel', () => { x0 = null; });
 stage.addEventListener('touchstart', (e) => { if (x0 === null) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; } }, { passive: true });
 stage.addEventListener('touchend', (e) => { const t = e.changedTouches[0]; endSwipe(t.clientX, t.clientY); }, { passive: true });
 
+function lastSync() {
+  let t = 0; for (const k of ['weather', 'bins', 'calendar']) t = Math.max(t, cache.load(k)?.t || 0); return t;
+}
+var anyStale = false;
+function drawStatus() {
+  const st = $('status'), p = pages[current]; if (!p) return;
+  const now = Date.now(), d = clock.now(), ls = lastSync();
+  st.classList.toggle('stale', anyStale);
+  if (p.def.id === 'home') {
+    const mins = Math.max(0, Math.round((now - ls) / 60000));
+    const text = anyStale ? `Offline · last update ${clock.hhmm(new Date(ls || now))}` : (!ls ? 'Connecting…' : mins < 1 ? 'Synced just now' : `Synced ${mins} min ago`);
+    st.innerHTML = `<span class="dot"></span><span>${text}</span>`;
+  } else {
+    st.innerHTML = `<span class="clk">${clock.hhmm(d)}</span><span style="color:${anyStale || !navigator.onLine ? 'var(--stale)' : 'var(--text-3)'}">${ui('wifi', 20)}</span>`;
+  }
+}
+let nightShown = false;
 function tick() {
   const now = Date.now();
   const d = clock.now();
-  $('clock').textContent = clock.hhmm(d);
-  $('standby-clock').textContent = clock.hhmm(d);
   const dim = standby.shouldDim({ night: clock.isNight(d), now });
-  $('standby').hidden = !dim;
+  const nt = $('night');
+  if (dim) { nt.innerHTML = renderNight(clock, clock.hhmm(d)); }
+  nt.hidden = !dim; nightShown = dim;
+  document.documentElement.classList.toggle('is-night', dim);
   const n = rot.tick(now); if (n !== null) show(n);
   let stale = false;
   for (const p of pages) { p.inst.tick(now); if (p.inst.isStale()) stale = true; }
-  $('stale').hidden = !stale;
-  $('wifi').classList.toggle('off', !navigator.onLine);
+  anyStale = stale;
+  drawStatus();
 }
+$('night').addEventListener('pointerup', () => standby.touch(Date.now()));
+$('night').addEventListener('touchend', () => standby.touch(Date.now()), { passive: true });
 setInterval(tick, 1000); tick();
 
 // Daily 03:00 self-reload to pick up deployed updates

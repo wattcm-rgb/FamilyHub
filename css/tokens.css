@@ -1,9 +1,16 @@
+@font-face{font-family:Inter;font-weight:200;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-200.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:300;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-300.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-400.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-500.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-600.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-700.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-800.woff2) format('woff2')}
 :root{
-  --bg:#14110F; --surface:#1E1A17; --surface2:#28231F; --text:#F4EFE9; --dim:#9B928A; --line:#3A332D;
-  --accent:#F5C542; --good:#4ADE80; --warn:#F5A524; --bad:#FF5A4A;
-  --chris:#3B82F6; --heather:#14B8A6; --lily:#A855F7; --alexa:#EC4899; --violet:#F97316; --family:#F5C542;
-  --bin-grey:#6B6B6B; --bin-blue:#1E5FBF; --bin-orange:#E8730C; --bin-food:#8B5A2B; --bin-green:#2E8B3D;
+  --bg:#08080A; --text:#F5F5F7; --text-2:#AEAEB2; --text-3:#8E8E93; --text-4:#636366;
+  --card-bg:rgba(255,255,255,.045); --card-line:rgba(255,255,255,.07);
+  --radius-card:28px; --radius-sm:22px;
+  --accent:#FFC46B; --rain:#64B5FF; --live:#30D158; --stale:#FF9F0A; --today:#FF453A;
+  --chris:#0A84FF; --heather:#40C8E0; --lily:#BF5AF2; --alexa:#FF375F; --violet:#FF9F0A; --family:#FFD60A;
   --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
-  --pad:28px; --header-h:64px; --fade:300ms;
+  --fade:300ms;
 }
