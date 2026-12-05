@@ -64,7 +64,11 @@ function setup() {
 
 function processInbox() {
   const L = CONFIG.labels;
-  const query = '(label:' + L.toCalendar + ' OR label:' + L.school + ') -label:' + L.added + ' -label:' + L.error;
+  // Labelled threads, plus anything in the inbox from a trusted family address (Script Property FAMILY_SENDERS,
+  // comma-separated, kept out of the public repo). No Gmail filter needed for the second kind.
+  const senders = (PropertiesService.getScriptProperties().getProperty('FAMILY_SENDERS') || '').split(',').map(s => s.trim()).filter(Boolean);
+  const bySender = senders.length ? ' OR (in:inbox from:(' + senders.join(' OR ') + '))' : '';
+  const query = '(label:' + L.toCalendar + ' OR label:' + L.school + bySender + ') -label:' + L.added + ' -label:' + L.error;
   const threads = GmailApp.search(query, 0, CONFIG.maxThreadsPerRun);
 
   threads.forEach(thread => {
