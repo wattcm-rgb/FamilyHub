@@ -64,3 +64,12 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--f
 .sug-row{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--line)}.sug-row .dot{width:14px;height:14px;border-radius:50%}
 .sug-t{flex:1}.sug-t b{display:block;font-size:26px}.sug-t span{font-size:20px;color:var(--dim)}
 .sug-panel button,.sug-row button{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 22px;font-size:22px;font-family:var(--font)}.sug-row .ok{background:var(--good);color:#06210f;border:0;font-weight:700}
+.h-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;height:100%}
+.h-clock{font-family:var(--mono);font-size:120px;font-weight:500;line-height:1}.h-date{font-size:34px;color:var(--dim);margin:6px 0 28px}
+.h-wx{display:flex;align-items:center;gap:20px}.h-wx .wicon{width:110px;height:110px}.h-wx b{font-size:76px;display:block;line-height:1}.h-wx span{font-size:26px;color:var(--dim)}
+.h-adv{font-size:38px;font-weight:700;color:var(--accent);margin:12px 0 28px}
+.h-bins{display:flex;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px 22px}.h-bins.soon{border-color:var(--accent)}
+.h-bin-icons{display:flex;gap:6px}.h-bin-icons .bin{width:44px;height:58px}.h-bins b{font-size:30px;display:block}.h-bins span{font-size:22px;color:var(--dim)}
+.h-day{margin-bottom:26px}.h-dayname{font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.h-ev{display:flex;gap:16px;align-items:center;font-size:28px;padding:8px 14px;margin-bottom:6px;border-left:6px solid var(--c);background:color-mix(in srgb,var(--c) 18%,transparent);border-radius:8px}
+.h-t{font-family:var(--mono);font-size:22px;color:var(--dim);min-width:84px}.h-ev em{margin-left:auto;font-style:normal;color:var(--accent)}.h-none{font-size:26px;color:var(--dim)}.h-dim{font-size:26px;color:var(--dim)}
