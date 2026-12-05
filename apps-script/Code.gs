@@ -155,18 +155,19 @@ function createEventIfNew_(calendarName, e, message) {
 
   const description = [
     e.notes || '',
-    'Added from email: "' + message.getSubject() + '" (' + message.getFrom() + ')',
+    message ? 'Added from email: "' + message.getSubject() + '" (' + message.getFrom() + ')' : 'Added from the Family Hub',
   ].filter(Boolean).join('\n\n');
   const options = { description: description, location: e.location || '' };
 
+  let created;
   if (e.allDay || !e.start) {
-    cal.createAllDayEvent(title, day, options);
+    created = cal.createAllDayEvent(title, day, options);
   } else {
     const start = parseDate_(e.date, e.start);
     const end = e.end ? parseDate_(e.date, e.end) : new Date(start.getTime() + CONFIG.defaultEventMinutes * 60000);
-    cal.createEvent(title, start, end, options);
+    created = cal.createEvent(title, start, end, options);
   }
-  return { title: title, when: describeWhen_(e) };
+  return { title: title, when: describeWhen_(e), id: created.getId() };
 }
 
 function parseDate_(ymd, hm) {
@@ -235,6 +236,7 @@ function doPost(e) {
   try {
     if (body.action === 'approve') return json_(approve_(body.id));
     if (body.action === 'decline') return json_(decline_(body.id));
+    if (body.action === 'create') return json_(createFromHub_(body.event));
     return json_({ error: 'unknown action' });
   } catch (err) { return json_({ error: String(err) }); }
 }
@@ -274,7 +276,35 @@ function calendarPayload_() {
       });
     });
   });
-  return { updated: new Date().toISOString(), events: out };
+  return { updated: new Date().toISOString(), events: out, birthdays: birthdays_() };
+}
+
+/** Birthdays live only in the BIRTHDAYS script property: "Name:MM-DD,Name:MM-DD" (never in the public repo). */
+function birthdays_() {
+  const raw = PropertiesService.getScriptProperties().getProperty('BIRTHDAYS') || '';
+  return raw.split(',').map(s => s.trim()).filter(Boolean).map(s => {
+    const m = /^(.+):(\d{2}-\d{2})$/.exec(s);
+    return m ? { name: m[1].trim(), md: m[2] } : null;
+  }).filter(Boolean);
+}
+
+/** Add an event typed in on the tablet. Written to the Family calendar as "<Person> - <title>". */
+function createFromHub_(ev) {
+  if (!ev || typeof ev !== 'object') throw new Error('missing event');
+  const title = String(ev.title || '').trim().slice(0, 60);
+  if (!title) throw new Error('title required');
+  const person = CONFIG.people.concat(['Family']).indexOf(ev.person) !== -1 ? ev.person : 'Family';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ev.date || ''))) throw new Error('bad date');
+  const allDay = !!ev.allDay || !ev.start;
+  if (!allDay && !/^\d{2}:\d{2}$/.test(ev.start)) throw new Error('bad start time');
+  if (!allDay && ev.end && !/^\d{2}:\d{2}$/.test(ev.end)) throw new Error('bad end time');
+  if (!allDay && ev.end && ev.end <= ev.start) throw new Error('end must be after start');
+  const r = createEventIfNew_(CONFIG.familyCalendar, {
+    person: person, title: title, date: ev.date, allDay: allDay,
+    start: allDay ? null : ev.start, end: allDay ? null : (ev.end || null),
+    location: String(ev.location || '').slice(0, 120),
+  }, null);
+  return r ? { ok: true, id: r.id } : { ok: true, id: null, duplicate: true };
 }
 
 function splitPerson_(title) {

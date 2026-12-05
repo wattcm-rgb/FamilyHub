@@ -5,6 +5,7 @@ import { Standby } from './core/standby.js';
 import * as cache from './core/cache.js';
 import { ui } from './ui/icons.js';
 import { renderNight } from './ui/night.js';
+import { openAddEvent } from './ui/addEventSheet.js';
 
 const cfg = parseHash(location.hash);
 const q = parseQuery(location.search);
@@ -15,10 +16,11 @@ const DOCK_ICON = { home: 'home', calendar: 'calendar', weather: 'weather', bins
 const app = document.getElementById('app');
 let toastTimer = 0;
 function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2000); }
-const ctx = { cfg, q, clock, toast, sheetRoot: document.getElementById('sheet-root') };
+const ctx = { cfg, q, clock, toast, sheetRoot: document.getElementById('sheet-root'), sheetOpen: false };
+ctx.openAddEvent = () => openAddEvent(ctx);
 // The UI is laid out at 1280x800 and scaled to fit whatever the WebView reports
-function fit() { const s = Math.min(innerWidth / 1280, innerHeight / 800); app.style.transform = `translate(${(innerWidth - 1280 * s) / 2}px,${(innerHeight - 800 * s) / 2}px) scale(${s})`; }
-addEventListener('resize', fit); fit();
+function fit() { if (/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName || '')) return; const s = Math.min(innerWidth / 1280, innerHeight / 800); app.style.transform = `translate(${(innerWidth - 1280 * s) / 2}px,${(innerHeight - 800 * s) / 2}px) scale(${s})`; }
+addEventListener('resize', fit); addEventListener('focusout', () => setTimeout(fit, 300)); fit();
 const $ = (id) => document.getElementById(id);
 const stage = $('stage');
 
@@ -115,6 +117,7 @@ let nightShown = false;
 function tick() {
   const now = Date.now();
   const d = clock.now();
+  if (ctx.sheetOpen) { rot.pause(now); standby.touch(now); }
   const dim = standby.shouldDim({ night: clock.isNight(d), now });
   const nt = $('night');
   if (dim) { nt.innerHTML = renderNight(clock, clock.hhmm(d)); }

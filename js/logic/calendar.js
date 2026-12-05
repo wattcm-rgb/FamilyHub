@@ -1,6 +1,6 @@
 import { addDaysISO } from '../core/clock.js';
 
-export const PEOPLE = { Chris: '#3B82F6', Heather: '#14B8A6', Lily: '#A855F7', Alexa: '#EC4899', Violet: '#F97316', Family: '#F5C542' };
+export const PEOPLE = { Chris: '#0A84FF', Heather: '#40C8E0', Lily: '#BF5AF2', Alexa: '#FF375F', Violet: '#FF9F0A', Family: '#FFD60A' };
 export const personColour = (p) => PEOPLE[p] || PEOPLE.Family;
 
 const dayOf = (s) => s.slice(0, 10);

@@ -37,3 +37,29 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
 .n-line{font-size:26px;font-weight:400;color:#4A3A2A;margin-top:14px}
 .n-ev{display:flex;align-items:center;gap:12px;font-size:22px;color:#5A4630;margin-top:34px}
 .n-foot{position:absolute;bottom:34px;font-size:13px;font-weight:600;letter-spacing:.18em;color:#3A3A3C}
+
+/* add-event sheet */
+#sheet-root{position:absolute;inset:0;z-index:10;pointer-events:none}
+#sheet-root.open{pointer-events:auto}
+.sh-dim{position:absolute;inset:0;background:rgba(0,0,0,.68)}
+.sh-panel{position:absolute;left:60px;right:60px;top:36px;bottom:36px;background:#141417;border:1px solid var(--card-line);border-radius:32px;padding:30px 38px;display:flex;flex-direction:column;animation:shup 250ms ease-out}
+@keyframes shup{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.sh-top{display:flex;justify-content:space-between;align-items:center;height:52px}.sh-h{font-size:30px;font-weight:700;letter-spacing:-.01em}
+.sh-x{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
+.sh-body{flex:1;overflow-y:auto;padding-top:8px;-webkit-overflow-scrolling:touch}
+.sh-sec{margin-top:18px}.sh-sec .label{margin-bottom:10px}.sh-sec em{font-style:normal;text-transform:none;letter-spacing:0;font-weight:500}
+.sh-chips{display:flex;gap:10px}
+.sh-chip,.sh-day,.sh-dur,.sh-tog{display:flex;align-items:center;gap:9px;height:56px;padding:0 22px;border-radius:999px;border:1px solid var(--card-line);background:var(--card-bg);font-size:19px;font-weight:600;color:var(--text-2);flex:none}
+.sh-chip i{width:11px;height:11px;border-radius:50%}.sh-chip.on,.sh-day.on,.sh-dur.on,.sh-tog.on{color:var(--text)}
+.sh-in{width:100%;height:56px;border-radius:18px;border:1px solid var(--card-line);background:rgba(255,255,255,.06);color:var(--text);font:500 21px var(--font);padding:0 20px;outline:none;-webkit-user-select:text;user-select:text}
+.sh-in.sm{width:auto;font-size:20px;padding:0 14px;color-scheme:dark}
+.sh-in:focus{border-color:rgba(255,255,255,.35)}
+.sh-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.sh-day{height:52px;padding:0 18px;font-size:17px}
+.sh-day.pick{position:relative;overflow:hidden}.sh-day.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.sh-row{display:flex;align-items:center;gap:16px;margin-top:12px}
+.sh-tog i{width:44px;height:26px;border-radius:13px;background:rgba(255,255,255,.18);position:relative}.sh-tog i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}.sh-tog.on i::after{transform:translateX(18px)}
+.sh-times{display:flex;align-items:center;gap:8px}.sh-for{color:var(--text-3);font-size:17px;margin:0 4px}.sh-dur{height:52px;padding:0 16px;font-size:16px}
+.sh-foot{display:flex;align-items:center;gap:12px;padding-top:14px}.sh-err{flex:1;color:#FF6482;font-size:17px;font-weight:500}
+.sh-cancel{height:52px;padding:0 28px;border-radius:999px;background:rgba(255,255,255,.08);font-size:18px;font-weight:600}
+.sh-save{height:52px;padding:0 44px;border-radius:999px;font-size:18px;font-weight:700}
