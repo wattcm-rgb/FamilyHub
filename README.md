@@ -8,6 +8,6 @@ Pages: Home, Bins, Weather, Flights overhead, Christmas countdown, Calendar.
 Open `index.html` via any static server (`python3 -m http.server`). Test dates with `?date=2026-12-24&time=09:15`; jump to a page with `?page=weather`.
 
 ## Tablet start URL
-`https://wattcm-rgb.github.io/familyhub/#key=<HUB_KEY>&api=<Apps Script web app URL>`
+`https://wattcm-rgb.github.io/FamilyHub/#key=<HUB_KEY>&api=<Apps Script web app URL>`
 
 No secrets are stored in this repo. Tests: `npm test`.
