@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#BD9B60"/>
+  <text x="100" y="108" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="#1C1C1C" text-anchor="middle" dominant-baseline="middle">ETD</text>
+  <text x="100" y="165" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14" fill="#1C1C1C" opacity="0.9" text-anchor="middle">Etihad Airways</text>
+</svg>

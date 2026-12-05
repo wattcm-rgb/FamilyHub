@@ -1,0 +1,162 @@
+{
+ "EIN": {
+  "name": "Aer Lingus",
+  "logo": true
+ },
+ "BAW": {
+  "name": "British Airways",
+  "logo": true
+ },
+ "UAE": {
+  "name": "Emirates",
+  "logo": true
+ },
+ "ICE": {
+  "name": "Icelandair",
+  "logo": true
+ },
+ "KLM": {
+  "name": "KLM Royal Dutch Airlines",
+  "logo": true
+ },
+ "DLH": {
+  "name": "Lufthansa",
+  "logo": true
+ },
+ "UAL": {
+  "name": "United Airlines",
+  "logo": true
+ },
+ "WJA": {
+  "name": "WestJet",
+  "logo": true
+ },
+ "TSC": {
+  "name": "Air Transat",
+  "logo": true
+ },
+ "CAI": {
+  "name": "Corendon Airlines",
+  "logo": true
+ },
+ "EDW": {
+  "name": "Edelweiss Air",
+  "logo": true
+ },
+ "EWG": {
+  "name": "Eurowings",
+  "logo": true
+ },
+ "EXS": {
+  "name": "Jet2.com",
+  "logo": true
+ },
+ "NAX": {
+  "name": "Norwegian",
+  "logo": true
+ },
+ "RYR": {
+  "name": "Ryanair",
+  "logo": true
+ },
+ "SXS": {
+  "name": "SunExpress",
+  "logo": true
+ },
+ "TOM": {
+  "name": "TUI Airways",
+  "logo": true
+ },
+ "WZZ": {
+  "name": "Wizz Air",
+  "logo": true
+ },
+ "EZY": {
+  "name": "easyJet",
+  "logo": true
+ },
+ "LOG": {
+  "name": "Loganair",
+  "logo": true
+ },
+ "CLX": {
+  "name": "Cargolux",
+  "logo": true
+ },
+ "DHL": {
+  "name": "DHL Aviation",
+  "logo": true
+ },
+ "FDX": {
+  "name": "FedEx Express",
+  "logo": true
+ },
+ "UPS": {
+  "name": "UPS Airlines",
+  "logo": true
+ },
+ "AEE": {
+  "name": "Aegean Airlines",
+  "logo": true
+ },
+ "ACA": {
+  "name": "Air Canada",
+  "logo": true
+ },
+ "AFR": {
+  "name": "Air France",
+  "logo": true
+ },
+ "AAL": {
+  "name": "American Airlines",
+  "logo": true
+ },
+ "CPA": {
+  "name": "Cathay Pacific",
+  "logo": true
+ },
+ "DAL": {
+  "name": "Delta Air Lines",
+  "logo": true
+ },
+ "ETD": {
+  "name": "Etihad Airways",
+  "logo": true
+ },
+ "FIN": {
+  "name": "Finnair",
+  "logo": true
+ },
+ "IBE": {
+  "name": "Iberia",
+  "logo": true
+ },
+ "QTR": {
+  "name": "Qatar Airways",
+  "logo": true
+ },
+ "SAS": {
+  "name": "SAS Scandinavian Airlines",
+  "logo": true
+ },
+ "SIA": {
+  "name": "Singapore Airlines",
+  "logo": true
+ },
+ "SWR": {
+  "name": "Swiss International Air Lines",
+  "logo": true
+ },
+ "THY": {
+  "name": "Turkish Airlines",
+  "logo": true
+ },
+ "VIR": {
+  "name": "Virgin Atlantic",
+  "logo": true
+ },
+ "TRA": {
+  "name": "Transavia",
+  "logo": true
+ }
+}

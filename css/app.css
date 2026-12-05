@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#app{position:relative;width:100vw;height:100vh;display:flex;flex-direction:column}
+#header{height:var(--header-h);padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);flex:none}
+#title{font-size:22px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);min-width:240px}
+#dots{display:flex;gap:10px}
+#dots i{width:10px;height:10px;border-radius:50%;background:var(--line);transition:background var(--fade)}
+#dots i.on{background:var(--accent)}
+#status{display:flex;align-items:center;gap:16px;min-width:240px;justify-content:flex-end}
+#clock{font-family:var(--mono);font-size:28px;font-weight:500}
+.stale{width:12px;height:12px;border-radius:50%;background:var(--warn)}
+.wifi{width:22px;height:16px;background:var(--good);-webkit-mask:radial-gradient(circle at 50% 100%,#000 0 2px,transparent 3px),radial-gradient(circle at 50% 100%,transparent 0 6px,#000 7px 9px,transparent 10px),radial-gradient(circle at 50% 100%,transparent 0 11px,#000 12px 14px,transparent 15px);mask:radial-gradient(circle at 50% 100%,#000 0 2px,transparent 3px),radial-gradient(circle at 50% 100%,transparent 0 6px,#000 7px 9px,transparent 10px),radial-gradient(circle at 50% 100%,transparent 0 11px,#000 12px 14px,transparent 15px)}
+.wifi.off{background:var(--bad)}
+#stage{position:relative;flex:1;overflow:hidden}
+.page{position:absolute;inset:0;padding:var(--pad);opacity:0;pointer-events:none;transition:opacity var(--fade)}
+.page.active{opacity:1;pointer-events:auto}
+.empty{display:flex;height:100%;align-items:center;justify-content:center;font-size:32px;color:var(--dim)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+#standby{position:absolute;inset:0;background:#000;display:flex;align-items:center;justify-content:center;z-index:10}
+#standby[hidden]{display:none}
+#standby-clock{font-family:var(--mono);font-size:120px;color:#2a2622}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#0078D2"/>
+  <text x="100" y="108" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="#C30019" text-anchor="middle" dominant-baseline="middle">AAL</text>
+  <text x="100" y="165" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14" fill="#C30019" opacity="0.9" text-anchor="middle">American Airlines</text>
+</svg>
