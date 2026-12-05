@@ -10,3 +10,15 @@ test('home composes today/tomorrow, bins, handles missing data', () => {
   assert.match(renderHome({ clock, weather: null, bins: null, calendar: null }), /Calendar not connected/);
   clock.setOverride('');
 });
+test('home countdown: Christmas in season, next birthday outside, birthday today', () => {
+  const calendar = { events: [], birthdays: [{ name: 'Sam', md: '12-30' }, { name: 'Kit', md: '09-10' }] };
+  clock.setOverride('2026-12-05', '10:00');
+  assert.match(renderHome({ clock, weather: null, bins: null, calendar }), /sleeps to Christmas/);
+  clock.setOverride('2026-09-01', '10:00');
+  assert.match(renderHome({ clock, weather: null, bins: null, calendar }), /9<\/div><div class="cd-l">days until Kit’s birthday/);
+  clock.setOverride('2026-09-10', '10:00');
+  assert.match(renderHome({ clock, weather: null, bins: null, calendar }), /Happy birthday, Kit!/);
+  clock.setOverride('2026-09-01', '10:00');
+  assert.match(renderHome({ clock, weather: null, bins: null, calendar: { events: [], birthdays: [{ name: 'A', md: '12-31' }, { name: 'B', md: '12-31' }] } }), /A &amp; B’s birthdays/);
+  clock.setOverride('');
+});
