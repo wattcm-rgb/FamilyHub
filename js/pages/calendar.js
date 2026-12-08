@@ -73,7 +73,7 @@ export function renderCalendar(data, state, todayISO) {
   const dayIso = state.sel || (isCur ? todayISO : view.slice(0, 8) + '01');
   const panel = state.search?.q ? renderSearch(state.search) : dayCard(events, dayIso, todayISO, state.filter);
   const q = esc(state.search?.q || '');
-  return `<div class="pg c-pg"><div class="c-head"><button class="nav" data-nav="-1" aria-label="Previous month">${ui('chev-l', 24)}</button><div class="c-title"><b>${monthName(view)}</b><span>${view.slice(0, 4)}</span></div><button class="nav" data-nav="1" aria-label="Next month">${ui('chev-r', 24)}</button>${isCur ? '' : '<button class="chp today-btn" data-today>Today</button>'}<div class="c-chips">${chips}</div></div><div class="c-body"><div class="c-main">${renderMonth(events, todayISO, state)}</div><div class="c-side"><div class="sbox">${ui('search', 20)}<input class="sin" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search events" value="${q}" maxlength="40">${q ? '<button class="sx" data-sx aria-label="Clear search">×</button>' : ''}</div><button class="new-btn" data-new>${ui('plus', 22)}<span>New event</span></button><div data-panel>${panel}</div>${renderSuggested(suggested, state.review || 0)}</div></div></div>`;
+  return `<div class="pg c-pg"><div class="c-head"><button class="nav" data-nav="-1" aria-label="Previous month">${ui('chev-l', 24)}</button><div class="c-title"><b>${monthName(view)}</b><span>${view.slice(0, 4)}</span></div><button class="nav" data-nav="1" aria-label="Next month">${ui('chev-r', 24)}</button>${isCur ? '' : '<button class="chp today-btn" data-today>Today</button>'}<div class="c-chips">${chips}</div></div><div class="c-body"><div class="c-main">${renderMonth(events, todayISO, state)}</div><div class="c-side"><div class="sbox">${ui('search', 20)}<input class="sin" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search events" value="${q}" maxlength="40">${q ? '<button class="sx" data-sx aria-label="Clear search">×</button>' : ''}</div><button class="new-btn" data-new>${ui('plus', 22)}<span>New event</span></button><div data-panel>${panel}</div>${renderSuggested(suggested, state.review || 0)}</div></div></div>`;
 }
 
 export default {
@@ -148,6 +148,7 @@ export default {
       const t = ev.target;
       const chip = t.closest('[data-chip]'), day = t.closest('[data-day]'), act = t.closest('[data-act]'), nav = t.closest('[data-nav]'), hit = t.closest('[data-hit]');
       if (t.closest('[data-new]')) { ctx.openAddEvent?.(); return; }
+      if (t.closest('.sbox') && !t.closest('[data-sx]')) { el.querySelector('.sin')?.focus(); return; }
       if (nav) { go(shiftMonth(state.view || todayISO(), +nav.dataset.nav)); return; }
       if (t.closest('[data-today]')) { go(null); state.view = null; draw(); return; }
       if (t.closest('[data-sx]')) { clearSearch(); return; }

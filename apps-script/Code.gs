@@ -258,7 +258,8 @@ function doPost(e) {
 }
 
 function keyOk_(k) {
-  const real = PropertiesService.getScriptProperties().getProperty('HUB_KEY');
+  const real = String(PropertiesService.getScriptProperties().getProperty('HUB_KEY') || '').trim();
+  k = String(k || '').trim();
   if (!real || !k || k.length !== real.length) return false;
   let diff = 0;
   for (let i = 0; i < real.length; i++) diff |= real.charCodeAt(i) ^ k.charCodeAt(i);
