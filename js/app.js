@@ -142,3 +142,16 @@ setInterval(() => {
   const t = clock.today();
   if (t.hour === 3 && t.minute === 0 && lastDay !== t.iso + 'r') { lastDay = t.iso + 'r'; location.reload(); }
 }, 30_000);
+
+// Self-update: Pages caches files for ~10 min and WebViews cling to index.html, so poll a tiny
+// uncached version file and reload (with a unique URL) when a newer deploy is live.
+const myVersion = new URL(import.meta.url).searchParams.get('v');
+async function checkVersion() {
+  if (!myVersion || ctx.sheetOpen || Date.now() - standby.lastTouch < 60_000) return;
+  try {
+    const r = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+    const j = await r.json();
+    if (j && j.v && j.v !== myVersion) { const u = new URL(location.href); u.searchParams.set('r', j.v); location.replace(u.toString()); }
+  } catch { /* offline: try again next time */ }
+}
+setInterval(checkVersion, 5 * 60_000); setTimeout(checkVersion, 20_000);
