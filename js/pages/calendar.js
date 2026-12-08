@@ -144,16 +144,19 @@ export default {
     el.addEventListener('focusin', (ev) => { if (ev.target.classList?.contains('sin')) ctx.sheetOpen = true; });
     el.addEventListener('focusout', (ev) => { if (ev.target.classList?.contains('sin')) { ctx.sheetOpen = false; if (dirty) setTimeout(draw, 0); } });
 
+    // Redrawing swaps the buttons under the finger, so one tap can arrive twice (pointerup + synthesised click) on a new element: guard by control, not element.
+    let lastKey = '', lastAt = 0;
+    const repeat = (k, ms) => { const n = Date.now(); if (k === lastKey && n - lastAt < ms) return true; lastKey = k; lastAt = n; return false; };
     onTap(el, async (ev) => {
       const t = ev.target;
       const chip = t.closest('[data-chip]'), day = t.closest('[data-day]'), act = t.closest('[data-act]'), nav = t.closest('[data-nav]'), hit = t.closest('[data-hit]');
       if (t.closest('[data-new]')) { ctx.openAddEvent?.(); return; }
       if (t.closest('.sbox') && !t.closest('[data-sx]')) { el.querySelector('.sin')?.focus(); return; }
-      if (nav) { go(shiftMonth(state.view || todayISO(), +nav.dataset.nav)); return; }
-      if (t.closest('[data-today]')) { go(null); state.view = null; draw(); return; }
+      if (nav) { if (repeat('nav', 450)) return; go(shiftMonth(state.view || todayISO(), +nav.dataset.nav)); return; }
+      if (t.closest('[data-today]')) { if (repeat('today', 450)) return; go(null); state.view = null; draw(); return; }
       if (t.closest('[data-sx]')) { clearSearch(); return; }
       if (hit) { const iso = hit.dataset.hit; clearTimeout(timer); state.search = null; seq++; state.view = iso.slice(0, 8) + '01'; state.sel = iso; ctx.sheetOpen = false; draw(); loadView(); return; }
-      if (chip) { const p = chip.dataset.chip; state.filter.has(p) ? state.filter.delete(p) : state.filter.add(p); draw(); return; }
+      if (chip) { if (repeat('chip' + chip.dataset.chip, 450)) return; const p = chip.dataset.chip; state.filter.has(p) ? state.filter.delete(p) : state.filter.add(p); draw(); return; }
       if (act) {
         const card = act.closest('.rv'); const id = card.dataset.id; const btns = card.querySelectorAll('button'); btns.forEach((b) => { b.disabled = true; });
         try {
