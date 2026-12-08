@@ -40,3 +40,10 @@ export const splitSuggested = (events) => ({
   family: (events || []).filter((e) => e.cal !== 'suggested'),
   suggested: (events || []).filter((e) => e.cal === 'suggested').sort((a, b) => a.start.localeCompare(b.start)),
 });
+
+/** First-of-month ISO shifted by n months (n may be negative). */
+export function shiftMonth(iso, n) {
+  const [y, m] = iso.split('-').map(Number);
+  const d = new Date(Date.UTC(y, m - 1 + n, 1));
+  return d.toISOString().slice(0, 8) + '01';
+}

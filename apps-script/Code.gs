@@ -237,7 +237,8 @@ function doGet(e) {
   try {
     switch (p.page) {
       case 'health': return json_({ ok: true, time: new Date().toISOString() });
-      case 'calendar': return json_(calendarPayload_());
+      case 'calendar': return json_(calendarPayload_(p.from, p.to));
+      case 'search': return json_(searchPayload_(p.q));
       case 'proxy': return proxy_(p.u);
       default: return json_({ error: 'unknown page' });
     }
@@ -268,30 +269,52 @@ function json_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
-/** Events from the start of this month to the end of next month, Family + Suggested. */
-function calendarPayload_() {
+/** Default: start of this month to end of next month. With from/to (yyyy-MM-dd, `to` exclusive, max ~70 days) the hub can page other months. */
+function calendarPayload_(fromStr, toStr) {
   const now = new Date();
-  const from = new Date(now.getFullYear(), now.getMonth(), 1);
-  const to = new Date(now.getFullYear(), now.getMonth() + 2, 1);
+  let from = new Date(now.getFullYear(), now.getMonth(), 1);
+  let to = new Date(now.getFullYear(), now.getMonth() + 2, 1);
+  const custom = fromStr && toStr;
+  if (custom) {
+    from = Utilities.parseDate(String(fromStr), CONFIG.timezone, 'yyyy-MM-dd');
+    to = Utilities.parseDate(String(toStr), CONFIG.timezone, 'yyyy-MM-dd');
+    if (!(to > from) || to - from > 70 * 86400000) throw new Error('bad range');
+  }
   const out = [];
   [['family', CONFIG.familyCalendar], ['suggested', CONFIG.suggestedCalendar]].forEach(pair => {
     const cal = CalendarApp.getCalendarsByName(pair[1])[0];
     if (!cal) return;
-    cal.getEvents(from, to).forEach(ev => {
-      const parsed = splitPerson_(ev.getTitle());
-      const allDay = ev.isAllDayEvent();
-      out.push({
-        id: ev.getId(), cal: pair[0], title: parsed.title, person: parsed.person,
-        allDay: allDay,
-        start: allDay ? Utilities.formatDate(ev.getAllDayStartDate(), CONFIG.timezone, 'yyyy-MM-dd')
-                      : Utilities.formatDate(ev.getStartTime(), CONFIG.timezone, "yyyy-MM-dd'T'HH:mm"),
-        end: allDay ? Utilities.formatDate(new Date(ev.getAllDayEndDate().getTime() - 1), CONFIG.timezone, 'yyyy-MM-dd')
-                    : Utilities.formatDate(ev.getEndTime(), CONFIG.timezone, "yyyy-MM-dd'T'HH:mm"),
-        location: ev.getLocation() || '',
-      });
-    });
+    cal.getEvents(from, to).forEach(ev => out.push(eventJson_(ev, pair[0])));
   });
-  return { updated: new Date().toISOString(), events: out, birthdays: birthdays_() };
+  return custom ? { updated: new Date().toISOString(), events: out } : { updated: new Date().toISOString(), events: out, birthdays: birthdays_() };
+}
+
+function eventJson_(ev, calKey) {
+  const parsed = splitPerson_(ev.getTitle());
+  const allDay = ev.isAllDayEvent();
+  return {
+    id: ev.getId(), cal: calKey, title: parsed.title, person: parsed.person,
+    allDay: allDay,
+    start: allDay ? Utilities.formatDate(ev.getAllDayStartDate(), CONFIG.timezone, 'yyyy-MM-dd')
+                  : Utilities.formatDate(ev.getStartTime(), CONFIG.timezone, "yyyy-MM-dd'T'HH:mm"),
+    end: allDay ? Utilities.formatDate(new Date(ev.getAllDayEndDate().getTime() - 1), CONFIG.timezone, 'yyyy-MM-dd')
+                : Utilities.formatDate(ev.getEndTime(), CONFIG.timezone, "yyyy-MM-dd'T'HH:mm"),
+    location: ev.getLocation() || '',
+  };
+}
+
+/** Title/location search of the Family calendar from last month to two years ahead (first 30 matches by date). */
+function searchPayload_(q) {
+  q = String(q || '').trim().slice(0, 40);
+  if (q.length < 2) return { q: q, events: [] };
+  const now = new Date();
+  const cal = CalendarApp.getCalendarsByName(CONFIG.familyCalendar)[0];
+  if (!cal) return { q: q, events: [] };
+  const from = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+  const to = new Date(now.getFullYear() + 2, now.getMonth(), 1);
+  const events = cal.getEvents(from, to, { search: q }).map(ev => eventJson_(ev, 'family'))
+    .sort((a, b) => a.start.localeCompare(b.start)).slice(0, 30);
+  return { q: q, events: events };
 }
 
 /** Birthdays live only in the BIRTHDAYS script property: "Name:MM-DD,Name:MM-DD" (never in the public repo). */

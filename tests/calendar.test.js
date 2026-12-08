@@ -20,3 +20,16 @@ test('render', () => {
   assert.ok(!/Swim/.test(f)); assert.match(f, /Trip/);
   assert.equal(splitSuggested(ev).suggested.length, 1); assert.equal(personColour('Chris'), '#0A84FF'); assert.equal(personColour(null), '#FFD60A'); assert.equal(monthTitle('2026-12-05'), 'December 2026');
 });
+
+import { shiftMonth } from '../js/logic/calendar.js';
+test('shiftMonth moves across year ends', () => {
+  assert.equal(shiftMonth('2026-12-08', 1), '2027-01-01');
+  assert.equal(shiftMonth('2027-01-15', -2), '2026-11-01');
+  assert.equal(shiftMonth('2026-12-08', 0), '2026-12-01');
+});
+test('renderCalendar shows the viewed month with arrows, Today and search', () => {
+  const h = renderCalendar({ events: [] }, { filter: new Set(), sel: null, view: '2027-02-01' }, '2026-12-08');
+  assert.match(h, /February/); assert.match(h, /data-nav="-1"/); assert.match(h, /data-today/); assert.match(h, /class="sin"/);
+  const now = renderCalendar({ events: [] }, { filter: new Set(), sel: null }, '2026-12-08');
+  assert.doesNotMatch(now, /data-today/);
+});

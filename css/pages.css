@@ -111,9 +111,15 @@ html.is-night .sweep{animation-play-state:paused}
 .of-quiet{margin:auto 0;text-align:left}
 .of-qt{font-size:72px;font-weight:700;letter-spacing:-.03em}.of-qs{font-size:26px;color:var(--text-2);margin-top:8px}.of-qc{font-size:16px;color:var(--text-3);margin-top:22px}
 /* ---------- Calendar ---------- */
-.c-head{display:flex;align-items:center;gap:28px;height:64px;margin-top:0}
+.c-head{display:flex;align-items:center;gap:14px;height:64px;margin-top:0}
+.nav{width:44px;height:44px;border-radius:50%;border:1px solid var(--card-line);background:var(--card-bg);color:var(--text-2);display:flex;align-items:center;justify-content:center;flex:none}
+.today-btn{height:36px;padding:0 14px;font-size:14px;flex:none}
+.sbox{display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;border-radius:999px;border:1px solid var(--card-line);background:var(--card-bg);color:var(--text-3)}
+.sin{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font:600 16px Inter,sans-serif;-webkit-appearance:none}.sin::placeholder{color:var(--text-3)}.sin::-webkit-search-cancel-button{display:none}
+.sx{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);color:var(--text-2);font-size:20px;line-height:26px;text-align:center;flex:none}
+.dc-row.hit{cursor:pointer}.dc-more{font-size:13px;color:var(--text-3);padding-top:6px}
 .c-title{display:flex;align-items:baseline;gap:12px}.c-title b{font-size:40px;font-weight:700;letter-spacing:-.02em}.c-title span{font-size:40px;font-weight:300;color:var(--text-4)}
-.c-chips{display:flex;gap:8px;margin-left:8px}
+.c-chips{display:flex;gap:6px;margin-left:4px}.c-head .chp{padding:0 12px;height:38px;font-size:14px}.c-title b,.c-title span{font-size:36px}
 .chp{display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--card-line);background:var(--card-bg);font-size:15px;font-weight:600;color:var(--text-2)}
 .chp i{width:9px;height:9px;border-radius:50%}.chp.on{color:var(--text)}
 .c-body{display:flex;gap:24px;margin-top:12px}
