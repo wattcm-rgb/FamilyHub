@@ -3,44 +3,66 @@ F: Morning, welcome to day twenty-five of Universe University. I'm Fiona.
 J: And I'm James. We're into the final stretch. And today, an idea I really like. How do you measure how advanced a civilisation is?
 F: A Russian astronomer, Nikolai Kardashev, had a go in nineteen sixty-four. And his answer was: by how much energy it uses.
 J: Simple, and a bit brutal. So, Type One is a civilisation that uses all of the energy that falls on its home planet. For Earth, that's the sunlight landing on it, and it's about one hundred and seventy thousand trillion watts.
-F: Type Two uses all the energy of its star. For the Sun, that's a few hundred trillion trillion watts. People imagine something like a vast swarm of solar panels around the star, called a Dyson sphere.
-J: And Type Three uses all the energy of its galaxy. Which is mind-boggling.
+F: Type Two uses all the energy of its star. For the Sun, that's a few hundred trillion trillion watts, about four hundred million billion billion, if you want to be precise. People imagine something like a vast swarm of solar panels around the star, called a Dyson sphere, after the physicist Freeman Dyson, who suggested it in nineteen sixty.
+J: And Type Three uses all the energy of its galaxy. Which is mind-boggling. That's a hundred billion stars' worth.
 F: So where are we? The scale's smooth, so you can give a decimal. The astronomer Carl Sagan worked out that humanity was at about zero point seven.
-J: So we haven't made it to Type One. We use about nineteen trillion watts, on average, and that's roughly a one-ten-thousandth of what falls on us from the Sun.
+J: So we haven't made it to Type One. All of humanity uses about nineteen trillion watts, on average. That's about a nine-thousandth of what falls on us from the Sun.
+F: To put it in personal terms, your body runs on about a hundred watts. That's one old-fashioned light bulb. And the average person on Earth, once you include all the cars, factories and power stations, uses about twenty or thirty times that, in total.
+F: Of course, not everyone thinks energy is the right measure. A civilisation might get cleverer, rather than hungrier. Some people suggest that advanced societies might use less energy, but process far more information, perhaps shrinking down rather than spreading out.
+J: Which would make them harder to spot. And that might be part of the answer to tomorrow's question.
 F: The thing about the scale is that each step up is enormous. Each type uses billions of times more energy than the one before. So moving between types takes a huge amount of building.
-J: At the current rate of growth, we might hit Type One in a couple of hundred years. Or never, depending on the choices we make.
-F: And it also connects to the great question. If other civilisations exist, a Type Two or Three would be visible. A Dyson sphere would glow in infrared. Astronomers have looked for stars with strange dimming and heat patterns, and so far, nothing clear.
-J: We'll tackle that tomorrow. Now, the small side. And it's about energy again. ATP.
-F: ATP stands for adenosine triphosphate. It's the energy currency of the cell. Think of it as cash.
-J: Cells don't burn food directly. Mitochondria, which we met on day five, burn the sugar and oxygen, and use the energy to make ATP. Then, anywhere in the cell, if something needs energy, a muscle contracting, a pump working, a ribosome building a protein, it spends an ATP.
-F: And here's how it works. ATP has three phosphate groups in a row. Breaking off the last one releases a little burst of energy. That leaves ADP, with two phosphates, and the mitochondria later reattach a third. It's a rechargeable battery.
-J: And the numbers are crazy. You only have about fifty grams of ATP in your body at any moment. But you use about your own body weight of it every day.
-F: Seventy kilos of ATP, through fifty grams.
-J: So each molecule is recycled over a thousand times a day. An ATP molecule is spent and recharged roughly once a minute.
-F: Beautiful. So the link is energy budgets. Civilisations are measured by how much power they harness. Cells run on a recycled currency, with each molecule re-used over and over.
-J: And both are about efficiency. A civilisation, like a cell, only thrives if it can capture energy and spend it wisely.
-F: Tomorrow, the silence of the universe, and the book of you.
-J: See you then.
+F: At the current rate of growth, we might hit Type One in a couple of hundred years. Or never, depending on the choices we make.
+J: And it connects to the great question. If other civilisations exist, a Type Two or Three would be visible. A Dyson sphere would glow in infrared. Astronomers have looked for stars with strange dimming and heat patterns, and so far, nothing clear.
+J: The idea actually started with a false alarm. In nineteen sixty-four, a radio source called CTA one-oh-two was thought, by some Soviet astronomers, to be a signal from an advanced civilisation. It turned out to be a quasar, a distant galaxy with a monster black hole in the middle. But it was part of what pushed Kardashev to think about how you'd even recognise one.
+F: There was a famous case in twenty fifteen, a star called Tabby's Star, which dimmed in a bizarre, irregular way. Some people wondered, briefly, if it might be an alien megastructure. In the end, the best explanation turned out to be a cloud of dust.
+J: Ordinary, but still a lovely reminder that the search is real. We'll tackle the bigger question tomorrow.
+F: Now, the small side. And it's about energy again. ATP.
+J: ATP stands for adenosine triphosphate. It's the energy currency of the cell. Think of it as cash.
+F: Cells don't burn food directly. Mitochondria, which we met on day five, burn the sugar and oxygen, and use the energy to make ATP. Then anywhere in the cell, if something needs energy, a muscle contracting, a pump working, a ribosome building a protein, it spends an ATP.
+J: And here's how it works. ATP has three phosphate groups in a row. Breaking off the last one releases a little burst of energy. That leaves ADP, with two phosphates, and the mitochondria later reattach a third. It's a rechargeable battery.
+F: The molecule itself is tiny, about a nanometre or so long. And it's the same in every living thing. Bacteria, plants, people. Everything alive uses ATP as its energy currency. Which is one of the strongest hints that all life shares a single ancestor.
+J: And the numbers are crazy. You only have about fifty grams of ATP in your body at any moment. But you use about your own body weight of it every day, in a resting adult, more if you're active.
+F: So tens of kilos of ATP, from just fifty grams.
+J: Which means each molecule is recycled over a thousand times a day. An ATP molecule is spent and recharged roughly once a minute.
+J: And you can feel the limits of the system. Your muscles only store enough ATP for a couple of seconds of all-out effort. In a hundred-metre sprint, you burn through your ready supply almost at once, and after that your cells are frantically making more, as fast as the mitochondria will allow.
+F: Which is also why you get out of breath. Your body is demanding oxygen so that the mitochondria can keep topping up the ATP.
+F: And every one of those cycles starts with sunlight, or with something that ate sunlight, as we said back on day five. So the thing driving every muscle twitch in your body is, in the end, the Sun, converted to a currency a cell can spend.
+J: So the link is energy budgets. Civilisations are measured by how much power they harness. Cells run on a recycled currency, with each molecule used over and over.
+F: And both are about efficiency. A civilisation, like a cell, only thrives if it can capture energy and spend it wisely.
+J: And in terms of the ladder, ATP is about nine orders of magnitude below you. A civilisation's energy isn't a size, but if you think of the Sun's output as the thing a Type Two civilisation harnesses, you're talking about a power twenty-four orders of magnitude bigger than the hundred watts your body runs on.
+F: Which is a lovely image. Each of your cells is spending its own little pile of ATP, and between them they run a hundred watts. And a star is running four hundred million billion billion.
+J: Tomorrow, the silence of the universe, and the book of you.
+F: See you then.
 
 === DAY 26 | Where is everybody? and the human genome
 J: Good morning, day twenty-six of Universe University. I'm James.
 F: And I'm Fiona. And today, the big question. Are we alone?
 J: There's a famous story. In nineteen fifty, the physicist Enrico Fermi was at lunch with colleagues at Los Alamos in America, talking about flying saucers and alien life. And then, out of the blue, he asked: where is everybody?
 F: The point was a clever one. The galaxy is over ten billion years old, with a hundred billion or more stars. Many are far older than the Sun. If intelligent life starts easily, someone should have had billions of years to spread across the galaxy, or at least to send a signal. And yet we see nothing.
-J: That's called the Fermi paradox. And there are many proposed answers. Maybe life is extremely rare. Maybe it's common but intelligence isn't. Maybe civilisations tend to destroy themselves. Maybe they're out there, but we're looking in the wrong way, or the wrong place. Or maybe they're deliberately keeping away.
+J: That's called the Fermi paradox. And there are many proposed answers. Maybe life is extremely rare. Maybe it's common, but intelligence isn't. Maybe civilisations tend to destroy themselves. Maybe they're out there, but we're looking in the wrong way, or the wrong place. Or maybe they're deliberately keeping away.
+F: There's a famous way of thinking about it, called the Drake equation, from the astronomer Frank Drake, in nineteen sixty-one. You multiply a chain of numbers. How many stars are born each year. What fraction have planets. How many of those planets could support life. How often life starts, and becomes intelligent, and builds radio telescopes, and how long they last.
+J: The early terms are getting solid, thanks to what we heard about yesterday, and the day before. We know planets are everywhere. The later terms, life, intelligence, how long a civilisation survives, are complete guesses. So you can make the answer anything you like, from a galaxy teeming with life, to us being the only ones.
 F: There's an idea called the Great Filter. Somewhere along the road from dead chemistry to a galaxy-spanning civilisation, there's a step that is incredibly hard. The question is whether it's behind us, or ahead.
 J: If it's behind us, in the origin of life, for example, then we're lucky and perhaps alone. If it's ahead of us, that's a worrying thought.
-F: And you can also reply that we've barely started looking. We've searched a tiny fraction of the galaxy, for a short time, with limited tools. It's been compared to taking a glass of water from the ocean and concluding there are no fish.
+F: And you can also reply that we've barely started looking. We've searched a tiny fraction of the galaxy, for a short time, with limited tools. It's been compared to taking a glass of water from the ocean, and concluding there are no fish.
+J: We've done some listening, too. In nineteen seventy-seven, a radio telescope in Ohio picked up a strong, narrow signal from the direction of Sagittarius, lasting seventy-two seconds. The astronomer on duty circled it on the printout, and wrote "Wow!" in the margin. It's never been heard again.
+F: Today, the listening is far more thorough. Projects like Breakthrough Listen are using some of the biggest radio telescopes in the world to scan a million nearby stars, across a huge range of frequencies. So far, silence, though they've barely begun.
+J: And we've done some shouting. In nineteen seventy-four, a message was beamed from the Arecibo telescope in Puerto Rico, towards a cluster of stars twenty-five thousand light-years away. It will arrive, if anyone is listening, in about twenty-three thousand years.
 J: And it connects to our time idea. If another civilisation is more advanced, it's a bit like they're in our future. And there could be civilisations behind us too, still at the stage of single cells.
 F: What a thought. And the small thing today is the instruction book that makes you. Your genome.
 J: Your genome is all of your DNA. It's about three point two billion letters long, spelled out in four chemical letters, A, C, G and T.
 F: In terms of data, that's less than a gigabyte. Smaller than a film download.
-J: And it contains about twenty thousand genes, the recipes for proteins. But what's surprising is that genes only make up about two percent of the whole thing. Most of the rest is regulation, switches that decide when and where genes get turned on, plus a lot that we're still working out.
-F: Any two people on Earth share about ninety-nine point nine percent of their DNA. So the differences between you and me are in just a few million letters.
-J: The first full human genome was completed in two thousand and three, after thirteen years of work, and about three billion dollars. Now, you can read one in a day, for a few hundred pounds.
-F: And our DNA also links us to everything else alive. We share about sixty percent of our genes with a banana, and about ninety-eight percent of our DNA with chimps.
-J: A banana again. They keep popping up.
-F: Today's link, then, is about the question of what's rare. Is life rare, or common? And is our genome, the thing that makes us individual, rare, or nearly identical to everyone else's?
+J: And it contains about twenty thousand genes, the recipes for proteins. But what's surprising is that genes only make up about two per cent of the whole thing. Most of the rest is regulation, switches that decide when and where genes get turned on, plus a lot that we're still working out.
+F: And some of it is very odd. About eight per cent of your DNA is the leftovers of ancient viruses, which got into our ancestors' genes millions of years ago, and stayed there. And if your ancestors are from outside Africa, one or two per cent of your DNA comes from Neanderthals.
+J: So you carry fossils of viruses, and of another human species, in every cell.
+J: And bigger isn't cleverer. An onion has about five times more DNA than you do. A genome's size isn't a measure of how complicated the creature is.
+F: Any two people on Earth share about ninety-nine point nine per cent of their DNA. So the differences between you and me are in just a few million letters.
+J: The first full human genome was announced in two thousand and three, after thirteen years of work, and about three billion dollars. And it wasn't completely finished. The last gaps were filled in only in twenty twenty-two. Now, you can read one in a day, for a few hundred pounds.
+F: And our DNA also links us to everything else alive. As we heard, a lot of genes in common with a banana, and about ninety-eight per cent of our DNA with chimps.
+J: Today's link, then, is about the question of what's rare. Is life rare, or common? And is our genome, the thing that makes us individual, rare, or nearly identical to everyone else's?
+F: And here's a nice thought. In one sense, they're the same question. We know of one example of life, which is us. And we know that our genome is the same code that every living thing on Earth uses, from bacteria to blue whales, with the same four letters.
+J: So, as far as we know, life began once, here, and every living thing is a relative. If we found life on another world, and its code was different, that would be a second example. It would tell us life isn't a fluke.
+F: And that's what we're looking for. On Mars, on the moons of Jupiter and Saturn, in the air of distant planets. One more example would change everything.
 J: A good question to leave in your head.
 F: Tomorrow, how looking at the sky is looking into the past, and how particles do the impossible.
 J: See you then.
@@ -50,87 +72,131 @@ F: Welcome, folks. Day twenty-seven of Universe University. I'm Fiona.
 J: And I'm James. We've mentioned this idea a few times, but today it gets its own episode. When you look at the sky, you're looking back in time.
 F: It all comes from the finite speed of light. Light is fast, but it's not instant.
 J: So think of it. The Moon: you see it as it was a bit over one second ago. The Sun: eight minutes and twenty seconds ago. Jupiter, depending where it is in its orbit, between thirty-five and fifty minutes ago.
-F: And the stars. Proxima Centauri, four years. Sirius, about eight and a half years. Betelgeuse, five hundred and fifty years. So the light that you see from Betelgeuse tonight left when Leonardo da Vinci was in his twenties.
+F: And the stars. Proxima Centauri, four years. Sirius, the brightest star in the night sky, about eight and a half years. Betelgeuse, five hundred and fifty years. So the light that you see from Betelgeuse tonight left when Leonardo da Vinci was in his twenties.
 J: Andromeda, two and a half million years. And when the Webb telescope looks at a distant galaxy, it's seeing it as it was over thirteen billion years ago.
+F: And that means that the night sky is not a snapshot. It's a collage. Each star you see is from a different moment in the past. Some are from a few years ago, some from centuries ago, and a few from a time before humans existed. All stuck together into one picture that looks like the present.
+F: And here's a lovely flip. If there were astronomers on a planet sixty-six million light-years away, with a telescope good enough to see the Earth's surface, what they'd see today is the Earth of sixty-six million years ago. They'd see the dinosaurs.
+J: Which means, for anyone anywhere, the picture they get of us depends on how far away they are. Somewhere out there, there's a planet where it's the Roman Empire. Somewhere else, the ice age. And there are places where our light hasn't arrived yet, so for them, we haven't happened.
 F: So there's a funny consequence. When you look at a star, you can't be sure it's still there. It might have died hundreds of years ago, and the news simply hasn't reached us.
-J: Telescopes are time machines, really. Astronomers can watch the universe grow up simply by looking at things farther and farther away.
-F: There's even a bit of this in your own head. It takes your brain about a tenth of a second to process what you see, so everything you perceive is slightly in the past.
-J: Which is why the Hubble Ultra Deep Field is such a famous picture. Look at the faint, tiny smudges, and you're looking at galaxies as they were when the universe was young.
+F: Telescopes are time machines, really. Astronomers can watch the universe grow up, simply by looking at things farther and farther away.
+J: And you don't need a big telescope to see it. If you've got a good pair of binoculars, the Andromeda smudge you can find tonight is as it was two and a half million years ago.
+F: There's even a bit of this in your own head. It takes your brain about a tenth of a second to process what you see, so everything you perceive is slightly in the past. Your brain compensates by predicting a little way ahead.
+J: Which is why the Hubble Ultra Deep Field is such a famous picture. Hubble stared at a tiny patch of sky, about the size of a grain of sand held at arm's length, which looked empty. And in the picture there were thousands of galaxies, some of them seen as they were when the universe was young.
+F: Every smudge in it is a galaxy, with billions of stars. And that was one tiny speck of sky.
+J: And so, the most distant light we can see is the glow we met on day twenty-two. It's the very oldest picture there is, and we see it as it was thirteen point eight billion years ago, minus four hundred thousand.
 F: And now the weird small thing. Quantum tunnelling.
 J: This one is properly strange. In ordinary life, if you throw a ball at a wall, it bounces back. It never goes through. But in the quantum world, a particle isn't a hard little ball. It's more like a smeared-out wave of probability. And a wave doesn't just stop at a barrier. A little bit of it leaks through.
 F: Which means a particle has a small chance of simply appearing on the other side of a barrier that it doesn't have the energy to climb over.
 J: And this is how the Sun shines. The core of the Sun is about fifteen million degrees. That sounds hot, but it's actually far too cool for two protons to smash together, because they repel each other, both being positive. By the old physics, the Sun shouldn't be able to fuse hydrogen.
 F: But thanks to tunnelling, a few protons sneak through the barrier. The chance of any one pair doing it is tiny. But there are so many protons colliding so many times that enough do it, and the Sun shines.
-J: George Gamow worked this out in nineteen twenty-eight, for the way atoms decay. And it was later applied to stars.
-F: And it's also in your phone. The flash memory that stores your photos works by electrons tunnelling through a thin barrier into a trap. And the scanning tunnelling microscope uses it to feel individual atoms.
-J: The link here is the power of the improbable. Seeing the past means the light's journey stretches back through time. Tunnelling means rare events, repeated trillions of times, add up to something very real.
-F: A bit like the universe being very big and very old, so that unlikely things happen all the time.
-J: Tomorrow, the edge of everything, and the double slit.
-F: See you then.
+J: So the light you see in the Sun, which left it eight minutes ago, would be impossible without a quantum miracle, repeated about ten to the thirty-eight times every second.
+J: And it's also what makes some atoms radioactive. Inside a nucleus, a lump of two protons and two neutrons is held in by the strong force, with an energy barrier it can't climb over. But every so often, it tunnels out. That's how an atom like uranium falls apart, and it's how a smoke detector works, with a tiny piece of americium inside.
+F: George Gamow worked this out in nineteen twenty-eight, for the way some atoms decay. And it was later applied to stars.
+J: And it's also in your phone. The flash memory that stores your photos works by electrons tunnelling through a thin barrier into a trap. And the scanning tunnelling microscope uses it to feel individual atoms, by measuring a tiny current of electrons that leaks across a gap, between a sharp needle and a surface. That won the Nobel Prize in nineteen eighty-six.
+F: And can you tunnel through a wall? In principle, yes. In practice, no. The chance of all the particles in your body doing it at once is so small that if you tried every second for the entire age of the universe, you'd still never see it happen.
+J: Or, as people say, it would take longer than the age of the universe, many times over, so don't try.
+F: The link here is the power of the improbable. Seeing the past means the light's journey stretches back through time. Tunnelling means rare events, repeated trillions of times, add up to something very real.
+J: A bit like the universe being very big and very old, so that unlikely things happen all the time.
+F: And there's one more link. Both are about not trusting your everyday sense. The sky looks like the present, and it isn't. Walls look solid, and they aren't quite.
+J: And that's a good way to look at everything we've covered. The more carefully you look, the stranger the world gets.
+F: Tomorrow, the edge of everything, and the double slit.
+J: See you then.
 
 === DAY 28 | The edge of the universe and wave-particle duality
 J: Morning, everyone. Day twenty-eight of Universe University. I'm James.
 F: And I'm Fiona. The question today is a classic: what's at the edge of the universe?
 J: The honest answer is that nobody has found one. And there may not be one.
-F: Think back to the balloon. If you lived on its surface, you could travel in any direction and never reach an edge. The surface is finite in some ways, but without a boundary. A flat sheet of paper, on the other hand, could go on for ever.
-J: So which is the universe? One way to test it is by measuring the angles of giant triangles. On a flat surface, they add up to a hundred and eighty degrees. On a curved surface, they don't. Using the oldest light in the sky, astronomers have measured this, and the universe appears to be flat, to within a fraction of a percent.
+F: Think back to the balloon. If you lived on its surface, you could travel in any direction and never reach an edge. The surface is finite in some ways, but without a boundary. You could walk for ever and just come back to where you started. A flat sheet of paper, on the other hand, could go on for ever.
+J: So which is the universe? One way to test it is by measuring the angles of giant triangles. On a flat surface, the angles of a triangle add up to a hundred and eighty degrees. On a curved surface, they don't. On a sphere they add up to more, on a saddle shape they add up to less. Using the oldest light in the sky, astronomers have measured this, and the universe appears to be flat, to within a fraction of a per cent.
 F: Which would suggest it's very large, or even infinite. We can only see the observable part, remember, ninety-three billion light-years across. But if the whole universe is flat and infinite, then what we see is only a tiny patch.
-J: And there's no centre, either. As we said, in the balloon picture, every point sees everything move away from it.
-F: So it's not an edge you could arrive at. It's more a horizon. Like on the sea, you can only see as far as the horizon, but the ocean continues beyond it.
+J: Though we can't rule out a finite universe that's just much bigger than the part we can see. Or even one that wraps around, like in an old computer game, where if you go off the right of the screen you come back on the left. People have looked for repeating patterns in the sky, and haven't found any.
+F: And there's no centre, either. As we said, in the balloon picture, every point sees everything move away from it.
+J: So it's not an edge you could arrive at. It's more a horizon. Like on the sea, you can only see as far as the horizon, but the ocean continues beyond it.
+F: And a funny thing about that horizon. It moves. Every year, light from a little further out finally reaches us. So the observable universe slowly grows. Although, with dark energy speeding up the expansion, there's a limit to how much we'll ever see.
 J: Now, the small and weird. Wave-particle duality. We've touched on the idea that tiny things don't behave like little balls.
 F: The best demonstration is the double-slit experiment. You take a barrier with two thin slits, and fire something at it. With water waves, they pass through both slits and make an interference pattern, bands of high and low waves, where they add up and cancel out.
-J: With bullets, you'd just get two stripes, one behind each slit. Fine. But with light, you get the wave pattern. That was shown in eighteen-oh-one by Thomas Young.
-F: And now the strange bit. If you fire electrons, which we think of as particles, one at a time, you'd expect two stripes. But slowly, dot by dot, a wave pattern builds up. As if each electron somehow went through both slits and interfered with itself.
-J: And if you set up a detector to check which slit each electron went through, the pattern disappears, and you get two stripes. As soon as you look, it behaves like a particle.
-F: This has been done with electrons, with atoms, and even with big molecules made of hundreds of atoms. The Nobel-winning physicist Richard Feynman said that this experiment contains the only mystery of quantum mechanics.
-J: Nobody agrees on what it means. There are many interpretations. But the maths works, and has been tested to extraordinary precision.
-F: So the link for today is limits of knowledge. We can't see the edge of the universe, and we can't see which slit the electron went through without changing the result. Both are about what we can and can't know.
-J: Tomorrow, the far future, and why you never really touch anything.
-F: See you then.
+J: With bullets, you'd just get two stripes, one behind each slit. Fine. But with light, you get the wave pattern. That was shown in eighteen-oh-one by Thomas Young, an English polymath, who shone light through two slits and saw alternating bright and dark bands. It settled the argument, for a century, that light is a wave.
+F: And then, in the twentieth century, along came a twist. Einstein showed that light also comes in tiny packets, called photons, which sometimes behave like particles. And so light is both.
+J: And now the strange bit. If you fire electrons, which we think of as particles, one at a time, you'd expect two stripes. But slowly, dot by dot, a wave pattern builds up. As if each electron somehow went through both slits and interfered with itself.
+F: And if you set up a detector to check which slit each electron went through, the pattern disappears, and you get two stripes. As soon as you look, it behaves like a particle.
+J: This has been done with electrons, with atoms, and even with big molecules. In nineteen ninety-nine, a team in Vienna did it with footballs of sixty carbon atoms. More recently, with molecules of tens of thousands of atoms. Each one behaving as a wave, spread out across both slits, until it was detected. The Nobel-winning physicist Richard Feynman said that this experiment contains the only mystery of quantum mechanics.
+F: So why don't we see this in everyday life? Why doesn't a tennis ball act like a wave? Because the wave of something is related to how heavy it is. The heavier the object, the shorter the wavelength. For a tennis ball, it's so small, it's far, far smaller than a proton. We'd never see a thing.
+J: For an electron, though, it's just about the size of an atom, which is why it's noticeable. And that's the secret of why the quantum world looks so odd. It's not that the rules are different for small things. It's just that the effects only show up for light things.
+J: And there's the famous cat. In nineteen thirty-five, the physicist Erwin Schrödinger imagined a cat in a box, with a trigger linked to a single atom, so that the cat is both alive and dead until you open the lid. He didn't think that was how the world works. He was trying to show how absurd it sounded, to apply the quantum rules to everyday things.
+F: And nobody agrees on what it means. There are many interpretations. Some say the particle really is in two places at once, until you measure it. Some say that the universe splits into many versions. Some say there's something we don't yet understand. But the maths works, and has been tested to extraordinary precision.
+J: So the link for today is limits of knowledge. We can't see the edge of the universe, and we can't see which slit the electron went through without changing the result. Both are about what we can and can't know.
+F: And both are a good place to be humble. The universe may be infinite. A single electron may be in two places at once. And yet you're sitting there, on the train, perfectly capable of following all of it.
+J: In terms of the ladder, the edge of the observable universe is the top, around twenty-seven orders of magnitude. And the electron, we said, is at least eighteen below you. Between the two, forty-five steps, and you're in there somewhere, wondering.
+F: Tomorrow, the far future, and why you never really touch anything.
+J: See you then.
 
 === DAY 29 | The far future and why nothing ever touches
 F: Morning. Day twenty-nine. Almost there, I'm Fiona.
 J: And I'm James. Today, we look at the future of the universe. It's a long timeline, so strap in.
-F: Start close. The Sun is getting brighter by about one percent every hundred million years. In roughly a billion years, it'll be bright enough that Earth's oceans start to evaporate. That's a long way off, but it means Earth's habitable window is limited.
-J: In about four to five billion years, the Milky Way and Andromeda collide. Remember our day ten?
-F: And about five billion years from now, the Sun runs out of hydrogen in its core. It will swell into a red giant, swallowing Mercury and Venus, and maybe Earth. Then it'll puff off its outer layers, leaving a small white dwarf, the glowing core.
-J: Further on, star formation in the universe declines. New stars need gas, and the gas is being used up. Perhaps a hundred trillion years from now, the last stars will fade away.
-F: After that, the universe is dark. Dead stars, black holes, and cold dust. And even black holes aren't forever, because of Hawking radiation. Over unimaginable timescales, around ten to the power of a hundred years for the biggest, they'd evaporate.
-J: What's left is a thin, cold soup of particles, spreading out, with nothing happening. That's called the heat death. It's not a bang, it's a whimper.
-F: But it's incredibly far off. The universe is only thirteen point eight billion years old. We're at the very start, really, in a long, bright morning.
-J: Which is a nicely positive way of putting it.
-F: Now, the small one, and it's a lovely twist. Nothing ever touches.
-J: When you sit on a chair, you feel the chair pushing up against you. But what's actually happening? Your atoms don't actually touch the chair's atoms. Remember, atoms are mostly empty space, with a tiny nucleus surrounded by a cloud of electrons.
-F: Electrons have a negative charge, and negative repels negative. So the electron cloud at the surface of you pushes against the electron cloud on the surface of the chair. That push is what you feel as solid.
-J: And there's another thing, called the Pauli exclusion principle. Two electrons can't be in the same state, so they can't just pile on top of each other. It's why matter takes up space at all.
-F: So you're never in contact with the chair. You're floating, a tiny fraction of a nanometre above it, held up by electric repulsion.
-J: A physicist would say that, even when you shake someone's hand, you're not touching it.
-F: Which is rather nice, really. No actual contact, just a very strong handshake of fields.
-J: And the link for today is about emptiness. The far future is a universe emptying out. And your daily life is built on the emptiness inside atoms.
-F: Something to think about next time you sit down.
-J: Tomorrow, our last episode, and it's a big one.
-F: See you then.
+F: Start close. The Sun is getting brighter, by about one per cent every hundred million years. In roughly a billion years, it'll be bright enough that Earth's oceans start to evaporate. That's a long way off, but it means Earth's habitable window is limited.
+J: And remember the Moon, on day three, drifting away by about four centimetres a year? In around six hundred million years, it'll be far enough away that it no longer quite covers the Sun's disc. So the last total solar eclipse will happen then. There'll be a final one, for whoever is around, and after that, eclipses will always leave a ring of the Sun showing.
+F: So today's total eclipses are a bit of luck, a cosmic coincidence of timing, because the Sun is four hundred times wider than the Moon and also four hundred times further away. We happen to live in the era when that's true.
+J: And, if you recall day ten, in about four to five billion years the Milky Way and Andromeda may collide and merge into one big oval galaxy.
+F: And about five billion years from now, the Sun runs out of hydrogen in its core. It will swell into a red giant, swallowing Mercury and Venus, and maybe Earth. Then it'll puff off its outer layers, in a beautiful glowing shell, leaving a small white dwarf, the glowing core, about the size of the Earth.
+J: A teaspoon of white dwarf would weigh a few tonnes. Not as dense as a neutron star, but still pretty extreme. And it will cool, slowly, for trillions of years.
+F: Further on, star formation in the universe declines. New stars need gas, and the gas is being used up. The universe made most of its stars about ten billion years ago, and the rate has been falling ever since. Perhaps a hundred trillion years from now, the last stars will fade away. The small red dwarfs, the dimmest stars, burn their fuel so slowly that they can last trillions of years.
+J: After that, the universe is dark. Dead stars, black holes, and cold dust. And even black holes aren't forever, because of Hawking radiation. Over unimaginable timescales, around ten to the power of a hundred years for the biggest, they'd evaporate.
+F: What's left is a thin, cold soup of particles, spreading out, with nothing happening. That's called the heat death. It's not a bang, it's a whimper.
+J: Though, to be fair, we don't know for sure. If dark energy changes, the ending could be completely different. There are other ideas, in which the universe tears itself apart, or collapses and bounces. We know too little about dark energy to say.
+F: But it's incredibly far off. The universe is only thirteen point eight billion years old. We're at the very start, really, in a long, bright morning. If the universe's whole lifetime, up to the last star going out, were a single day, we'd be about ten seconds after midnight.
+J: Which is a nicely positive way of putting it. We're early.
+F: And that connects back to our calendar on day fifteen. We squashed the past into a year. If you tried to squash the future the same way, with the whole of the past as one year, you'd need several thousand years of calendar, just to reach the last star going out.
+J: Now, the small one, and it's a lovely twist. Nothing ever touches.
+F: When you sit on a chair, you feel the chair pushing up against you. But what's actually happening? Your atoms don't actually touch the chair's atoms. Remember, atoms are mostly empty space, with a tiny nucleus surrounded by a cloud of electrons.
+J: Electrons have a negative charge, and negative repels negative. So the electron cloud at the surface of you pushes against the electron cloud on the surface of the chair. That push is what you feel as solid.
+F: And there's another thing, called the Pauli exclusion principle. Two electrons of the same kind can't be in the same state, so they can't just pile on top of each other. It's why matter takes up space at all.
+J: And it isn't only about chairs. The exclusion principle is the reason atoms don't collapse, and why there are different elements, with electrons stacked up in shells. Without it, all of chemistry would be different, and matter would collapse in on itself.
+F: It's even what holds up a white dwarf star. The electrons in it are packed so tightly that they push back, and that stops the star collapsing any further. Our Sun will end its life, held up by the exclusion principle.
+F: And to feel how empty you are, think back to the neutron star on day nineteen. If you could squeeze all the empty space out of every atom in every person alive, all eight billion of us would fit in a sugar cube.
+J: A sugar cube of humanity, weighing as much as all of us put together. That's how much of you is nothing.
+F: Which sounds like a paradox. How can something that's mostly nothing feel so solid?
+J: Because what you feel isn't the stuff. It's the force. Every time you press on something, you're feeling the electric field of your electrons pushing on its electrons. Friction, stiffness, the springiness of a mattress, are all that same force, in different guises.
+F: So solidity is an illusion, but a robust one, because it comes from one of the strongest forces in nature.
+J: So you're never in contact with the chair. You're floating, a tiny fraction of a nanometre above it, held up by electric repulsion.
+F: A physicist would say that, even when you shake someone's hand, you're not touching it.
+J: Which is rather nice, really. No actual contact, just a very strong handshake of fields. And the same is true of everything you've ever touched. Every hug you've ever had, you've never actually made contact.
+F: And you can see why, in a way, it's a fitting last topic. The far future is a universe emptying out. And your daily life is built on the emptiness inside atoms.
+J: Between them, they bracket the whole thing. Everything we see is somewhere between a universe that will become almost empty, and an atom that already is.
+F: And the ladder. The far future isn't a size, but the white dwarf the Sun will become, at about twelve thousand kilometres across, is seven orders of magnitude bigger than you. And the gap between you and your chair, at about a tenth of a nanometre, is about ten below.
+J: Something to think about next time you sit down.
+F: Tomorrow, our last episode, and it's a big one.
+J: See you then.
 
 === DAY 30 | The Great Attractor and the middle of everything
 J: Good morning. This is day thirty of Universe University. I'm James.
 F: And I'm Fiona. Last episode, and I'm a bit emotional.
-J: Aren't we all. Let's start with a mystery. In the nineteen seventies, astronomers found that our whole Local Group of galaxies, the Milky Way, Andromeda and the rest, is moving through space at about six hundred kilometres a second, relative to the oldest light in the universe.
+J: Aren't we all. Let's start with a mystery. In the nineteen seventies, astronomers noticed that the oldest light in the sky, the glow we met on day twenty-two, is slightly warmer in one direction and slightly cooler in the opposite one. And the reason is that we're moving. Our whole Local Group of galaxies, the Milky Way, Andromeda and the rest, is moving through space at about six hundred kilometres a second, relative to that ancient glow.
 F: That's over two million kilometres an hour. And in a definite direction, towards a patch of sky in the constellation of Norma.
 J: In the nineteen eighties, astronomers realised something big, at least a hundred million light-years away, was tugging on us. They called it the Great Attractor.
 F: The problem is, it's hidden. It lies behind the thickest part of the Milky Way's disc, in a region we call the Zone of Avoidance, where dust and stars make it hard to see through. About a fifth of the sky is blocked like this.
 J: With infrared and radio telescopes, we've been looking through the dust. We've found that the Great Attractor is a huge collection of galaxies, and beyond it, an even bigger concentration, the Shapley Supercluster.
-F: And in twenty fourteen, astronomers mapped the flow of galaxies and found that we sit on the outskirts of a vast structure called Laniakea, a Hawaiian word meaning immense heaven. About five hundred million light-years across, with galaxies all flowing towards its centre.
-J: So we are a speck in a flow. Right, the final small thing. Let's tie the whole month together. The middle of everything.
-F: We've been going up and down from you, a metre or two tall. The biggest thing we can talk about is the observable universe, about nine times ten to the power of twenty-six metres. The smallest is the Planck length, one point six times ten to the minus thirty-five.
-J: So where's the middle? Not in the ordinary sense, but on a scale where each step is ten times bigger. You find the middle by multiplying the biggest and smallest, and taking the square root.
-F: When you do that, you get about a tenth of a millimetre.
-J: About the width of a human hair.
-F: Which is where we started, on day one.
-J: Ha. So the middle of all scales is a hair. And at one point seven metres, we're about four orders of magnitude above the exact middle. Not bad. Out of a range of sixty-two.
-F: So humans are, strangely, nearly in the middle of the scales of the universe. Which is oddly appropriate, given that we're the ones who can look both ways.
-J: Let's recap the month. We went from Everest, a hair, the Earth, a cell. To the Moon, the Sun, bacteria, to the stars, atoms, galaxies, quarks. Gravity, black holes, dark matter, the oldest light, planets around other stars. The speed of light and the machines that build you. The edge of the universe, and the future. And finally, the middle.
-F: And if you've followed along, you've learned some of the biggest ideas in science. Not by memorising, but by building up, one step at a time.
-J: Don't stop. The fridge screen is running a different pair of facts every day for the whole year, so there's loads more to find out.
-F: And go and look at the sky tonight, and think about the oldest light, and the atoms in your eyes that were made in stars.
+F: And in twenty fourteen, astronomers mapped the flow of galaxies and found that we sit on the outskirts of a vast structure called Laniakea, which we met on day twelve, a Hawaiian word meaning immense heaven. About five hundred million light-years across, with galaxies all flowing towards its centre.
+J: So we are a speck in a flow. And the thing I find wonderful is that you can be in a house, in a street, in a town, and feel that you're sitting still. And yet you're moving round the Earth's axis, and round the Sun, and round the galaxy, and through the cosmic web, towards a clump of galaxies you can't see, all at once.
+F: A speck in a flow, in a web, in a universe. Right, the final small thing. Let's tie the whole month together. The middle of everything.
+J: We've been going up and down from you, a metre or two tall. The biggest thing we can talk about is the observable universe, about nine times ten to the power of twenty-six metres. The smallest is the Planck length, one point six times ten to the minus thirty-five.
+F: So where's the middle? Not in the ordinary sense, but on a scale where each step is ten times bigger. You find the middle by multiplying the biggest and smallest, and taking the square root.
+J: When you do that, you get about a tenth of a millimetre.
+F: About the width of a human hair.
+J: Which is where we started, on day one.
+F: Ha. So the middle of all scales is a hair. And at one point seven metres, we're about four orders of magnitude above the exact middle. Out of a range of about sixty-two.
+J: So humans are, strangely, nearly in the middle of the scales of the universe. And that's oddly appropriate, given that we're the ones who can look both ways.
+F: There's a caution here, though. It's just the arithmetic. The universe doesn't care. There's nothing special about the middle of a scale of numbers. But I like it as a way of saying that we are not at an extreme. We're a creature who can see the stars, and also work out what the stars are made of, and what we are made of.
+J: Right. And let's recap the month. We went from Everest and a hair, to the Earth and a cell. To the Moon, the Sun, bacteria, mitochondria, Voyager and the virus. We left the solar system for Proxima Centauri and a protein, and Betelgeuse and DNA. Then the Milky Way, the water molecule, Andromeda, the atom, Virgo, the electron cloud, the cosmic web, and the nucleus.
+F: Then the whole observable universe and the proton, Webb and quarks, the cosmic calendar and the electron, gravity and the neutrino, time and the Planck length, black holes, neutron stars, and stardust.
+J: Dark matter, and the banana, the expanding universe and the cell membrane, the oldest light and the neuron, other worlds and the synapse, the speed of light and the ribosome, the Kardashev scale and ATP, the silence and the genome, the past and tunnelling, the edge and the double slit, the future, and why nothing touches. And finally, the middle.
+F: And what I hope you've noticed, over the thirty days, are the connections. Gravity builds the cosmic web, the nucleus is held by the strong force. Stars forged the atoms in you, and your cells recycle them. The oldest light carries the blueprint of everything, and your DNA carries the blueprint of you. Over and over, the big and the small are two views of the same story.
+J: And if you've followed along, you've learned some of the biggest ideas in science. Not by memorising, but by building up, one step at a time. And that's the secret, I think. Nobody understands the universe all at once. You get there a rung at a time.
+F: Don't stop. The fridge screen is running a different pair of facts every day for a whole year, a bigger thing and a smaller thing, so there's loads more to find out. And if you ever want to go deeper into any of these, pick the one that made you say, hang on, and go and look it up.
+J: And here are three things to try, from the whole month. First, find Orion on a winter night. That reddish star on his shoulder is Betelgeuse, and the light you see left it when Columbus was a young man.
+F: Second, in autumn, find the faint smudge of Andromeda, in the constellation named after her. That light left it two and a half million years ago, and it's the furthest thing you can see with your own eyes.
+J: And third, the easiest, and my favourite. Next time you're holding a glass of water, remember that it holds more molecules than there are stars in the galaxy, that its hydrogen is thirteen point eight billion years old, and that its oxygen was made in a star.
+F: Three little ways of keeping the whole thing with you.
+J: And go and look at the sky tonight, and think about the oldest light, and the atoms in your eyes that were made in stars.
+F: It's been a pleasure. Thank you for listening.
 J: Thanks for listening, and goodbye from Universe University.
 F: Bye!

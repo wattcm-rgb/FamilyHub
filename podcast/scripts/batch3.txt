@@ -6,27 +6,38 @@ J: And I'll warn everyone now, there's a number coming that sounds like a typo.
 F: Go on then.
 J: The observable universe is about ninety-three billion light-years across.
 F: Which is the typo. Because the universe is only thirteen point eight billion years old. So how can anything be ninety-three billion light-years wide? Light hasn't had time to go that far.
-J: Ha, yes, this is the bit that trips everyone up. The answer is that space has been stretching the whole time. The light from the edge of what we can see set off about thirteen point eight billion years ago, but while it was travelling, the space it was crossing kept growing. So the place where that light started is now much, much further away than when it set off.
+J: Ha, yes, this is the bit that trips everyone up. The answer is that space has been stretching the whole time. The light from the edge of what we can see set off about thirteen point eight billion years ago, but while it was travelling, the space it was crossing kept growing. So the place where that light started is now much, much further away than it was when the light set off.
 F: It's like walking along a travelator that's getting longer behind you. You've only walked for a bit, but the start is now miles back.
 J: Exactly that. And the word observable matters. It doesn't mean the universe stops there. It just means that's as far as light has had time to reach us. Beyond that, there may be lots more. We can't see it. Not yet, and in some cases not ever.
-F: And what's in our bubble? Somewhere between a couple of hundred billion and two trillion galaxies. Scientists still argue about the number.
-J: Each with hundreds of millions to trillions of stars.
-F: Every time I say that, it sounds like nonsense.
-J: It does. But here's a way in. Remember our atoms from day ten? The atom was about a tenth of a nanometre. Well, if you counted up every atom in the whole observable universe, you'd get about ten to the power of eighty.
-F: A one with eighty zeros.
-J: Yes. And that's the neat thing. The biggest thing we can see and the smallest bits we've found are connected by that one number. All those galaxies are built from about that many hydrogen atoms, give or take.
-F: So today's smaller thing. The proton.
+J: And one more thing about the stretching. Nothing can travel through space faster than light. But space itself isn't bound by that rule. It can stretch as quickly as it likes. That's why the most distant things we can see are now so much further than thirteen point eight billion light-years.
+F: And it means there's a lot of the universe we'll never see, because the space between us and it is stretching away faster than light can cross it. Which, as a thought, is both sad and rather lovely.
+J: And as for the beginning? In the first few minutes, the whole universe was a hot, dense soup, hot enough to make the simplest atomic nuclei. About three quarters hydrogen, and a quarter helium. That's still the recipe today. Everything else, the carbon, the oxygen, all the rest, came later, from stars.
+F: Which we'll come to. Here's another way to say it. Everyone, everywhere in the universe, has their own bubble. Each bubble is centred on the person looking. So the edge of our bubble isn't a wall. It's more like a horizon at sea. You can't see past it, but that doesn't mean the ocean stops.
+J: Lovely. So what's inside our bubble? Somewhere between a couple of hundred billion and two trillion galaxies. Scientists still argue about the number.
+F: Each with hundreds of millions to trillions of stars.
+J: Every time I say that, it sounds like nonsense.
+F: It does. But here's a way in. Remember our atoms from day ten? The atom was about a tenth of a nanometre. Well, if you counted up every atom in the whole observable universe, you'd get about ten to the power of eighty.
+J: A one with eighty zeros.
+F: Yes. And that's the neat thing. The biggest thing we can see, and the smallest bits we've found, are connected by that one number. All those galaxies are built from about that many hydrogen atoms, give or take.
+J: And what is the stuff? We should be honest about this. Everything we've talked about so far, the stars, the planets, the gas, you and me, is only about five per cent of the universe. About a quarter is something called dark matter, and nearly seventy per cent is dark energy. We'll meet both properly in a few days.
+F: So the observable universe is mostly made of things we haven't yet worked out.
+J: Which is, in a way, exciting. Because we know there's more to find out.
+F: So, today's smaller thing. The proton.
 J: The proton. It's at the heart of every atom's nucleus, which we saw yesterday. About one point seven femtometres across.
 F: And a femtometre?
 J: A millionth of a billionth of a metre. A single hair is about forty billion protons wide.
+J: Here's a number to go with that. The Sun contains about ten to the fifty-seven protons, all of them in the sort of tidy, unbreakable bundles we've been talking about. And the Sun is one of hundreds of billions in the galaxy, in one of hundreds of billions of galaxies.
+F: So that's where the ten to the eighty comes from. It's an unimaginable pile of very, very small things.
 F: Right. So very small. But there's loads going on inside. A proton isn't a solid ball. It's three quarks, two called up and one called down, buzzing around, held together by particles called gluons.
-J: And we'll meet quarks properly tomorrow. For now, here's the astonishing thing. Protons seem to last for ever. People have built giant tanks of water, underground, with sensors all around, watching for a single proton to fall apart. They've waited years. Nothing. So we know a proton lasts for at least ten to the power of thirty-four years.
+J: And we'll meet quarks properly tomorrow. For now, here's the astonishing thing. Protons seem to last for ever. People have built giant tanks of water, deep underground, with sensors all around, watching for a single proton to fall apart. They've waited years. Nothing. So we know a proton lasts for at least ten to the power of thirty-four years.
 F: That's far, far longer than the universe has been around.
-J: Trillions of trillions of times longer, yes. So the hydrogen atoms made in the Big Bang, which are just one proton and one electron, will mostly still be around long after the last star has gone out.
+J: Trillions of trillions of times longer, yes. Which sounds like a very specific thing to go and check. But some theories of physics say protons should very slowly decay, and so the tanks are a test of those theories. So far, the protons haven't budged.
+F: So the hydrogen atoms made in the Big Bang, which are just one proton and one electron, will mostly still be around long after the last star has gone out.
+J: In terms of the ladder, the observable universe is about twenty-seven orders of magnitude up. The proton about fifteen down. That's forty-two steps between them.
 F: Which is a lovely link to today. The biggest thing, the observable universe, and the smallest stable thing, the proton, both are in some sense the oldest things we know.
-J: The protons in your body, and especially the hydrogen, date from the first fraction of a second after the Big Bang. You're carrying around thirteen point eight billion year old pieces.
-F: That's a bit humbling. I'm going to think about that on my commute.
-J: Do. And tomorrow, we go and look at the observable universe through the best telescope ever built, and then we go inside the proton.
+J: The protons in your body, and especially the hydrogen, were forged in the very first fraction of a second after the Big Bang. The nuclei of the hydrogen in your water, in your cells, are about thirteen point eight billion years old.
+F: You're carrying around thirteen point eight billion year old pieces. Which is a bit humbling. I'm going to think about that on my commute.
+J: Do. And tomorrow, we go and look at the early universe through the best telescope ever built, and then we go inside the proton.
 F: See you then.
 J: Bye.
 
@@ -34,79 +45,113 @@ J: Bye.
 J: Good morning, welcome to day fourteen of Universe University. I'm James.
 F: And I'm Fiona. We're two weeks in! Yesterday: the observable universe, ninety-three billion light-years wide, and the proton, which seems to last for ever.
 J: Today, a bit of engineering. The James Webb Space Telescope. Which, Fiona, I know you're a fan of.
-F: I am a huge fan. It's possibly the most ambitious machine humans have ever launched. A mirror six and a half metres across, which is too big to fit in any rocket, so they had to fold it up like origami.
-J: It's made of eighteen hexagonal segments, each coated in a thin layer of gold. Gold, because gold is brilliant at reflecting infrared light.
-F: And infrared is the key. Webb doesn't see the way our eyes do. It sees heat. And there's a reason for that, and it goes back to something we mentioned in the Hubble stuff. Redshift.
-J: Right. Remember, when light travels through expanding space, it gets stretched. The light from the very earliest galaxies started out as visible light, or even ultraviolet, but by the time it reaches us it's been stretched all the way to infrared.
+F: I am a huge fan. It's possibly the most ambitious machine humans have ever launched. A mirror six and a half metres across, which is too big to fit in any rocket, so they had to fold it up, like origami.
+J: It's made of eighteen hexagonal segments, each coated in a thin layer of gold. Gold, because gold is brilliant at reflecting infrared light. And the layer is so thin that all the gold on all eighteen mirrors would fit inside a golf ball.
+F: And infrared is the key. Webb doesn't see the way our eyes do. It sees heat. And there's a reason for that, and it comes down to something called redshift.
+J: Right. Here's the idea. Remember that space is stretching. When light travels through stretching space, the light gets stretched too. Stretched light has a longer wavelength, and for visible light, longer means redder.
+F: So the light from the very earliest galaxies started out as visible light, or even ultraviolet. But on its thirteen-billion-year journey, it's been stretched, so much that by the time it reaches us, it's in the infrared.
+J: Infrared is just light that's too red for our eyes to see. It's the light that you give off yourself, as heat. If you've ever seen a thermal camera, that's what it picks up.
 F: So to see the first galaxies, you need an infrared telescope.
-J: And to see faint infrared, you need to be incredibly cold. Otherwise your own telescope would glow with heat and drown out the signal. So Webb has a sunshield the size of a tennis court, five layers thick, like a giant parasol. The side facing the Sun gets above eighty degrees Celsius. The side with the mirrors gets down to about minus two hundred and thirty.
-F: And it sits a million and a half kilometres from Earth, at a spot called a Lagrange point, where the Sun's and Earth's gravity balance out.
-J: It launched on Christmas Day, twenty twenty-one, and I remember there were about three hundred and forty things that all had to work perfectly. Any single one failing would've been the end.
-F: And they all worked. And what Webb's found! Galaxies as they were just three hundred million years after the Big Bang. Galaxies which seem too big and too bright to have formed so soon. Astronomers are still arguing about what that means.
-J: It's the sort of thing a good discovery does. It makes everyone go back and rethink.
-F: Now, smaller. Quarks.
-J: Quarks. Last time we said a proton has three of them. There are six types, with wonderful names. Up, down, charm, strange, top and bottom.
-F: Only up and down matter for ordinary stuff. Everything you've ever touched is made of up quarks, down quarks and electrons.
-J: And the weirdest thing about quarks is that you can never see one on its own. They're locked inside protons and neutrons. If you try to pull two quarks apart, the force between them gets stronger, like stretching a very stiff elastic band. And eventually the energy you put in is so great that it makes a brand new pair of quarks appear, and then you've just got two things, each with their own quarks.
+J: And to see faint infrared, you need to be incredibly cold. Otherwise, your own telescope would glow with heat and drown out the signal. So Webb has a sunshield the size of a tennis court, five layers thick, like a giant parasol. The side facing the Sun gets above a hundred degrees Celsius. The side with the mirrors gets down to about minus two hundred and thirty.
+F: A temperature difference of over three hundred degrees, held apart by five sheets of plastic film, each about as thin as a human hair.
+J: And it sits a million and a half kilometres from Earth, in a spot called a Lagrange point, where the Sun's and Earth's gravity combine so that it can sit in step with the Earth as they both go round the Sun. From there, the Sun, the Earth and the Moon are all on the same side, so one sunshield blocks all three.
+F: It launched on Christmas Day, twenty twenty-one, and there were about three hundred and forty things that all had to work perfectly. Any single one failing would have been the end.
+J: And they all worked. It took two weeks of nail-biting, as the mirror and shield unfolded in deep space, with nobody able to go and fix anything.
+F: And what it's found! Galaxies as they were just three hundred million years after the Big Bang. Galaxies that seem too big and too bright to have formed so soon. Astronomers are still arguing about what that means.
+J: It's the sort of thing a good discovery does. It makes everyone go back and rethink. It's also looked at the atmospheres of planets around other stars, and found carbon dioxide, and water vapour.
+F: And how sharp is it? NASA likes to say that Webb could spot a bumblebee as far away as the Moon. Or at least, the heat from one.
+J: Now, smaller. Quarks.
+F: Quarks. Last time we said a proton has three of them. There are six types, with wonderful names. Up, down, charm, strange, top and bottom.
+J: Only up and down matter for ordinary stuff. Everything you've ever touched is made of up quarks, down quarks, and electrons. A proton is two ups and a down. A neutron is one up and two downs.
+F: The other four are heavier, and they only show up in very high-energy collisions, in cosmic rays, or in giant machines like the Large Hadron Collider. They fall apart almost at once.
+J: And the weirdest thing about quarks is that you can never see one on its own. They're locked inside protons and neutrons. If you try to pull two quarks apart, the force between them gets stronger, like stretching a very stiff elastic band. And eventually, the energy you put in is so great, that it makes a brand new pair of quarks appear, and so you end up with two things, each with their own quarks.
 F: So you can't ever isolate one. It's like trying to find the end of a piece of string that has no ends.
-J: And here's a fact I love. The three quarks inside a proton only account for about one percent of its mass.
-F: One percent? Where's the rest?
-J: The rest is energy. The energy of the gluons and the motion of the quarks, buzzing around in there. Einstein's famous equation, E equals m c squared, says that energy and mass are the same thing. So almost all of the weight of the stuff you're made of is just energy, bound up inside protons.
+J: And here's a fact I love. The three quarks inside a proton only account for about one per cent of its mass.
+F: One per cent? Where's the rest?
+J: The rest is energy. The energy of the gluons, and the motion of the quarks, buzzing around in there. Einstein's famous equation, E equals m c squared, says that energy and mass are really the same thing. So almost all of the weight of the stuff you're made of is just energy, bound up inside protons.
 F: So when you step on the scales, you're mostly weighing the energy of the strong force.
 J: You are. Which is a good thing to remember at breakfast.
-F: Today's link, then. Webb sees the oldest light, and quarks are the deepest layer we've found. Both are about looking really, really hard, with a very big, very clever instrument. The Large Hadron Collider is the Webb of the quark world.
-J: Tomorrow, we squash the whole history of the universe into a year, and meet the electron.
-F: See you then.
-J: Bye now.
+F: And how do we know any of it? Because physicists smashed protons into each other, at nearly the speed of light, and looked at the debris. The Large Hadron Collider, near Geneva, is a ring twenty-seven kilometres round, buried underground. It's the biggest machine ever built, and it's in effect a microscope for the very small.
+J: And so today's link. Webb sees the oldest light, and the Large Hadron Collider sees the smallest pieces. Both are about looking really, really hard, with a very big, very clever instrument. Webb is the telescope of the big. The Collider is the microscope of the small.
+F: And the ladder. Webb's farthest galaxies are, in light-travel distance, around twenty-six orders of magnitude up. A quark is about eighteen down. Forty-four steps, all told.
+J: One thing to take away. When you look at a photo from Webb, the dots of light you see are galaxies, shining thirteen billion years ago, and the very same stuff, the quarks, is in the screen you're looking at it on.
+F: Tomorrow, we squash the whole history of the universe into a year, and meet the electron.
+J: See you then.
+F: Bye!
 
 === DAY 15 | The cosmic calendar and the electron
 F: Welcome back. It's day fifteen of Universe University, we're halfway through, and I'm Fiona.
 J: And I'm James. And I'll say, Fiona, today is one of my favourites.
 F: Mine too. Because it's a way of making time make sense. We've been talking in billions of years, which is impossible to feel. So let's squash all of it into one calendar year.
-J: Carl Sagan made this famous. The Big Bang is midnight, the first of January. And now is midnight, the thirty-first of December. Thirteen point eight billion years, in three hundred and sixty-five days.
-F: Okay. So the very first stars turn up within the first week or so. The Milky Way forms in the spring. Then it's quiet, loads of time passes with nothing very exciting happening. Stars live, stars die, and make the heavy elements.
-J: The Sun and the Earth don't appear until the start of September. Think about that. Two-thirds of the whole year has gone by.
-F: Life starts pretty soon, late September. Just single cells. Then nothing much for ages. The oxygen revolution is in late October. And then really complex animals don't show up until the middle of December, around the seventeenth, in the Cambrian explosion.
-J: Dinosaurs turn up around Christmas. And they're gone by the thirtieth.
-F: And we arrive about eleven minutes before midnight on New Year's Eve.
-J: Eleven minutes. Our entire species. Farming, cities, everything we've ever built, is in the last twenty-three seconds or so. And all of recorded history, from the first pyramids, is the last eleven seconds before midnight.
+J: Carl Sagan made this famous. The Big Bang is midnight, on the first of January. And now, today, is midnight, on the thirty-first of December. Thirteen point eight billion years, in three hundred and sixty-five days. So one day on this calendar is about thirty-eight million years. One second is about four hundred and thirty years.
+F: Okay, so the very first stars turn up within the first few weeks. Then the first galaxies. Then it goes quiet, for ages. Stars live, stars die, and make the heavy elements. Not much seems to happen, but in fact it's the long, slow work of building the ingredients.
+J: The Sun and the Earth don't appear until the start of September. Think about that. Two-thirds of the whole year has gone by before our planet exists.
+F: Life starts pretty soon after that, in late September. Just single cells. Then nothing much for ages. Remember the bacteria, back on day four? They have the planet to themselves for most of the autumn.
+J: The oxygen revolution, when those bacteria started pumping oxygen into the air, is in late October. And then really complex animals don't show up until the middle of December, around the seventeenth, in what's called the Cambrian explosion.
+F: Dinosaurs turn up around Christmas. And they're gone by the thirtieth.
+J: And mammals get a bit of room. Then, on the thirty-first of December, the evening of New Year's Eve, things start happening very fast.
+F: We arrive about eleven minutes before midnight. That's our species, modern humans.
+J: Eleven minutes. And we've done everything in that. Farming, cities, writing, everything we've ever built, is in the last twenty-three seconds or so. And all of recorded history, from the first pyramids, is the last eleven seconds before midnight.
+F: And the whole industrial revolution, steam engines and trains and electricity and aeroplanes and computers, is about half a second.
+J: And your own life. If you're eighty years old, your whole life is under a fifth of a second. A blink.
 F: What always gets me is that everything you know about, every person who has ever lived, is crammed into the last few seconds of the year.
 J: And it's a good reminder of how new we are. The universe has been getting on perfectly well for most of its life without us.
-F: Now the smaller thing, which turns out to be about something that's been there the whole time. The electron.
-J: The electron is the lightest particle that you're made of. It's about one eighteen-hundredth of the mass of a proton. Remember, the proton is about one point seven femtometres wide, and the electron? As far as anyone can tell, it has no size at all. It's a point.
-F: Which sounds like a cheat.
-J: It does, but every experiment we've done to measure its size just gets a smaller and smaller upper limit. It's smaller than a billionth of a billionth of a millimetre, at the very least.
-F: And all electrons are identical. Not similar. Identical. An electron in your finger is exactly the same as one in a star a billion light-years away.
-J: That led to a very famous silly idea. In the nineteen-forties, the physicist John Wheeler suggested to his student Richard Feynman that perhaps there's only one electron in the whole universe, bouncing backwards and forwards through time, looking like many.
-F: That's quite a thought for the commute.
-J: Ha. It isn't taken literally any more, but it shows how strange it is that all electrons are the same.
-F: So what do electrons do for us? Well, everything. They're what make chemistry work, every bond between atoms is electrons being shared or swapped. And electricity itself is just electrons moving through a wire.
+F: But there's another side to it. Because the calendar only goes up to now. The Sun has another five billion years or so. If you extended the calendar into next year, you'd find we are still in the first few weeks of January. Life, on this scale, is only getting going.
+J: A lovely thought. Now, the smaller thing, which turns out to be about something that's been there the whole time. The electron.
+F: The electron is the lightest of the particles you're made of. It's about one eighteen-hundredth of the mass of a proton. Remember, the proton is about one point seven femtometres wide, and the electron? As far as anyone can tell, it has no size at all. It's a point.
+J: Which sounds like a cheat.
+F: It does, but every experiment we've done to measure its size just gets a smaller and smaller upper limit. It's smaller than a billionth of a billionth of a millimetre, at the very least. And it hasn't been found to have any size yet.
+J: And it was the first fundamental particle ever found. In eighteen ninety-seven, J. J. Thomson, in Cambridge, was studying the glowing beams inside special glass tubes, the same sort that later lit up old television sets. He showed the beams were streams of tiny particles, far lighter than any atom. We now call them electrons.
+F: So the old cathode-ray telly was, in effect, a machine for firing electrons at a screen.
+J: And all electrons are identical. Not similar. Identical. An electron in your finger is exactly the same as one in a star a billion light-years away.
+F: That led to a very famous silly idea. In the nineteen-forties, the physicist John Wheeler suggested to his student Richard Feynman that perhaps there's only one electron in the whole universe, bouncing backwards and forwards through time, looking like many.
+J: That's quite a thought for the commute.
+F: It isn't taken literally any more, but it shows how strange it is that all electrons are the same.
+J: So what do electrons do for us? Well, everything. They're what make chemistry work. Every bond between atoms is electrons being shared or swapped.
+F: And electricity itself is electrons moving through a wire. But here's the surprise. In a wire, the electrons themselves drift along really slowly, at a fraction of a millimetre per second, slower than a snail.
+J: Then how does the light come on the instant you flick the switch?
+F: Because the wire is already full of electrons. It's like a pipe full of marbles. When you push a marble in at one end, one comes out the other almost immediately, even though each individual marble has barely moved.
 J: And light! When an electron in an atom drops from a high energy level to a lower one, it gives out a tiny packet of light. That's the glow in a neon sign, the colour in a firework, and the light of every star.
-F: So the link for today: the calendar and the electron are both about patience and repetition. Billions of years of tiny events adding up. Billions upon billions of electrons, all doing the same trick.
-J: Tomorrow we meet gravity, and a particle which goes through you without noticing.
-F: See you then!
+F: And it's the electrons which carry out the sums in your phone, and in your brain. Nerve signals involve charged atoms moving, rather than electrons, but the principle's much the same. Little charges, shifting, carrying information.
+J: So the link for today: the calendar and the electron are both about patience and repetition. Billions of years of tiny events adding up. And billions upon billions of electrons, all doing the same trick.
+F: And in terms of the ladder, today's an odd one, because the calendar is about time, not size. But if you want a number: the electron is at least eighteen orders of magnitude smaller than you, and possibly more, since we can't say how small it is.
+J: And you can take one thing from today. Next time you look at your watch, remember that the whole of recorded history is about the last eleven ticks of the calendar's clock. We're very new.
+F: Tomorrow we meet gravity, and a particle which goes through you without noticing.
+J: See you then.
+F: Bye!
 
 === DAY 16 | Gravity and the neutrino
 J: Morning, everyone. Day sixteen of Universe University. I'm James.
 F: And I'm Fiona. And the thing I'd like to start with is a question. What is gravity?
 J: Ha, easy one to start. Right. Well, most of us picture it as a pull. A force that attracts things. And that's how Isaac Newton described it, in sixteen eighty-seven. Everything with mass pulls on everything else with mass.
-F: And for ordinary life that's perfect. It's how we work out how a ball flies, or how a satellite orbits.
-J: But Einstein went deeper. In nineteen fifteen, he said gravity isn't really a pull at all. It's the shape of space and time. Heavy things bend the fabric of space-time around them, and other things then just follow the curves.
+F: And for ordinary life, that's perfect. It's how we work out how a ball flies, or how a satellite orbits. It's why the Moon goes round the Earth, and the Earth round the Sun. Newton's idea explained the whole solar system.
+J: And it's weaker the further apart things are. Double the distance, and the pull drops to a quarter. That's why the Sun, which is vastly heavier, holds sway over the planets, while its pull on you is far weaker than the Earth's. And the Moon's own gravity, at its surface, is only about a sixth of the Earth's.
+F: Which is why, on the Moon, an astronaut called David Scott, on Apollo fifteen, dropped a hammer and a feather together, and they hit the ground at exactly the same time.
+J: Lovely. And in the end, that's something that Einstein explained. In nineteen fifteen, he said gravity isn't really a pull at all. It's the shape of space and time. Heavy things bend the fabric of space-time around them, and other things then just follow the curves.
 F: The classic picture is a bowling ball on a trampoline. It makes a dip, and if you roll a marble past, it curves towards the ball. The marble isn't being pulled. It's just following the curve of the sheet.
-J: And that picture's been tested. Light bends around the Sun. Mercury's orbit swings round in a way Newton couldn't explain. And in twenty fifteen, we detected ripples in space-time, gravitational waves, from two black holes colliding.
-F: Here's the thing that surprises people. Gravity is by far the weakest of the four fundamental forces.
-J: Weakest by a mile. A little fridge magnet can pick up a paperclip against the pull of the whole Earth. It's only because gravity always pulls and never pushes, and because planets have so much stuff, that it adds up to something that matters.
+J: And that picture has been tested, again and again. Light bends around the Sun. Mercury's orbit swings round in a way that Newton couldn't explain. And in twenty fifteen, we detected ripples in space-time, called gravitational waves, from two black holes colliding, over a billion light-years away.
+F: And the signal was tiny. It stretched and squeezed the four-kilometre arms of the detectors in America by about a thousandth of the width of a proton. That's one of the most delicate measurements ever made.
+J: Here's the thing that surprises people. Gravity is by far the weakest of the four fundamental forces.
+F: Weakest by a mile. A little fridge magnet can pick up a paperclip against the pull of the whole Earth. It's only because gravity always pulls and never pushes, and because planets have so much stuff, that it adds up to something that matters.
+J: Whereas electric charge comes in two kinds, positive and negative. They cancel out, so most things are neutral. Gravity doesn't cancel. It just keeps on adding up. And that's why it's in charge at the scale of planets, stars and galaxies.
 F: And it's the force that built everything we've talked about. Planets, stars, galaxies, even the cosmic web. All gravity, slowly gathering things together over billions of years.
-J: Now the smallest thing today is the neutrino. This is a particle that has a really peculiar life.
-F: It was predicted in nineteen thirty by Wolfgang Pauli, who was so embarrassed to have suggested a particle that nobody could detect that he said it was something a theorist should never do.
+J: Now, the smallest thing today is the neutrino. This is a particle with a really peculiar life.
+F: It was predicted in nineteen thirty by a physicist called Wolfgang Pauli. He had a problem. When certain atoms fall apart, some energy seemed to go missing. So he suggested there must be a tiny invisible particle carrying it away. And he was so embarrassed to suggest a particle nobody could detect, that he said he'd done something a theorist should never do.
 J: And it was only found in nineteen fifty-six, because neutrinos barely interact with anything. They feel the weak force and gravity, and nothing else.
 F: How many are there? Right now, about sixty-five billion neutrinos from the Sun are passing through every square centimetre of your body. Every second.
-J: And you can't feel a single one. Almost all of them pass through the entire Earth without hitting a single thing.
-F: So how on earth do we catch them?
-J: With huge, patient detectors. Giant tanks of very pure water, or ice, buried deep underground or in Antarctic ice, surrounded by thousands of sensors. Once in a very long while, a neutrino bumps into an atom and produces a tiny flash of light. And there's a detector in Japan with fifty thousand tonnes of water.
-F: And they've discovered something remarkable. Neutrinos have a tiny mass. For a long time everybody thought they had none. But they change type as they travel, which can only happen if they have some mass. That discovery won the Nobel Prize in twenty fifteen.
-J: Here's a link, then. Gravity is the weakest force, and the neutrino is the most ghostly particle. Both are almost unnoticeable on the human scale, and yet one shaped the universe and the other lets us see inside the Sun.
-F: Right, because the neutrinos from the Sun's core reach us eight minutes after they're made, and they tell us what's happening at the very centre.
+J: Sixty-five billion, through a thumbnail's worth of skin, every second. And you can't feel a single one. Almost all of them pass through the entire Earth without hitting a single thing.
+F: In fact, a neutrino could pass through a wall of lead a light-year thick, and most likely come out the other side.
+J: So how on earth do we catch them?
+F: With huge, patient detectors. Giant tanks of very pure water, or ice, buried deep underground, or in Antarctic ice, surrounded by thousands of sensors. Once in a very long while, a neutrino bumps into an atom and produces a tiny flash of light. There's a detector in Japan with fifty thousand tonnes of water. And another at the South Pole that uses a whole cubic kilometre of ice.
+J: And a famous moment came in nineteen eighty-seven. A star exploded in a small galaxy next door to ours. A burst of neutrinos from it reached the Earth, and a few detectors caught about two dozen of them. That was a few hours before the light of the explosion arrived.
+F: Because neutrinos escape from the dying star's core immediately, while the light has to fight its way out through the star's outer layers.
+J: And they've discovered something remarkable. Neutrinos have a tiny mass. For a long time, everybody thought they had none. But they change type as they travel, which can only happen if they have some mass. That discovery won the Nobel Prize in twenty fifteen.
+F: Tiny, but not zero. A neutrino has less than a millionth of the mass of an electron, more or less. Yet there are so many neutrinos in the universe that they may add up to roughly as much mass as all the stars.
+F: And neutrinos aren't only from the Sun. The Big Bang left behind a sea of them. There are a few hundred in every thimbleful of space, drifting through everything, all the time.
+J: A sea of ghosts. Here's a link, then. Gravity is the weakest force, and the neutrino is the most ghostly particle. Both are almost unnoticeable on the human scale, and yet one shaped the universe, and the other lets us see inside the Sun.
+F: Right, because the neutrinos from the Sun's core reach us eight minutes after they're made, and they tell us what's happening at the very centre. Light takes tens of thousands of years to get out of the core. Neutrinos come straight out.
+J: And so what you're asking is, what does it all mean for you? Every second, you're held to the Earth by gravity, and you're being passed through by billions of particles that don't notice you.
+F: A lovely thought for the commute.
 J: Tomorrow, how gravity changes time, and the smallest possible length.
 F: See you then.
 
@@ -115,46 +160,75 @@ F: Good morning. Day seventeen of Universe University. I'm Fiona.
 J: And I'm James. And Fiona, I'd like to start today with a bit of a mind-bender. Time isn't the same everywhere.
 F: This follows on from yesterday. Einstein said gravity is the bending of space and time. And one result of that is that time itself runs at different speeds in different places.
 J: Where gravity is stronger, time runs slower. It's tiny on Earth. But it's real, and we've measured it. If you put one very accurate atomic clock on the floor and another on a shelf a metre higher, the upper one ticks very slightly faster.
-F: By a minuscule amount. But we can measure it.
-J: And it matters for something you use every day. The GPS in your phone.
+F: By a minuscule amount. But we can measure it. Recently, physicists have built clocks so precise that they can detect the difference in time across a height of about a millimetre.
+J: So let's make it personal. If you live on a mountaintop, three thousand metres up, instead of at sea level, then over an eighty-year life, you'd age about a thousandth of a second more than your twin down in the valley.
+F: A thousandth of a second. Not exactly a reason to move.
+J: No. But it matters for something you use every day. The GPS in your phone.
 F: Go on.
-J: The satellites that give you your location are about twenty thousand kilometres up. There, gravity is weaker, so their clocks run faster, by about forty-five millionths of a second every day. But they're also moving fast, around fourteen thousand kilometres an hour, and from special relativity, fast-moving clocks run slow. That takes off about seven millionths of a second.
+J: The satellites that give you your location are about twenty thousand kilometres up. There, gravity is weaker, so their clocks run faster, by about forty-five millionths of a second every day. But they're also moving fast, around fourteen thousand kilometres an hour, and from Einstein's other theory, special relativity, fast-moving clocks run slow. That takes off about seven millionths of a second.
 F: So in the end, the clocks gain about thirty-eight millionths of a second a day.
-J: Which sounds nothing. But GPS works by timing radio signals, and light travels about three hundred metres in a millionth of a second. So if engineers hadn't corrected for it, your position would drift by about ten kilometres every day.
-F: So your sat-nav's working thanks to Einstein.
-J: Exactly. And here's an odd one. Because of this, the core of the Earth is about two and a half years younger than the surface. Over four and a half billion years, the centre has ticked slightly slower.
-F: That's brilliant. Now, the small thing, and it's really a limit. The Planck length.
+J: Which sounds like nothing. But GPS works by timing radio signals, and light travels about three hundred metres in a millionth of a second. So if the engineers hadn't corrected for it, your position would drift by about ten kilometres every day.
+F: So your sat-nav works thanks to Einstein.
+J: And astronauts on the International Space Station are a gentle example, too. They're moving fast, which slows their clocks, and they're a bit higher up, which speeds them up. The speed wins. After six months up there, an astronaut is about a hundredth of a second younger than the rest of us.
+F: Hardly a fountain of youth.
+J: Exactly. Every time you ask your phone to get you home, it's quietly running relativity, in the background.
+F: And here's an odd one. Because of this effect, the core of the Earth is about two and a half years younger than the surface. Over four and a half billion years, the centre has ticked slightly slower.
+J: That's brilliant. And it gets more dramatic as gravity gets stronger. Near a neutron star, time runs noticeably slower. And near a black hole's edge, it can almost stop. We'll get there tomorrow.
+F: Now, the small thing, and it's really a limit. The Planck length.
 J: Okay. This is the smallest length that physics has any chance of making sense of. It's about one point six times ten to the minus thirty-five metres.
-F: That's a decimal point, then thirty-four zeroes, then a one and a six.
-J: And it comes from combining three of the most basic numbers in nature. The speed of light, the strength of gravity, and a number that governs quantum physics called Planck's constant. Put them together, and out pops a length.
-F: To get a feeling for how small, imagine that a single atom was blown up to the size of the whole observable universe. In that picture, one Planck length would be roughly the length of a football pitch.
-F: What happens at the Planck length? Honestly, nobody knows. Our two best theories, general relativity for the very big and quantum physics for the very small, stop agreeing there. Space and time might be foamy, or grainy, or made of something else we haven't imagined.
-J: It's one of the great unsolved problems in science. A theory that combines the two is called quantum gravity, and many of the best minds are working on it.
+F: That's a decimal point, then thirty-four zeros, then a one and a six.
+J: And it comes from combining three of the most basic numbers in nature. The speed of light, the strength of gravity, and a number that governs quantum physics, called Planck's constant. Put them together, and out pops a length. Nobody chose it. It just falls out of the maths.
+F: And it's named after Max Planck, who started quantum physics in nineteen hundred.
+J: To get a feeling for how small it is, remember the proton, at about a femtometre. The Planck length is twenty orders of magnitude smaller than that. Twenty steps down the ladder from the thing that's already almost too small to picture.
+F: Here's another way: imagine a single atom blown up to the size of the whole observable universe. In that picture, one Planck length would be roughly the length of a football pitch.
+J: Which is just a way of saying that it's absurdly small.
+F: What happens at the Planck length? Honestly, nobody knows. Our two best theories, general relativity for the very big, and quantum physics for the very small, both work brilliantly, but they stop agreeing with each other at this scale. Space and time might be foamy, or grainy, or made of something else we haven't imagined.
+J: There's a hand-waving reason why it's a limit, too. To see something smaller, you need to probe it with light of a shorter and shorter wavelength, and shorter wavelengths carry more and more energy. At about the Planck length, the energy you'd need to cram into that tiny space is so large that it would collapse into a black hole, and swallow the thing you were trying to look at.
+F: So the universe seems to have a built-in blur, if you try to look too closely.
+J: It's one of the great unsolved problems in science. A theory that combines the two is called quantum gravity, and many of the best minds in physics are working on it.
+F: There's also a Planck time, which is the time it takes light to cross one Planck length. It's about ten to the minus forty-three seconds. And it matters, because it's the earliest moment of the universe that our theories can say anything about. Before that, we have to say, we don't know.
+J: So the question of what came before, or even what happened in the first Planck time, is one the physicists can't yet answer.
 F: There's a lovely link here with today's first topic. Time and space bending, and a length so small that space and time might not make sense. Both are about the edges of what Einstein could explain.
 J: And we're already seventeen days in, with a long way still to go, yet here we are at the limits of known physics.
-F: Tomorrow, the most extreme object in the universe, a black hole, and a count of all the atoms in you.
-J: See you then.
+F: It's a good reminder that the story isn't finished. Everything we've done on this course is an answer, and also a question.
+J: And the scale of the ladder. The Planck length is about thirty-five orders of magnitude below you. That's the very bottom of the ladder. We are not going to go below that, because nobody knows what's down there.
+F: And we've also nearly reached the top of the ladder, at the edge of the observable universe. So the next stretch of the course is about what's in between, and what it all means.
+J: Tomorrow, the most extreme object in the universe, a black hole, and a count of all the atoms in you.
+F: See you then.
+J: Bye for now.
 
 === DAY 18 | Black holes and the atoms in you
 J: Morning. Day eighteen of Universe University. I'm James.
-F: And I'm Fiona. Yesterday: how gravity slows down time, and the Planck length, the smallest thing there is. Today, gravity at its absolute extreme.
+F: And I'm Fiona. Yesterday: how gravity slows down time, and the Planck length, the smallest length physics can handle. Today, gravity at its absolute extreme.
 J: Black holes. Fiona, can you give us the idea?
-F: Sure. Imagine you want to throw something off the Earth and never see it again. You'd need to throw it at eleven kilometres a second. That's escape velocity. Now, if you squash the Earth smaller and smaller, the escape velocity goes up and up. If you could squeeze Earth to the size of a marble, about nine millimetres across, the escape velocity would be the speed of light.
+F: Sure. Imagine you want to throw something off the Earth, and never see it again. You'd need to throw it at eleven kilometres a second. That's called escape velocity. Now, if you squash the Earth smaller and smaller, the escape velocity goes up and up. If you could squeeze the Earth to the size of a marble, about nine millimetres across, the escape velocity would be the speed of light.
 J: And nothing is faster than light. So nothing could get out. That's a black hole. Not a hole, really, more a point of no return.
-F: The edge is called the event horizon. For a black hole with the mass of our Sun, it's about three kilometres from the centre.
-J: And how do they form? When really massive stars run out of fuel, the core collapses under its own gravity. If it's heavy enough, nothing can stop it.
+F: The edge is called the event horizon. For a black hole with the mass of our Sun, it's about three kilometres from the centre. So, the entire Sun, a million Earths in volume, squeezed into something the size of a small town.
+F: And the idea is older than you'd think. In seventeen eighty-three, an English clergyman called John Michell worked out that a star could be so heavy that light couldn't escape it. He called them dark stars. And then Einstein's theory, in nineteen fifteen, gave us the proper maths.
+J: And the first good candidate was found in nineteen seventy-one, a source of X-rays in the constellation Cygnus, where a black hole is tearing gas off a companion star.
+F: And how do they form? When really massive stars run out of fuel, the core collapses under its own gravity. If it's heavy enough, nothing can stop it. That's what Betelgeuse might do one day, from day eight.
+J: And a common myth is that black holes are cosmic vacuum cleaners, sucking everything in. They aren't. If the Sun were somehow swapped for a black hole of exactly the same mass, the Earth would keep orbiting just as before. It would get cold and dark, of course, but we wouldn't be pulled in. You have to get really close for the gravity to become overwhelming.
 F: There are also supermassive ones, millions or billions of times heavier than the Sun, sitting in the middle of most galaxies. Ours is called Sagittarius A star, about twenty-six thousand light-years away.
-J: It's about four million times the mass of the Sun, and we know that because we've watched stars whip round it. One, called S two, goes round every sixteen years. In twenty twenty, two astronomers, Reinhard Genzel and Andrea Ghez, shared the Nobel Prize for proving it.
-F: And in twenty twenty-two, we got a photograph of it. The first picture of the black hole at the heart of our own galaxy.
-J: What would happen if you fell in? From outside, you'd appear to slow down and fade, because of what we said yesterday. Time runs slower near strong gravity. But from your point of view, you'd cross the edge without noticing anything special. For a small black hole, the difference in gravity between your head and feet would stretch you out long before, which physicists call spaghettification.
-F: A rather unfortunate word.
-J: But a big black hole would be gentler. For a supermassive one, you'd cross the horizon and not feel much.
-F: Right, now what's smaller? The atoms in you. And it's a staggering number. About seven times ten to the power of twenty-seven. That's seven octillion.
-J: And of those, almost all are just four kinds. Hydrogen, oxygen, carbon and nitrogen. Hydrogen is the most numerous, because water has two hydrogens for each oxygen.
-F: Most of them aren't even permanent residents. You're constantly breathing, eating and drinking, and replacing atoms. Over a few years, the vast majority of the atoms in you are swapped for new ones.
+J: It's about four million times the mass of the Sun, and we know that because we've watched stars whip round it. One of them, called S two, goes round every sixteen years. In twenty twenty, two astronomers, Reinhard Genzel and Andrea Ghez, shared the Nobel Prize for proving it.
+F: And in twenty twenty-two, we got a photograph of it. The first picture of the black hole at the heart of our own galaxy. A glowing ring, with a dark centre. We'd already seen the one in Virgo, back in twenty nineteen, which we mentioned on day eleven.
+J: The biggest ones we've found are monsters. Some have the mass of tens of billions of Suns, and an event horizon that would stretch many times further than the orbit of Neptune.
+F: Neptune is four light-hours from the Sun, remember, from day five. Using that light-time ruler, a black hole like that is something light would take more than a week to cross.
+J: So what would happen if you fell in? From outside, you'd appear to slow down and fade, because of what we said yesterday. Time runs slower near strong gravity. Someone watching would see you getting redder and dimmer, and never quite reaching the edge.
+F: But from your point of view, you'd cross the edge without noticing anything special. Though for a small black hole, the difference in gravity between your head and your feet would stretch you out long before you got there. Physicists call that spaghettification.
+J: A rather unfortunate word.
+F: But a big black hole would be gentler. For a supermassive one, you'd cross the horizon and barely feel it. Of course, you'd never be able to tell anyone.
+J: And here's a final twist. In the nineteen-seventies, Stephen Hawking showed that black holes aren't completely black. Thanks to quantum effects at the edge, they slowly leak out a faint glow, and over unimaginable timescales, they shrink and eventually vanish. For a black hole the mass of the Sun, that would take about ten to the sixty-seven years.
+F: A one with sixty-seven zeros. Compared to the universe's age of thirteen point eight billion years, that's not even a rounding error.
+J: Right, now. What's smaller? The atoms in you.
+F: And it's a staggering number. About seven times ten to the power of twenty-seven. That's seven octillion.
+J: And of those, almost all are just four kinds. Hydrogen, oxygen, carbon and nitrogen. Hydrogen is the most numerous, because water has two hydrogens for every oxygen. By count, about six in every ten atoms in you is hydrogen.
+F: Most of them aren't even permanent residents. You're constantly breathing, eating and drinking, and replacing atoms. Over a few years, the vast majority of the atoms in you are swapped for new ones. In fact, around ninety-eight per cent of the atoms in you now weren't there a year ago.
 J: So you're a pattern more than a lump of stuff. The pattern persists, but the atoms flow through.
+F: And there's a lovely fact about breathing. The air is so full of molecules, and the atmosphere is so well mixed, that each breath you take probably contains at least one molecule that was breathed out by Julius Caesar, or by anyone else you can think of from history.
+J: Which, if you think about it, is a bit of a wonder. We share the same atoms, passing round and round, borrowed and returned.
 F: And remember the atom is mostly empty space. So you're, in a sense, a pattern of mostly nothing, passing atoms through.
-J: Today's link might be that both are about the strange idea of what's really there. A black hole is a place where space and time seem to break. And you are a pattern of mostly empty space.
-F: It is slightly mind-boggling.
-J: Tomorrow, the crushed core of a dead star, and where your atoms came from.
-F: See you then.
+J: Today's link might be that both are about the strange idea of what's really there. A black hole is a place where space and time seem to break. And you are a pattern, made of atoms which are mostly empty space, in constant flux.
+F: It is slightly mind-boggling. And in terms of the ladder, a black hole of the Sun's mass is, I'd say, three kilometres across, about three orders of magnitude bigger than you. A supermassive one is much bigger. The atom, we know, is ten below.
+J: And the main thing to take away is this. The most extreme place in the universe and the most ordinary thing you can think of, a person, are both made from the same stuff, and obey the same laws.
+F: Tomorrow, the crushed core of a dead star, and where your atoms came from.
+J: See you then.

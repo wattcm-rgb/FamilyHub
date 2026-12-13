@@ -3,78 +3,113 @@ F: Morning, and welcome to day nineteen of Universe University. I'm Fiona.
 J: And I'm James. Yesterday we peered into a black hole, and counted the atoms in you.
 F: Today we're staying with extreme stars. What's the thing that's just short of a black hole?
 J: A neutron star. And this is one of the most mind-bending objects there is.
-F: Let's build one. Take a really big star, maybe ten or twenty times the Sun's mass. It lives fast, and eventually runs out of fuel. The core can't hold itself up any more and collapses. The outer layers explode off as a supernova.
-J: And what's left in the middle is squashed so hard that the electrons and protons get pushed together and turn into neutrons. A ball made almost entirely of neutrons.
+F: And the collapse is startlingly quick. The core of a big star falls in on itself in about a second, and the explosion that follows briefly shines as brightly as a whole galaxy.
+J: In ten fifty-four, Chinese astronomers recorded a new star, bright enough to see in daylight for weeks. It was one of these supernovae. And at the heart of the cloud it left behind, the Crab Nebula, there's a neutron star, still spinning thirty times a second.
+F: Let's build one. Take a really big star, maybe ten or twenty times the Sun's mass. It lives fast, and eventually runs out of fuel. The core can't hold itself up any more, and it collapses. The outer layers explode off as a supernova, like the one Betelgeuse will one day be.
+J: And what's left in the middle is squashed so hard that the electrons and the protons get pushed together and turn into neutrons. A ball made almost entirely of neutrons.
 F: How big? About twenty kilometres across. A city. But it's heavier than the Sun.
 J: So take the whole mass of the Sun, and cram it into something the size of Glasgow.
-F: A teaspoon of it would weigh billions of tonnes.
-J: Yes. And that has odd effects. Gravity at its surface is about a hundred billion times stronger than here. It's the smoothest thing in the universe, with mountains perhaps a millimetre high. Many of them spin extremely fast. Some spin hundreds of times a second. And they have colossal magnetic fields, which sweep a beam of radio waves around like a lighthouse.
-F: That's a pulsar. And the first was found by a student, Jocelyn Bell Burnell, in nineteen sixty-seven, who spotted a strange regular blip in her data. At first, they half-jokingly labelled it LGM one, for little green men.
+J: And I like the teaspoon version. A teaspoon of neutron star would weigh billions of tonnes. That's about four times the weight of all eight billion of us, put together.
+F: Which does odd things. Gravity at its surface is about a hundred billion times stronger than here. If you dropped something from a metre up, it would hit the surface at about six million kilometres an hour.
+J: And it's the smoothest thing in the universe, because gravity flattens everything. The mountains on a neutron star might be a millimetre high.
+F: Many of them spin extremely fast. Some spin hundreds of times a second. The record is over seven hundred turns every second, which means the surface at the equator is whizzing round at a significant fraction of the speed of light.
+J: And they have colossal magnetic fields, a trillion times stronger than the Earth's, which sweep a beam of radio waves around like a lighthouse.
+F: That's a pulsar. And the first was found by a student, Jocelyn Bell Burnell, in nineteen sixty-seven. She was going through miles of paper charts from a radio telescope in Cambridge, and spotted a strange regular blip. A pulse every one and a third seconds, regular as clockwork. At first, they half-jokingly labelled it LGM one, for little green men.
 J: Ha, the alien option was considered, briefly. And what they'd actually found was a spinning star, keeping time better than most clocks.
-F: Now, here's the thing about neutron stars. When two of them collide, it makes a gigantic explosion, called a kilonova. And that's where a lot of the gold and platinum in the universe comes from.
+J: And pulsars are so regular that they're like a cosmic navigation system. Remember the golden record on Voyager, from day six? On its cover, there's a map showing where the Earth is, drawn using the pulse rates of fourteen pulsars. If anyone ever finds it, that's how they'd work out where it came from.
+F: And some neutron stars are stranger still. They're called magnetars, with magnetic fields a thousand times stronger again. In two thousand and four, a quake on the surface of one of them, about fifty thousand light-years away, sent out a flash of radiation that briefly disturbed the top of the Earth's atmosphere.
+J: A starquake, felt across half the galaxy.
+F: And here's the thing about neutron stars. When two of them collide, it makes a gigantic explosion, called a kilonova. And in twenty seventeen, we caught one, both with gravitational waves, which we talked about on day sixteen, and with light. That's where a lot of the gold and platinum in the universe comes from.
 J: Which takes us to the small thing today. Stardust.
-F: That's where the atoms in you came from. Let's go through it. The Big Bang made hydrogen and helium, and a tiny bit of lithium. That's it. Nothing else.
-J: Then stars form, and inside them, fusion builds heavier elements. Carbon, oxygen, nitrogen, up to iron. These are the stuff of your body.
+F: That's where the atoms in you came from. Let's go through it. The Big Bang made hydrogen and helium, and a tiny bit of lithium. That's it. Nothing else. Everything else had to be cooked up in stars.
+J: So stars form, and inside them, fusion builds heavier elements. Carbon, oxygen, nitrogen, working up to iron. These are the stuff of your body.
+F: And the carbon, the stuff all life is built on, only gets made in stars thanks to a lucky coincidence. Three helium nuclei have to come together almost at once, and that only works because carbon has a very particular energy level. The astronomer Fred Hoyle predicted that energy level in the early nineteen fifties, from the simple fact that we exist. Physicists went and checked, and there it was.
+J: So the fact that you're here to listen is itself evidence about what goes on inside a star.
 F: When stars die, they scatter these elements into space. Some by swelling up and blowing off their outer layers, others in supernovae. And the very heaviest elements, like gold, uranium, need something more violent, like those neutron star collisions.
-J: And then the gas clouds with those new ingredients collapse to form new stars, and planets. Our solar system is probably at least a second, maybe third, generation.
+J: And then the gas clouds with those new ingredients collapse to form new stars and planets. Our solar system is probably a second, maybe third, generation. The gas that formed the Sun had already been through earlier stars.
 F: So the calcium in your bones, the iron in your blood, the oxygen you're breathing right now, were all forged in stars that died billions of years ago.
-J: It's a beautiful thing. In a really literal sense you are made of star stuff.
+J: It's a beautiful thing. In a really literal sense you are made of star stuff. The astronomer Carl Sagan used to say we're a way for the cosmos to know itself.
 F: And your wedding ring might have been made in a collision between two dead stars.
 J: Which is quite a romantic thought, actually.
-F: Today's link is lovely, then. The neutron star is the crushed corpse of a star, and the stardust is what stars send out when they die. One is the leftovers, the other is the legacy.
-J: Tomorrow, the biggest puzzle in cosmology. Most of the universe is missing. And a banana.
-F: See you then!
+F: And the Earth itself is a record. When we dig up iron or copper, or the uranium that powers a nuclear station, they're all stardust, delivered to the Earth when it formed, four and a half billion years ago.
+J: Today's link is lovely. The neutron star is the crushed corpse of a star, and stardust is what stars send out when they die. One is the leftovers, the other is the legacy.
+F: In terms of the ladder, the neutron star is about four orders of magnitude bigger than you, being twenty kilometres. And the atoms in stardust, as we said, are about ten below.
+J: So when you look up at night, you are looking at your ancestors, in a sense. The ones that made your atoms are long gone. But the ones shining now are making the atoms for whoever comes next.
+F: Tomorrow, the biggest puzzle in cosmology. Most of the universe is missing. And a banana.
+J: See you then.
 
 === DAY 20 | Dark matter, dark energy and a banana
 J: Welcome to day twenty of Universe University, I'm James.
 F: And I'm Fiona. Right. Today's about stuff we can't see. Which is, annoyingly, most of the universe.
-J: So everything we've discussed so far, the stars, the planets, the gas, you, me, adds up to just about five percent of the universe.
-F: Five percent.
-J: The rest is dark. Roughly twenty-seven percent is dark matter, and sixty-eight percent is dark energy.
-F: Let's take dark matter first. Do you remember a few days ago I mentioned stars in the outer parts of galaxies moving faster than they should?
-J: Yes. In the nineteen seventies, Vera Rubin measured how fast stars orbit in spiral galaxies. If the only mass was the stuff we can see, the stars on the edge ought to move slowly, like the outer planets in our solar system. But they don't. They go round just as fast as the stars near the centre.
-F: So there must be extra mass we can't see, an invisible halo, holding the galaxy together with extra gravity.
+J: So everything we've discussed so far, the stars, the planets, the gas, you, me, adds up to just about five per cent of the universe.
+F: Five per cent.
+J: The rest is dark. Roughly twenty-seven per cent is dark matter, and sixty-eight per cent is dark energy.
+F: Let's take dark matter first. Do you remember a few days ago I mentioned stars in the outer parts of the Milky Way moving faster than they should?
+J: Yes. In the nineteen seventies, an astronomer called Vera Rubin measured how fast stars orbit in spiral galaxies. If the only mass was the stuff we can see, the stars on the edge ought to move slowly, like the outer planets in our solar system. But they don't. They go round just as fast as the stars near the centre.
+J: And it's a nice bit of history, because Rubin had to fight for her place. In nineteen sixty-five, she was the first woman officially allowed to observe at the Palomar Observatory, one of the best telescopes in the world. Her careful measurements changed cosmology.
+F: So there must be extra mass we can't see, an invisible halo, holding the galaxy together with extra gravity. In fact, there needs to be about five times as much of the dark stuff as the ordinary stuff.
 J: And there's more evidence. We see galaxy clusters bending light more than their visible matter can explain. And in a collision of two clusters, called the Bullet Cluster, the hot gas got left behind, but most of the mass carried on through, as if it were invisible and passed through everything.
 F: So what is it?
-J: Nobody knows. It doesn't give off light, or absorb it. It only seems to interact through gravity. Experiments deep underground have been waiting for years to catch a dark matter particle. So far, nothing.
-F: Dark energy is stranger still. In nineteen ninety-eight, two teams of astronomers were measuring the distances to exploding stars, expecting to see the expansion of the universe slowing down because of gravity.
-J: Instead, they found it speeding up. Something is pushing space apart, faster and faster. We call it dark energy, but really that's just a name for our ignorance. They won the Nobel Prize in twenty eleven.
-F: So the honest summary is that we understand five percent of the universe, and have an educated guess about what we're missing.
+J: Nobody knows. We know it isn't ordinary atoms. It's something else, possibly a particle we haven't found yet. And if it exists, it's all around us. As the Sun carries us round the galaxy at two hundred and thirty kilometres a second, we're ploughing through the dark matter halo, and depending on what it is, perhaps tens of thousands of dark matter particles could be passing through every square centimetre of you each second, without any effect at all.
+F: Another ghost, like the neutrino.
+J: Yes. But this one is a ghost that outweighs all the ordinary matter in the universe, about five times over.
+F: And it doesn't give off light, or absorb it. It only seems to interact through gravity. Experiments deep underground have been waiting for years to catch a dark matter particle. So far, nothing.
+F: There's also a very natural worry. Perhaps gravity itself is a bit different on very large scales, and there's no dark matter at all. People have tried that, but so far, it doesn't explain as many observations as the dark matter idea does.
+J: Dark energy is stranger still. In nineteen ninety-eight, two teams of astronomers were measuring the distances to exploding stars, expecting to see the expansion of the universe slowing down, because of gravity.
+F: Instead, they found it speeding up. Something is pushing space apart, faster and faster. We call it dark energy, but really that's just a name for our ignorance. They won the Nobel Prize in twenty eleven.
+J: And here's the cheeky bit. As the universe expands, the amount of matter gets thinned out, but the dark energy doesn't seem to. So dark energy gets more and more important with time. Billions of years ago, matter was in charge. Today, dark energy is. And in the far future, it'll be the only thing that matters.
+F: So the honest summary is that we understand five per cent of the universe, and have an educated guess about what we're missing.
 J: Which is a brilliant thing about science, really. It's good at spotting what it doesn't know.
 F: Now, the small side. A banana.
 J: A banana. We're going to look at the antimatter inside it.
 F: Right. So, matter is made of particles. Every particle has an antimatter twin, with the same mass, but the opposite charge. The antimatter version of the electron is called the positron.
 J: And when matter meets antimatter, both vanish in a burst of energy.
-F: Bananas contain a little potassium, and a tiny fraction of that potassium is a radioactive form. About every seventy-five minutes or so, one atom in a banana decays and spits out a positron.
+F: Bananas contain a good deal of potassium, and a tiny fraction of that potassium is a radioactive form. About every seventy-five minutes or so, one atom in a banana decays and spits out a positron.
 J: Which promptly bumps into an electron and gets destroyed in a puff of energy. So you're surrounded by tiny natural antimatter all the time, but it's nowhere near enough to be dangerous.
-F: In hospitals, this is actually used. A PET scan involves a harmless radioactive substance that emits positrons, which are detected as they annihilate, to make a picture of your body.
-J: And the big puzzle is, the Big Bang should have created equal amounts of matter and antimatter. They should have wiped each other out completely, leaving a universe of nothing but light. But some matter survived. Nobody knows why.
+F: And, since we've introduced bananas, they have a slightly more famous radiation fact. A banana is mildly radioactive, because of that same potassium. Roughly fifteen atoms in it decay every second. And you're a lot more radioactive than a banana, because you contain potassium too. About four thousand decays a second, in your body, all the time.
+J: So don't worry about it. It's part of being a living thing on a planet with potassium.
+F: In hospitals, antimatter is actually used. A PET scan involves a harmless radioactive substance that emits positrons, which are detected as they annihilate, to make a picture of your body. PET stands for positron emission tomography.
+J: And the big puzzle is, the Big Bang should have created equal amounts of matter and antimatter. They should have wiped each other out completely, leaving a universe of nothing but light. But some matter survived. For every billion pairs, one extra bit of matter was left over. And that's everything we see. Nobody knows why.
+F: So the whole of the visible universe is the tiny leftover, from a great annihilation, a billionth of what was there.
+J: Which makes you, in a way, a survivor of the very first second.
 F: So that's the link. Both topics today are about a missing half. Dark matter and dark energy, most of the universe, missing. And antimatter, half of what was made, missing.
+J: And the ladder. Dark matter is spread through the galaxies, so it works at the scale of galaxies, in the region of twenty-one orders of magnitude and up. A banana, about eighteen centimetres, is about one order of magnitude smaller than you. We've pulled the focus right back to something you could peel for breakfast.
+F: That's the joy of this one. Something as everyday as a banana is quietly making antimatter, while the universe's biggest secrets are invisible all around us.
 J: Tomorrow, how the universe grows, and how a cell holds itself together.
 F: See you then.
 
 === DAY 21 | The expanding universe and the cell membrane
 F: Morning! Day twenty-one of Universe University. I'm Fiona.
-J: And I'm James. Yesterday we talked about dark energy and its discovery in nineteen ninety-eight, that the universe's expansion is speeding up. Today let's see what expansion actually means.
+J: And I'm James. Yesterday we talked about dark energy, and its discovery in nineteen ninety-eight, that the universe's expansion is speeding up. Today let's see what expansion actually means.
 F: There's a famous misunderstanding. People often imagine the Big Bang as an explosion in space, with everything flying outwards from a point. But it wasn't that. It was an expansion of space itself.
 J: Here's the best picture. Blow up a balloon a little, and draw dots on it with a marker. Those dots are galaxies. Now keep blowing. Every dot moves away from every other dot. And from the point of view of any one dot, all the others are rushing away from it.
 F: And no dot is at the centre. The surface of the balloon doesn't have a centre. Everyone sees the same thing.
 J: And the more distant dots recede faster, because there's more balloon between you and them. That's exactly what Edwin Hubble found in nineteen twenty-nine. The farther a galaxy, the faster it's moving away. That's Hubble's law.
+F: And it's worth giving credit. A Belgian priest and physicist called Georges Lemaître worked out in nineteen twenty-seven, from Einstein's equations, that the universe should be expanding, and he got a first estimate of the rate. Hubble's measurements, two years later, were the strong evidence. And Hubble's distances depended on a method discovered by a woman called Henrietta Leavitt, who spent years studying pulsing stars in a Harvard observatory, and found that their brightness tells you how far away they are.
+J: So it was a team effort, across a few decades.
 F: What's the rate?
-J: About seventy kilometres per second, for every megaparsec. A megaparsec is about three million light-years. So a galaxy three million light-years away recedes at about seventy kilometres a second. A galaxy six million light-years away, at a hundred and forty.
-F: Which is a puzzle that's still open, because two methods of measuring the rate give slightly different answers. It's called the Hubble tension, and it might hint at new physics.
-J: And importantly, expansion doesn't stretch everything. Galaxies, solar systems, you, atoms, are held together by forces, so they don't expand. It's only the empty space between galaxy clusters.
-F: If it keeps accelerating, then eventually the galaxies beyond our local group will move out of sight altogether. Future astronomers might look up and see nothing but our own galaxy cluster and not know the rest ever existed.
+J: About seventy kilometres per second, for every megaparsec. A megaparsec is about three million light-years, a bit more. So a galaxy three million light-years away recedes at about seventy kilometres a second. A galaxy six million light-years away, at about a hundred and forty.
+F: Which is a puzzle that's still open, because two methods of measuring the rate give slightly different answers. One, using the afterglow of the Big Bang that we'll hear about tomorrow, says about sixty-seven. The other, using stars and exploding stars nearby, says about seventy-three. It's called the Hubble tension, and it might hint at new physics.
+J: And importantly, expansion doesn't stretch everything. Galaxies, solar systems, you, atoms, are held together by forces, so they don't expand. It's only the empty space between galaxy clusters, where nothing is holding on.
+F: That's a useful thing to know, because people sometimes worry. Is the Earth getting bigger? Are my cupboards getting wider? No. The expansion is too gentle to beat the forces holding you together. You'd only notice it over millions of light-years.
+J: And a funny consequence is that very distant galaxies are moving away from us faster than the speed of light. That doesn't break Einstein's rules, because nothing is moving through space that fast. It's the space itself that's stretching.
+F: If it keeps accelerating, then eventually the galaxies beyond our local group will move out of sight altogether. In a hundred billion years or so, future astronomers might look up and see nothing but their own galaxy cluster, and not know the rest ever existed.
 J: Which is a rather sad thought. We're lucky to be living in an age when we can see it all.
+J: And so people ask, where did the Big Bang happen? And the answer is everywhere. There's no centre, and no edge to point to. Every place in the universe today was once packed together in that hot, dense state. It's not that everything flew out from one place. It's that the space between everything began to grow.
 F: Now, let's go small. The cell membrane.
-J: Every cell in your body is wrapped in a membrane, about seven and a half nanometres thick. That's ten thousand times thinner than a hair.
-F: And it's made of fat. Specifically molecules called phospholipids. Each has a head that loves water, and two tails that hate it.
+J: Every cell in your body is wrapped in a membrane, about seven and a half nanometres thick. That's about ten thousand times thinner than a hair. If you stacked ten thousand of them, they'd be as thick as one hair.
+F: And it's made of fat. Specifically, molecules called phospholipids. Each has a head that loves water, and two tails that hate it.
 J: When you drop lots of them into water, they arrange themselves into a double layer, with the tails facing in, hiding from the water, and the heads facing out. They assemble on their own, with no one telling them what to do.
 F: That's a bit like soap bubbles. A bubble is a thin film that holds itself together.
 J: And scattered through it are proteins that act as gates, pumps and sensors. So the membrane isn't just a wall. It decides what goes in and out, it senses the outside world, and it lets cells talk to each other.
+F: There are special channels for water, for example. Without them, water would just crawl through the fat very slowly. With them, a cell can swap millions of water molecules a second.
+J: And there are pumps that push sodium and potassium in and out, using a lot of energy. A large share of the energy your brain uses goes on running those pumps, to keep up the voltage across neuron membranes that we're going to see tomorrow.
+J: And probably the first living things were little more than a bag like this. Chemists have shown that if you put simple fatty molecules in water, bubbles form by themselves. So the idea is that, billions of years ago, those bubbles trapped a few chemicals inside, and that was the start of the first cells.
 F: Imagine the whole thing as a very clever, self-healing skin. If you poke it with a tiny needle, the hole closes up by itself.
-J: Today's link is about boundaries. The balloon surface that the galaxies sit on, and the membrane that makes a cell a cell. In both, a thin skin defines what's inside and what's outside.
-F: And in both, a surprisingly simple idea does all the work.
+J: Today's link is about boundaries. The balloon surface that the galaxies sit on, and the membrane that makes a cell a cell. In both, a thin skin defines what's inside and what's outside. And in both, a surprisingly simple idea does all the work.
+F: One's a surface that's stretching, so that everything moves away from everything else. The other is a surface that holds things together, so that a cell remains one cell.
+J: And the ladder. The observable universe is at the top, around twenty-seven orders of magnitude. And a cell membrane is about eight below you. You're about at the point where things are, as far as we can tell, solid enough to count.
+F: Here's something to try next time you're at a swimming pool, or in the bath. Watch a soap bubble. It's the same trick of nature as the membrane around your cells. A thin skin, made of molecules that arrange themselves, holding something in, from the outside world.
 J: Tomorrow, the oldest light in the universe, and the cells that carry your thoughts.
 F: See you then.
 
@@ -82,67 +117,105 @@ F: See you then.
 J: Good morning. Welcome to day twenty-two of Universe University. I'm James.
 F: And I'm Fiona. Today, let's visit the baby picture of the universe.
 J: For the first three hundred and eighty thousand years after the Big Bang, the universe was an opaque, glowing fog. It was so hot that atoms couldn't form. Electrons and protons zoomed around separately, and light was constantly bouncing off them, like a car's headlights in thick mist.
-F: Then, the universe cooled enough, to about three thousand degrees, so electrons and protons could join up and make the first atoms. And suddenly the fog cleared. Light could travel freely. And that light has been travelling ever since.
-J: It's still all around us, in every direction. But in thirteen point eight billion years, the stretching of space has pulled its wavelength out, from visible light to microwaves. It's now a cold glow at about two point seven degrees above absolute zero.
-F: It's called the cosmic microwave background. And the way it was found is a lovely story. In nineteen sixty-four, two radio engineers, Arno Penzias and Robert Wilson, were trying to use a huge horn antenna in New Jersey, and they couldn't get rid of a persistent hiss.
-J: They tried everything. They even climbed in and cleaned out the pigeon droppings.
-F: And the hiss was still there, coming from every direction in the sky. They'd stumbled across the afterglow of the Big Bang. They won the Nobel Prize in nineteen seventy-eight.
-J: And a fun fact. If you used an old analogue television, between channels, a small part of the static on the screen was this ancient light.
-F: What's really amazing is that it's almost perfectly smooth. But not quite. There are tiny temperature differences, about one part in a hundred thousand. They're the seeds. Slightly denser spots that gravity then pulled together into the first stars, galaxies and the cosmic web.
-J: So the baby picture shows the blueprint of everything.
+F: Then the universe cooled enough, to about three thousand degrees, so electrons and protons could join up and make the first atoms. And suddenly the fog cleared. Light could travel freely. And that light has been travelling ever since.
+J: It's still all around us, in every direction. But in thirteen point eight billion years, the stretching of space has pulled its wavelength out, from visible light, to microwaves. Remember what we said about Webb and redshift? Same effect. It's now a cold glow, at about two point seven degrees above absolute zero.
+F: It's called the cosmic microwave background. And in every cubic centimetre of space, including the space you're sitting in right now, there are about four hundred of these ancient photons.
+J: And the way it was found is a lovely story. In nineteen sixty-four, two radio engineers, Arno Penzias and Robert Wilson, were trying to use a huge horn antenna in New Jersey, and they couldn't get rid of a persistent hiss.
+F: They tried everything. They even climbed in and cleaned out the pigeon droppings.
+J: And the hiss was still there, coming from every direction in the sky, day and night, all year. They'd stumbled across the afterglow of the Big Bang. They won the Nobel Prize in nineteen seventy-eight.
+F: And a fun fact. On an old analogue television, tuned between channels, a small part of the static on the screen, about one per cent, was this ancient light.
+J: What's really amazing is that it's almost perfectly smooth. But not quite. There are tiny temperature differences, about one part in a hundred thousand. They're the seeds. Slightly denser spots that gravity then pulled together into the first stars, galaxies and the cosmic web.
+F: So the baby picture shows the blueprint of everything. Remember on day twelve we said that the cosmic web grew from tiny ripples? These are those ripples. We can see them, in a map of the sky, as a mottled pattern, like a speckled egg.
+J: And satellites have mapped it in stunning detail. The Planck satellite, named for the same Max Planck as the Planck length, released its final, sharpest maps in twenty eighteen.
+J: And here's a strange thing about where it comes from. That glow doesn't come from a place. It comes from a time. Wherever you point a microwave antenna, you're looking back to the same moment, three hundred and eighty thousand years after the Big Bang. So the baby picture is painted on the inside of an enormous sphere, with you at the centre. And so is everyone else, in their own sphere.
+F: And the way those blotches are spaced out tells us the age of the universe, what it's made of, how fast it's expanding. A lot of the numbers in this course, five per cent ordinary matter, twenty-seven per cent dark matter, sixty-eight per cent dark energy, come from reading this one picture.
+J: So this is the oldest light there is. We can't see anything earlier, because before this, the universe was a fog.
 F: And now the smaller thing. The neuron.
-J: Your brain has about eighty-six billion of them. That's roughly the same as the number of stars in the Milky Way.
+J: Your brain has about eighty-six billion of them. That's the same order of magnitude as the number of stars in the Milky Way.
 F: A neuron has three parts. Branches called dendrites that receive signals, a cell body that adds them all up, and a long cable, the axon, that sends a signal on if the total is big enough. It's like a tiny decision-maker.
+J: The cell body is typically a few hundredths of a millimetre across. But the axon can be remarkably long. The nerve fibre that runs from the base of your spine to your big toe is a single cell, over a metre in length.
+F: A single cell, a metre long. Which is a good one for the pub quiz.
 J: And the signal is electrical. Remember the pumps in the cell membrane we heard about yesterday? They keep a small voltage across it. When a neuron fires, gates open, sodium rushes in, and the voltage flips for a moment, a thousandth of a second. That wave races down the axon, at up to a hundred and twenty metres a second.
 F: That's about four hundred and thirty kilometres an hour.
 J: Fast, although much slower than the speed of light. But it's more than enough for you to pull your hand away from a hot pan.
+J: And here's a contrast with some of the things we've met. Your red blood cells are renewed every four months. Your gut lining, every few days. But most of your neurons are with you for life. Many of the ones you have today, you were born with.
+F: And it's an all-or-nothing signal. A neuron either fires, or it doesn't. A stronger stimulus doesn't give a bigger pulse, it gives more pulses, faster.
+J: And the whole thing is astonishingly efficient. Your brain does all of this on about twenty watts, the power of a dim light bulb.
 F: And the amazing thing is, your thoughts, your memories, your feelings, are nothing more than patterns of these neurons firing.
 J: Today's link? Both are about information. The oldest light carries a message about the early universe. And neurons carry the messages inside your head. The pattern in the sky and the pattern in your brain.
-F: I like that.
-J: Tomorrow, other worlds, and how neurons talk to each other.
-F: See you then.
+F: And what's lovely is that the two patterns look a little alike. Both a mottled web. The cosmic web we saw on day twelve and the web of neurons in a brain are surprisingly similar in structure, even though one is about twenty-six orders of magnitude larger than the other.
+J: Which is a lovely thought to end on. When you look at a picture of the cosmic web, you're looking at something that, in structure, resembles the inside of your own head.
+F: And in terms of the ladder, the surface that the baby picture comes from is about twenty-six orders of magnitude out. And the cell body of a neuron is about five below you, though its cable can reach you, a metre long.
+J: So a neuron is tiny across and huge in length, all at once.
+F: Tomorrow, other worlds, and how neurons talk to each other.
+J: See you then.
 
 === DAY 23 | Planets around other stars and the synapse
 F: Morning. Day twenty-three of Universe University. I'm Fiona.
 J: And I'm James. Fiona, I'm going to say something that would have been science fiction when I was a kid. Planets around other stars are now routine.
 F: They really are. In nineteen ninety-five, two Swiss astronomers, Michel Mayor and Didier Queloz, found a planet circling a star similar to the Sun, called fifty-one Pegasi. It was a giant, roughly Jupiter-sized, but orbiting incredibly close, a lap in just four days. Nobody had predicted such a thing.
-J: They won the Nobel Prize for it in twenty nineteen. And since then, the floodgates opened. We've now confirmed more than six thousand planets, and there are thousands more candidates.
+J: They won the Nobel Prize for it in twenty nineteen. And since then, the floodgates have opened. We've now confirmed more than six thousand planets, and there are thousands more candidates.
 F: And the main trick is simple. If a planet passes in front of its star, it blocks a tiny bit of the light. Watch the star over time, and you'll see it dim, regularly. That's the transit method.
-J: And the other trick is to watch for a wobble. A planet's gravity pulls the star slightly, so the star moves a little back and forth.
-F: And the big finding is that planets are everywhere. Most stars seem to have at least one. There are planets of every size, hot ones, cold ones, some tiny, some giant.
+J: And the dimming is small. For a planet like the Earth, passing in front of a star like the Sun, it's about a hundredth of one per cent. It's like spotting a flea crossing the face of a car headlamp, from miles away.
+F: And the other trick is to watch for a wobble. A planet's gravity pulls the star slightly, so the star moves a little back and forth. We see that as a tiny shift in the colour of its light, as it moves towards and away from us.
+J: And the big finding is that planets are everywhere. Most stars seem to have at least one. There are planets of every size, hot ones, cold ones, some tiny, some giant. Some orbit two stars, like Luke Skywalker's Tatooine. Some are made of rock, some of gas, and some may well be mostly water.
+F: There are planets called hot Jupiters, giants that orbit so close that their year lasts a day or two, and they have temperatures hot enough to melt iron. And there are rogue planets, which don't orbit any star at all, but drift alone through the dark.
+F: And a big part of that was a telescope called Kepler, launched in two thousand and nine. It stared at one patch of sky, with about a hundred and fifty thousand stars in it, for years, watching for those little dips. And it found thousands of planets, enough to show us that planets are the rule, not the exception.
 J: One of my favourite systems is called TRAPPIST-one. It's about forty light-years away, around a small red dwarf star, and it has seven Earth-sized planets. Three of them are in the zone where liquid water could exist.
-F: And the Webb telescope is starting to study the air around such worlds. Whether any have an atmosphere, and what it's made of.
-J: We don't know yet if any are inhabited. But for the first time in history, we're looking.
+F: And all seven are packed in closer to their star than Mercury is to the Sun. If you stood on one, you'd see the others in the sky as large as the Moon.
+J: And the Webb telescope is starting to study the air around such worlds. Whether any have an atmosphere, and what it's made of.
+F: We don't know yet if any are inhabited. But for the first time in history, we're looking. And we've gone from knowing of none, thirty years ago, to thousands.
+J: And a lovely number to go with that. Astronomers estimate there are more planets in our galaxy than stars. So a few hundred billion planets, at least, just in the Milky Way.
+J: And you'll hear people talk about the Goldilocks zone. That's the band around a star where it's not too hot and not too cold, so a planet could have liquid water on its surface. We've found dozens of planets in such zones, though being in the zone doesn't mean a place is habitable. Venus, after all, is in the Sun's.
 F: Now, the smaller thing. The synapse.
 J: Remember we met neurons yesterday. They don't actually touch. Between the end of one and the start of the next, there's a tiny gap, called a synapse, only about twenty nanometres wide.
 F: And the signal has to cross it. So the electrical signal arrives at the end of the first neuron, and triggers it to release little packets of chemicals, called neurotransmitters, into the gap.
 J: They float across in less than a millisecond, and attach to receptors on the next neuron, like keys fitting locks. If enough keys fit, the next neuron fires.
-F: And here's the clever part. Synapses can get stronger or weaker. Every time you learn something, practise a piece of music or revise a language, certain synapses strengthen. That's how memories are stored.
+F: And the idea that there's a gap at all was a hard-won one. In the eighteen eighties and nineties, a Spanish scientist called Santiago Ramón y Cajal stained slices of brain, and drew, by hand, what he saw under the microscope. He argued that the brain was made of separate cells, rather than one continuous net. Other scientists disagreed. He turned out to be right, and he shared the Nobel Prize for it in nineteen oh six. His drawings are still beautiful.
+J: And his drawings look a lot like trees, don't they. Or like the cosmic web.
+F: And different neurotransmitters do different things. Dopamine is involved in motivation and reward. Serotonin, in mood. And some are excitatory, which means they push the next neuron to fire, and others are inhibitory, which means they tell it not to.
+J: Which is how your brain keeps its balance. Too much excitement and you get a seizure. Too little and you get nothing at all.
+F: And here's the clever part. Synapses can get stronger or weaker. Every time you learn something, practise a piece of music, or revise a language, certain synapses strengthen. That's how memories are stored.
 J: Neuroscientists have a saying. Neurons that fire together wire together.
-F: And you've got something like a hundred trillion synapses, which is more connections in your brain than there are stars in the Milky Way, by a huge margin.
-J: Today's link is gaps. Planets are found by looking at tiny dips and wobbles, across light-years of space. Synapses are crossed by tiny packets of chemicals across a nanometre gap. In both, something very small has to cross a big empty space to carry a message.
-F: Nicely put. Tomorrow, the speed limit of the universe, and the machine that builds you.
-J: See you then.
+F: And you've got something like a hundred trillion synapses, which is more connections in your brain than there are stars in the Milky Way, by a huge margin. Several hundred times more.
+J: And if you could count them, one every second, it would take you about three million years.
+F: Today's link is gaps. Planets are found by looking at tiny dips and wobbles, across light-years of space. Synapses are crossed by tiny packets of chemicals across a nanometre gap. In both, something very small has to cross a big empty space to carry a message.
+J: Nicely put. In terms of the ladder, TRAPPIST-one is about seventeen orders of magnitude up, in terms of its distance from us. And a synapse's gap is eight below you.
+F: And there's a wonderful feeling in that. This morning, as you listen, billions of those gaps in your head are being crossed by chemical messages, as you take in a story about planets, orbiting stars, forty light-years away.
+J: Tomorrow, the speed limit of the universe, and the machine that builds you.
+F: See you then.
 
 === DAY 24 | The cosmic speed limit and the ribosome
 J: Morning, folks. Day twenty-four of Universe University. I'm James.
 F: And I'm Fiona. Let's start with a number. About a billion kilometres an hour.
 J: That's the speed of light. To be exact, three hundred thousand kilometres a second, or about one point oh eight billion kilometres an hour.
-F: And the universe's speed limit. Nothing that has mass can reach it. Why? Because the faster something goes, the more energy it takes to speed it up further. As you approach the speed of light, the energy needed to accelerate rises without limit. You'd need infinite energy to get there.
-J: That's from Einstein's special relativity. And it's an experimental fact. In particle accelerators, we can get protons to within a hair of the speed of light, more than ninety-nine point nine nine nine nine percent of it, but we can never quite reach it.
+F: And it's the universe's speed limit. Nothing that has mass can reach it. Why? Because the faster something goes, the more energy it takes to speed it up further. As you approach the speed of light, the energy needed to accelerate rises without limit. You'd need infinite energy to get there.
+J: That's from Einstein's special relativity. And it's an experimental fact. In particle accelerators, like the Large Hadron Collider, we get protons to within a hair of the speed of light, more than ninety-nine point nine nine nine nine per cent of it, but we can never quite reach it.
+F: And light itself, which has no mass, always goes at that speed. Always. No matter how fast you're moving. If you were chasing a beam of light in a spaceship doing nine-tenths of the speed of light, you'd still measure the light going away from you at the same full speed.
+J: Which is baffling, and the reason time and space bend, as we saw on day seventeen. The only way to make the speed of light the same for everybody is for time and distance to stretch and squash.
 F: So how fast have we gone? The Parker Solar Probe holds the record. In December twenty twenty-four, as it swooped close to the Sun, it hit about six hundred and ninety thousand kilometres an hour.
-J: That sounds fast. And it is. It's fast enough to go from London to New York in about thirty seconds. But in terms of the speed of light, it's only about point oh six percent.
-F: And at that speed, it would take around sixty-five hundred years to reach Proxima Centauri, the nearest star.
-J: Which is why there's real excitement about an idea called Breakthrough Starshot. Instead of a big spacecraft, you'd send tiny probes the size of a postage stamp, attached to a thin sail, and push them with a giant laser. They could in theory get to twenty percent of light speed, and reach the nearest star system in about twenty years.
-F: It's still an idea. But it shows that the limit isn't the end of the story. It's a puzzle.
-J: And the small side: the ribosome.
-F: This is where I get giddy. A ribosome is a molecular machine, about twenty-five nanometres across, found in every living cell. Its job is to build proteins.
-J: It reads the instructions. Remember, from day eight, DNA holds the recipe. A copy of a gene, called messenger RNA, is made, and the ribosome latches on to it. It reads three letters at a time, and each three-letter word tells it which building block to add next.
-F: Little delivery molecules, called transfer RNAs, bring in the right building block, and the ribosome joins it to the growing chain. Then it slides along three letters, and does it again.
-J: It's like a tape being read by a machine, and an assembly line building whatever the tape says. And it's fast. In a bacterium, a ribosome adds around twenty building blocks every second. In human cells, it's more like five or so.
-F: And a typical human cell contains millions of them. Making new proteins, constantly, to replace worn-out ones.
-J: Many antibiotics work by jamming bacterial ribosomes without harming ours, because ours are slightly different in shape.
-F: Today's link, then, is about reading instructions. Starshot would send a probe to read the secrets of another star. The ribosome reads the secrets of DNA, and builds you.
-J: Both limited by speed, and both astonishing.
-F: Tomorrow, how to measure a civilisation, and what a cell uses for cash.
-J: See you then.
+J: That sounds fast. And it is. It's fast enough to go from London to New York in about thirty seconds. But in terms of the speed of light, it's only about point oh six per cent.
+F: And at that speed, it would take around sixty-five hundred years to reach Proxima Centauri, the nearest star, which we met on day seven.
+J: Which is why there's real excitement about an idea called Breakthrough Starshot. Instead of a big spacecraft, you'd send tiny probes, the size of a postage stamp, attached to a thin sail, and push them with a giant laser. They could in theory get to twenty per cent of the speed of light, and reach the nearest star system in about twenty years.
+F: It's still an idea, and there are a lot of problems to solve, like surviving the dust on the way. But it shows that the limit isn't the end of the story. It's a puzzle.
+J: And remember, the speed limit is also why looking out into space is looking back in time. Every distance we've talked about, the light-minute, the light-year, comes from this one number.
+J: And what about all the science fiction ways round it? Warp drives, wormholes, hyperspace? Well, some are mathematically allowed. There's an idea from nineteen ninety-four, by a physicist called Miguel Alcubierre, for a bubble of space that squashes in front and stretches behind, carrying a ship along inside it, without the ship moving through space at all. The trouble is, it seems to need a kind of energy that may not exist, and nobody knows how to build one.
+F: So for now, the speed limit stands. The universe has built into it a speed of cause and effect. Nothing you do here can affect anything a light-year away until at least a year has passed. If the Sun vanished, the Earth would carry on in its orbit for eight minutes, not knowing.
+J: Which is a rather beautiful idea. News in the universe has a speed. And so does gravity. We've measured it. Gravitational waves travel at the speed of light.
+F: Now the small side: the ribosome.
+J: This is where I get giddy. A ribosome is a molecular machine, about twenty-five nanometres across, found in every living cell. Its job is to build proteins.
+F: It reads the instructions. Remember, from day eight, DNA holds the recipe. A copy of a gene, called messenger RNA, is made, and the ribosome latches on to it. It reads three letters at a time, and each three-letter word tells it which building block to add next.
+J: Little delivery molecules, called transfer RNAs, bring in the right building block, and the ribosome joins it to the growing chain. Then it slides along three letters, and does it again.
+F: It's like a tape being read by a machine, and an assembly line building whatever the tape says. And it's fast. In a bacterium, a ribosome adds around twenty building blocks every second. In human cells, it's more like five or so.
+J: And a typical human cell contains millions of them. Making new proteins, constantly, to replace worn-out ones.
+F: Think back to day seven, and haemoglobin, that's made of nearly six hundred building blocks. A ribosome could make one chain, of about a hundred and forty, in about half a minute. And that's the machine that makes all the proteins that make you.
+J: And what's remarkable is how accurate it is. It makes a mistake about once in every ten thousand building blocks. That's an error rate that any human typist would be proud of.
+F: And there's a lovely thing. Ribosomes are made partly of RNA, and the actual chemistry of joining the building blocks is done by RNA, not by a protein. Which suggests they're very ancient. It hints at a time before proteins did the work, when RNA did everything.
+J: The idea is called the RNA world, and it's a leading idea about how life began.
+F: And many antibiotics work by jamming bacterial ribosomes without harming ours, because ours are slightly different in shape. So the machine is also a medical target.
+J: Today's link, then, is about reading instructions. Starshot would send a probe to read the secrets of another star. The ribosome reads the secrets of DNA, and builds you.
+F: Both limited by speed, and both astonishing. The speed of light sets how fast news can get across the universe, and the speed of the ribosome sets how fast you can build a protein.
+J: And the ladder. A ribosome is about seven orders of magnitude below you. And the speed limit isn't a size, but if you want a number, light covers the length of your body in about five billionths of a second.
+F: Next time you cut your finger, think of this. The wound closes because billions of ribosomes, each one reading a tape, building a chain, twenty-five nanometres across, are making the proteins that fix you.
+J: Tomorrow, how to measure a civilisation, and what a cell uses for cash.
+F: See you then.

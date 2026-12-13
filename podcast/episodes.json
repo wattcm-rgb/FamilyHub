@@ -19,36 +19,36 @@
    "day": 3,
    "title": "The Moon and a red blood cell",
    "summary": "Bigger than you: The Moon (384,400 km away). Smaller than you: A red blood cell (0.0075 mm wide).",
-   "bytes": 994269,
-   "seconds": 166
+   "bytes": 2061165,
+   "seconds": 343
   },
   {
    "day": 4,
    "title": "The Sun and a bacterium",
    "summary": "Bigger than you: The Sun (1.39 million km across). Smaller than you: A bacterium (0.002 mm long).",
-   "bytes": 1000461,
-   "seconds": 167
+   "bytes": 2131005,
+   "seconds": 355
   },
   {
    "day": 5,
    "title": "Sunlight to Neptune and the mitochondrion",
    "summary": "Bigger than you: Sunlight to Neptune (4.5 billion km away). Smaller than you: A mitochondrion (about 0.001 mm long).",
-   "bytes": 997869,
-   "seconds": 166
+   "bytes": 524288,
+   "seconds": 87
   },
   {
    "day": 6,
    "title": "Voyager 1 and a virus",
    "summary": "Bigger than you: Voyager 1 (about 1 light-day away). Smaller than you: A virus (about 100 nanometres).",
-   "bytes": 1107885,
-   "seconds": 185
+   "bytes": 786432,
+   "seconds": 131
   },
   {
    "day": 7,
    "title": "Proxima Centauri and a protein",
    "summary": "Bigger than you: Proxima Centauri (4.2 light-years away). Smaller than you: A protein (haemoglobin, 6 nanometres).",
-   "bytes": 1215597,
-   "seconds": 203
+   "bytes": 2156061,
+   "seconds": 359
   },
   {
    "day": 8,
@@ -61,8 +61,8 @@
    "day": 9,
    "title": "The Milky Way and a water molecule",
    "summary": "Bigger than you: The Milky Way (100,000 light-years across). Smaller than you: A water molecule (0.28 nanometres).",
-   "bytes": 1173405,
-   "seconds": 196
+   "bytes": 2050653,
+   "seconds": 342
   },
   {
    "day": 10,

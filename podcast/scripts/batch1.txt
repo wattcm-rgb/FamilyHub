@@ -83,98 +83,164 @@ J: Bye for now.
 
 === DAY 3 | The Moon and a red blood cell
 F: Good morning! Day three of Universe University. I'm Fiona.
-J: And I'm James. Quick recap, for anyone who's just joined. We've been climbing a ladder of size. Day one was Everest against a hair. Day two was the whole Earth, and a single cell about a third of a hair wide.
-F: And today, we're leaving home. We're going to the Moon.
-J: The Moon is about three hundred and eighty-four thousand kilometres away. And I want to give you a picture of that. You could line up about thirty Earths, side by side, in the gap between us and the Moon.
-F: Thirty planets.
-J: Thirty Earths. And remember, driving round one Earth, nonstop, took seventeen days. To drive to the Moon at the same speed would take around a hundred and sixty days. Five months.
+J: And I'm James. Quick recap for anyone just joining. We've been climbing a ladder of size, where every rung is ten times bigger or smaller than the one before. Day one was Everest against a hair. Day two was the whole Earth, and a single cell about a third of a hair wide.
+F: And today we leave home. We're going to the Moon.
+J: The Moon is about three hundred and eighty-four thousand kilometres away. And I want to give you a picture of that, because it's a number that means nothing on its own. You could line up about thirty Earths, side by side, in the gap between us and the Moon.
+F: Thirty planets. In a row. With room to spare.
+J: Thirty Earths. And remember yesterday, driving round one Earth nonstop, at a hundred kilometres an hour, took about seventeen days? Driving to the Moon at the same speed would take about a hundred and sixty days. Over five months.
 F: Imagine the service stations.
-J: There aren't any.
-F: And light, the fastest thing there is, does the journey in just over a second. One point three seconds.
-J: Which is actually how we measured the distance incredibly accurately. In the nineteen sixties and seventies, astronauts left mirrors on the Moon. Scientists on Earth fire lasers at them, time how long the light takes to come back, and from that we know the distance to within a few millimetres.
-F: The Apollo astronauts took about three days to get there. Which is rather quicker than the drive.
-J: And the Moon is slowly drifting away from us, by about three point eight centimetres a year. About the speed your fingernails grow.
-F: So, down. A red blood cell. About seven and a half micrometres across. That's about a tenth of a hair's width.
-J: And it has a very particular shape. Like a doughnut that hasn't had its hole cut right through. A disc, pushed in on both sides.
-F: That shape gives it a large surface to carry oxygen, and lets it squeeze through very narrow blood vessels.
-J: And they don't have a nucleus. They threw it out, to make more space for the protein that carries oxygen. It's called haemoglobin, and we'll meet it properly soon.
-F: And here's the fact that gets me. Your bone marrow makes about two million new red blood cells every second.
-J: Every second. While we're talking.
-F: Two million. And each one lives about four months before being recycled.
-J: Which is a nice contrast with the Moon. The Moon will be there, more or less, for billions of years. A red blood cell for a few months. So, size isn't the only thing that changes as we go up and down the ladder. Time does too. And that's something we'll come back to.
-F: And now an astonishing sum. The distance to the Moon is about fifty trillion times the width of a red blood cell. That's about fourteen orders of magnitude between them.
-J: A huge gulf, and yet you have the smaller thing inside you, right now, and you can look up at the bigger one at night.
-F: And that's the thing that I love about this show. You never have to go anywhere. Both ends of the ladder are right here.
-J: Tomorrow, we go up to the Sun, and down to bacteria.
+J: There aren't any. That's the problem.
+F: And light, which is the fastest thing there is, does that same journey in just over a second. One point three seconds.
+J: Which, funnily enough, is how we know the distance so well. In the nineteen sixties and seventies, the Apollo astronauts left special mirrors on the Moon's surface. They're called retroreflectors. Scientists on Earth fire a laser at them, and time how long the light takes to bounce back.
+F: And because we know the speed of light, the timing gives you the distance, to within a few millimetres. They're still doing it, today.
+J: Millimetres, across three hundred and eighty-four thousand kilometres. That's like measuring the distance from London to Edinburgh and being out by less than the width of a hair.
+F: And how big is the Moon itself? About three and a half thousand kilometres across. So the Earth is about four times wider than the Moon. It's a big moon, for a planet our size. Most moons in the solar system are tiny compared to the planets they orbit.
+J: And where did it come from? The best idea we've got is that, about four and a half billion years ago, a planet about the size of Mars crashed into the young Earth. The debris from that collision flew into orbit, and over time it clumped together into the Moon.
+F: So the Moon is, in a way, a piece of the Earth. Which is a lovely thought when you look up at it.
+J: And it matters to us. The Moon's gravity pulls on the oceans, and that's what gives us the tides. Twice a day, the sea rises and falls, because a rock three hundred and eighty-four thousand kilometres away is tugging on it.
+F: We'll come back to gravity properly in a couple of weeks, because it's the thread that ties the whole course together.
+J: One more Moon fact, and it's my favourite. It's moving away from us, by about three point eight centimetres a year. About the speed your fingernails grow.
+F: So every year, the Moon is a fingernail's worth further away. Which means that, long ago, it was much closer, and looked much bigger in the sky.
+J: Right. That's the big one. Now, down.
+F: A red blood cell. It's about seven and a half micrometres across. Remember that a hair was seventy, so it's about a tenth of a hair's width.
+J: And what a shape. If you could hold one, it would look like a doughnut where the hole hasn't quite been cut all the way through. A little disc, pushed in on both sides.
+F: And that shape is clever. It gives the cell a big surface area, which helps it pick up and drop off oxygen. And it's flexible, so it can fold and squeeze through the very narrowest blood vessels, which are sometimes barely wider than the cell itself.
+J: And here's a strange thing. Red blood cells have no nucleus. They throw it out as they mature, to make more room.
+F: Room for what?
+J: For a protein called haemoglobin. It's the molecule that carries oxygen, and it's what makes blood red. Each red blood cell is packed with about two hundred and seventy million of them.
+F: Two hundred and seventy million, in something a tenth of a hair wide.
+J: And remember yesterday, when we said you've got about thirty trillion cells? The vast majority of those, well over eight in ten, are red blood cells.
+F: So when we said you're a crowd of thirty trillion, most of the crowd is these little red discs, whizzing round your veins.
+J: And here's the fact that gets me. Your bone marrow makes about two million new ones every second.
+F: Every second. While we've been chatting, you've made hundreds of millions.
+J: And each one lives about four months, and then it's recycled. So you're constantly replacing them. That's a very different timescale from the Moon.
+F: And that's worth pausing on. The Moon will be there, more or less unchanged, for billions of years. A red blood cell lasts a few months. So as we move up and down the ladder, it's not just size that changes. Time changes too.
+J: A big thing tends to be slow. A small thing tends to be quick. A mountain takes millions of years to rise. A cell can live and die in a season. And that's a pattern we'll keep running into.
+F: So here's the sum. The distance to the Moon is about fifty trillion times the width of a red blood cell. That's about fourteen orders of magnitude between the two.
+J: A huge gulf. Compared with you, the Moon is about eight rungs up the ladder, and the red blood cell is about five rungs down.
+F: And here's the thing. You can see them both without going anywhere. You carry the small one around inside you. And you can walk outside tonight and see the big one.
+J: And that, I think, is the heart of this show. You don't need a spaceship or a microscope to start. You just need to notice.
+F: And just so you know, you can often see the Moon in the daytime, too. It's not only a night-time thing. Have a look this week, and see if you can spot it, pale in a blue sky.
+J: Tomorrow, we go up to the Sun, and down to bacteria, which turn out to be some of the most important living things on Earth.
 F: See you then.
+J: Bye for now.
 
 === DAY 4 | The Sun and a bacterium
 J: Morning, and welcome to day four of Universe University. I'm James.
-F: And I'm Fiona. We've been climbing from Everest to the Earth to the Moon. Today we reach the thing that makes life on Earth possible. The Sun.
-J: And I'll start by deflating it a little, because astronomers call the Sun an ordinary star.
-F: Ordinary! It's one point four million kilometres across. About a hundred and nine Earths side by side. And by volume, you could fit over a million Earths inside it.
-J: It's ordinary because there are hundreds of billions of stars in our galaxy, and plenty are far bigger. But for us, it's everything. The light you see, the heat on your face, the food you eat, which grew using sunlight.
-F: And what is it? Mostly hydrogen, the simplest atom, plus some helium. In the very middle, hydrogen atoms are squeezed so hard that they fuse together into helium. And a tiny bit of mass is turned into energy. That's nuclear fusion.
-J: Don't worry about the details yet. We'll come back to the pieces of an atom. For now, hold on to the picture. The Sun is a gigantic fusion engine, and it's been running for about four and a half billion years.
-F: And it takes about eight minutes for its light to reach us. We'll build on that tomorrow.
-J: Okay, down. A bacterium. A typical one is about two micrometres long. Compare that to the red blood cell from yesterday, seven and a half. So a bacterium is about a quarter the size of a red blood cell.
-F: And bacteria are among the oldest living things on Earth. They were here for billions of years before anything bigger turned up. They're single cells, with no nucleus, and they thrive in places that would kill us. Boiling springs, deep ice, even deep inside rocks.
-J: And you're covered in them. There are about as many bacteria living in and on you as there are human cells in you. Roughly thirty to forty trillion, most of them in your gut.
-F: And mostly they're helping. They digest food, make some vitamins, and crowd out the nasty ones. Only a tiny minority cause disease.
-J: So you're not really one creature. You're a walking neighbourhood.
-F: A lovely thought. Now here's today's link, and I love this one. Bacteria were the first living things to work out how to use the Sun. Some of the earliest ones learned photosynthesis, turning sunlight into food. And in doing so, they released oxygen.
-J: Over hundreds of millions of years, that oxygen filled our atmosphere.
+F: And I'm Fiona. We've been climbing from Everest to the Earth to the Moon. And today we reach the thing that makes nearly all life on Earth possible. The Sun.
+J: And I'm going to start by deflating it a little, because astronomers call the Sun an ordinary star.
+F: Ordinary! It's one point four million kilometres across. That's about a hundred and nine Earths, side by side. And if you were counting by volume, you could fit over a million Earths inside it.
+J: Here's one to connect with yesterday. Remember the Moon, three hundred and eighty-four thousand kilometres away, with thirty Earths in the gap? If you put the Sun where the Earth is, the Sun would swallow the Moon's whole orbit, and keep going, out the other side.
+F: So the entire journey to the Moon, the one that took Apollo three days, would sit comfortably inside the Sun, with room to spare.
+J: Which is why astronomers call it ordinary. There are hundreds of billions of stars in our galaxy, and plenty of them are far bigger. But for us, it's everything. The light you see, the warmth on your face, the food you eat, which grew using sunlight.
+F: And it's not only big. It's also overwhelmingly the main thing in our corner of space. The Sun holds about ninety-nine point eight six per cent of all the mass in the solar system. Everything else, all the planets, every moon, every asteroid, adds up to the rounding error.
+J: So what is it actually made of?
+F: Mostly hydrogen, the simplest atom there is, and a good deal of helium. And in the very middle, the core, it's about fifteen million degrees, and the pressure is enormous. Hydrogen atoms are squeezed together so hard that they fuse, joining up to make helium.
+J: And when they do, a tiny bit of their mass vanishes and comes out as energy. That's nuclear fusion.
+F: And the sums are wild. Every second, the Sun turns about four million tonnes of its own matter into light and heat.
+J: Four million tonnes. Every second.
+F: And it's been doing that for about four and a half billion years. It's still got plenty of fuel, about another five billion years' worth.
+J: Okay, so that's the engine. But here's the strange thing. The energy made in the middle takes a very long time to get out. The light created in the core bounces around, being absorbed and re-emitted again and again, and it can take tens of thousands of years, perhaps even more than a hundred thousand years, to reach the surface.
+F: And then it takes only about eight minutes to cross the gap to us.
+J: So the sunlight on your face today spent most of its life inside the Sun, and a tiny fraction of it crossing space.
+F: That's a fun one. We'll build on that eight minutes tomorrow, when we go further out.
+J: Now, down. And a long way down. A bacterium.
+F: A typical bacterium, like the famous one called E. coli, is about two micrometres long. Remember the red blood cell from yesterday was seven and a half? So a bacterium is about a quarter of the size of a red blood cell.
+J: And that makes them about thirty-five times smaller than the width of a hair, going end to end.
+F: And they are astonishing. Bacteria are among the oldest living things on Earth. We've found fossil traces of them that are around three and a half billion years old. They had the planet to themselves for billions of years before anything bigger turned up.
+J: And they're single cells, with no nucleus. They live in places that would kill us. Boiling hot springs, deep under ice, miles down inside rocks, even in the clouds.
+F: They also multiply faster than you'd believe. Some bacteria can split in two every twenty minutes or so. In theory, if one of them had unlimited food and space, it could become more bacteria than there are grains of sand on every beach on Earth in a single day.
+J: In theory. In practice, they run out of food long before.
+F: Thankfully. And here's something about you. There are about as many bacteria living in and on you as there are human cells in you. Roughly thirty to forty trillion, most of them in your gut.
+J: Which reminds me of what we said on day two. You're a crowd of thirty trillion cells. Turns out, you're also hosting another crowd of about the same size.
+F: And most of them are on your side. They help you digest food, they make some of your vitamins, and they take up the space that nastier bugs would like. Only a tiny minority ever cause disease.
+J: So you're not one creature, you're a walking neighbourhood.
+F: And now, today's link, which I love. Bacteria were the first living things to work out how to use the Sun. Some of the earliest ones, called cyanobacteria, learned to do photosynthesis, using sunlight to make food from water and carbon dioxide.
+J: And as a by-product, they released oxygen. Which, back then, was basically a pollutant. But over hundreds of millions of years, it built up in the air, and made the atmosphere we breathe today.
 F: So every breath you take owes something to the Sun, and to a very small, very old cell.
-J: And in terms of the ladder, the Sun is about nine orders of magnitude above you. A bacterium is about six below.
-F: So here's today's tip. When the sun hits your face, remember it's a fusion engine, a million Earths across, eight minutes away.
-J: Tomorrow, we reach the edge of the solar system, and meet a tiny machine that makes your energy.
-F: See you then.
+J: And in terms of our ladder, the Sun is about nine orders of magnitude above you. That's a billion times bigger. And a bacterium is about six below. A million times smaller.
+F: So you're in between, again. Closer to the bacterium than to the Sun, by three rungs. Funny how that works out.
+J: And notice the pattern. The Sun is huge and slow. It's been burning for billions of years. The bacterium is tiny, and a single one can live and divide in a matter of minutes.
+F: Time, again, tracks with size. And we're going to keep following that thread.
+J: So here's today's tip. When the sun hits your face this week, even on a grey day, remember it's a fusion engine, a million Earths across, eight minutes away. And there are tens of trillions of tiny passengers along for the ride, all of them descended from the very first ones to drink it in.
+F: Tomorrow, we reach the edge of the solar system, and meet the tiny power stations inside your cells.
+J: See you then.
+F: Bye!
 
 === DAY 5 | Sunlight to Neptune and the mitochondrion
 F: Morning! Day five of Universe University. I'm Fiona.
-J: And I'm James. Yesterday we had the Sun, a million Earths across, and the bacterium. Today, we're following the sunlight outwards.
-F: We said the light takes about eight minutes to reach the Earth. The Earth is a hundred and fifty million kilometres from the Sun. Light covers that in eight minutes and twenty seconds.
-J: Which means, when you look at the Sun, you're seeing it as it was eight minutes ago.
-F: And Neptune, the farthest planet, is about thirty times further out. Light takes about four hours to get there.
-J: So this is the first time we're measuring distance in time. Light travels about three hundred thousand kilometres every second. And that makes a very handy ruler. The Moon is one point three light-seconds away. The Sun, eight light-minutes. Neptune, about four light-hours.
-F: At Neptune, noon is about as bright as the twilight just after sunset here. The Sun is just a very bright star.
-J: And the planets move slowly out there. The Earth takes a year to go round. Neptune takes a hundred and sixty-five. It was discovered in eighteen forty-six, and it only finished its first orbit since then in twenty eleven.
-F: That's the sort of timescale that makes you feel small. Okay, down. Mitochondria.
-J: Mitochondria are about one micrometre long. So about half the length of a bacterium.
-F: And every cell in your body, apart from red blood cells, has hundreds or thousands of them. They're the power stations. They take food molecules and oxygen, and turn them into a form of energy that the cell can use.
-J: And here's the astonishing thing. Mitochondria used to be bacteria.
+J: And I'm James. Yesterday we had the Sun, a million Earths across, and the bacterium. Today, we're following the sunlight outwards, all the way to the edge of the planets.
+F: We said the light takes about eight minutes to reach us. The Earth is a hundred and fifty million kilometres from the Sun, and light covers that in eight minutes and twenty seconds.
+J: Which means, when you look at the Sun, and please don't, you're seeing it as it was eight minutes ago. If it vanished this second, you wouldn't know for eight minutes.
+F: That's a funny thing to sit with. And Neptune, the farthest planet, is about thirty times further out than we are. Light takes about four hours to get there.
+J: So this is the first time we're measuring distance in time. Light travels about three hundred thousand kilometres every second, and that makes a very handy ruler. The Moon is one point three light-seconds away. The Sun is eight light-minutes. Neptune is about four light-hours.
+F: And once you start thinking like this, the solar system gets properly strange. Out at Neptune, the Sun is about nine hundred times dimmer than it is for us. Noon there is more like a dim twilight here. The Sun's just a very bright star in a dark sky.
+J: Let's put that distance into human terms. Neptune is about four and a half billion kilometres from the Sun. If you set off on foot, at a brisk walking pace of five kilometres an hour, and never stopped to eat or sleep, it would take you about a hundred thousand years.
+F: A hundred thousand years. That's longer than our species has had anything you'd call civilisation. And the light does it in an afternoon.
+J: And everything's slow out there. The Earth goes round the Sun in a year. Neptune takes about a hundred and sixty-five of ours.
+F: Neptune was only discovered in eighteen forty-six, and not by looking. Astronomers noticed that Uranus wasn't quite following its predicted path, as if something was tugging on it. They worked out where an unseen planet would have to be, pointed a telescope at that spot, and there it was.
+J: They found a planet with a pencil.
+F: In a sense, yes. And Neptune only finished its first full orbit since being discovered in twenty eleven. So humanity has only just watched one complete Neptune year since we found it.
+J: Speaking of which, the only spacecraft that ever visited Neptune was Voyager Two, in nineteen eighty-nine. It's been the only visitor in all of human history.
+F: Which is remarkable. So that's the big. And now we go in the other direction. Down to the mitochondrion.
+J: Mitochondria are about one micrometre long, give or take. So about half the length of the bacterium we met yesterday.
+F: And almost every cell in your body, except red blood cells, has them. Some cells have just a few, but cells that burn lots of energy, like muscle and heart cells, can have thousands.
+J: They're the power stations. They take the products of your food, along with oxygen from your breathing, and turn them into a molecule called ATP, which is a kind of energy currency. The cell spends it on everything it does.
+F: And the amounts are staggering. In a day, your body makes and uses roughly its own body weight in ATP. Fifty or sixty kilos of it, recycled over and over, again and again.
+J: Which is a good moment for the big surprise of today. Mitochondria used to be bacteria.
 F: Say what?
-J: About two billion years ago, one cell swallowed a bacterium. And instead of digesting it, they struck up a partnership. The bacterium got a safe home, and the cell got a power supply. And they've been together ever since.
-F: What's the proof?
-J: Mitochondria still have their own small ring of DNA, separate from the DNA in the nucleus. And you inherit it from your mother, not your father.
-F: So right now, inside you, are trillions of descendants of ancient bacteria, working for you.
-J: Which is a bit of a thought.
-F: The link today is energy. The Sun's energy spreads out through the solar system, and reaches Neptune after four hours, very dim. And the mitochondrion turns the food we eat, which is stored sunlight, into usable energy in our cells.
-J: It's a relay. Fusion in the Sun, light crossing space, a plant catching it, you eating the plant, and a mitochondrion releasing it for your muscles.
-F: So there are two numbers to take away today. Four hours, to the edge of the planets. And one micrometre, to the power station in each cell.
-J: Tomorrow, the furthest thing humans have ever sent into space, and something that isn't quite alive.
-F: See you then.
+J: About two billion years ago, give or take, one cell swallowed another, a bacterium. And instead of digesting it, they struck up a partnership. The bacterium got a safe place to live and plenty to eat. The bigger cell got a power supply that was far better than anything it had. And they've been together ever since.
+F: What's the evidence for that?
+J: Quite a lot. For a start, mitochondria have their own small ring of DNA, separate from the DNA in the nucleus, just like a bacterium's. They divide on their own, by splitting in two, like bacteria. And they have a double membrane, which fits with being swallowed.
+F: And you inherit that DNA almost entirely from your mother, not from your father. It travels down the female line, unchanged, for thousands of generations. Which is why scientists use it to trace human ancestry back through time.
+J: So right now, inside you, there are trillions of descendants of ancient bacteria, working for you, in return for board and lodging.
+F: There's another piece of that. Because mitochondria have their own tiny set of genes, thirty-seven of them in humans, the cell has to coordinate two sets of instructions, the main DNA in the nucleus and this little ring inside each power station. They've been negotiating that arrangement for two billion years.
+J: Sounds like a marriage.
+F: It does, a bit. Which is a lovely thought. And back on day four we said that you've got about as many bacteria on and in you as human cells. Now you find out that some of them have moved in permanently, and become part of the family.
+J: And I think today's link is energy. Look at the chain. The Sun makes energy by fusion. The light crosses space for eight minutes. A plant catches some of it and builds sugar. You eat the plant, or something that ate the plant. And a mitochondrion in your muscle releases that stored sunlight so that you can walk to the train.
+F: So the food you eat is stored sunlight. And the mitochondrion is the thing that unlocks it. It's a relay race, with the Sun at the start and your muscles at the end.
+J: And the numbers on the ladder. Neptune's distance from the Sun is about twelve orders of magnitude bigger than you. A mitochondrion is about six smaller.
+F: So there are two things to take away today. Four hours, the time it takes light to cross the planets. And one micrometre, the size of the power station inside every cell.
+J: And if you want to give yourself a small thrill this week, next time you climb the stairs, think of those trillions of tiny engines, powered by sunlight that left the Sun a few days, a few weeks, or a few years ago, depending on what you've eaten.
+F: Tomorrow, we meet the furthest thing humans have ever sent into space, and something that isn't quite alive.
+J: See you then.
+F: Bye!
 
 === DAY 6 | Voyager 1 and a virus
 J: Morning, welcome to day six of Universe University. I'm James.
 F: And I'm Fiona. Yesterday we measured distance in light-time. Neptune is four light-hours away. And we met the mitochondrion, the power station that used to be a bacterium.
-J: And today we go further. Much further. Voyager One.
-F: Launched in nineteen seventy-seven. It's the most distant human-made object, and it's now about a light-day away.
-J: A light-day. So if we sent a message at breakfast, travelling at the speed of light, it would arrive at breakfast tomorrow. And the reply would be back the morning after.
-F: Remember, Neptune was four light-hours. Voyager is six times further than that.
-J: And it's not exactly dawdling. About seventeen kilometres a second. That's about sixty-one thousand kilometres an hour. It could cross the Atlantic in about five minutes.
-F: And yet it's taken nearly fifty years to get here. Which tells you how big the solar system is. Even our own back garden.
-J: It's now in interstellar space, outside the bubble of particles streaming from the Sun. And it carries a golden record, with greetings in lots of languages, music and sounds from Earth. A message in a bottle, floating off into the dark.
-F: It's powered by a small lump of radioactive material that slowly gives off heat, and that's running down. Engineers are switching off instruments one by one to keep the rest going.
-J: It'll probably fall silent in the next ten years or so. But it'll keep travelling. Nothing stops it. It'll drift through the galaxy for billions of years.
-F: I find that quite moving, actually. Okay, small. A virus.
-J: A typical virus is about a hundred nanometres across. A nanometre is a billionth of a metre, a thousand times smaller than a micrometre.
-F: So a virus is a tenth of a micrometre. A bacterium is about twenty times bigger. You could fit loads of viruses across the width of one bacterium.
-J: And viruses are weird, because they're not really alive. They can't eat or grow or make energy on their own. All a virus is, really, is a set of instructions wrapped in a protein coat.
-F: To do anything, it has to get inside a living cell and hijack it. The cell reads the virus's instructions and starts making copies of the virus. Sometimes thousands, until the cell is exhausted or bursts.
-J: Which is why they spread so well, and why they're hard to treat. Antibiotics attack bacteria, which are living cells. They don't work on viruses. We need other tools, like vaccines, which teach your immune system what to look out for.
-F: Today's link is delivery. Voyager carries a message into the dark. A virus carries a message into a cell. One travels thousands of millions of kilometres. The other, a tenth of a micrometre.
-J: Both are about information, and how it travels. And we'll soon look at the most famous information store in the body, DNA.
-F: In ladder terms, Voyager is about thirteen orders of magnitude above you, and a virus about seven below.
-J: Tomorrow, we leave the solar system for good and measure the distance to the nearest star. And we go inside a protein.
-F: See you then.
+J: And today we go further. Much further. We're going to meet Voyager One.
+F: Launched in nineteen seventy-seven, when a rare alignment of the outer planets let a spacecraft hop from one to the next, using each planet's gravity as a slingshot. That lineup only comes round about every hundred and seventy-five years, so NASA grabbed it. It's the most distant human-made object there is, and it's now about a light-day away.
+J: A light-day. Think about that. If you sent a message to it at breakfast, travelling at the speed of light, it would arrive at breakfast tomorrow. And the reply would get back to you at breakfast the day after.
+F: And remember, Neptune was four light-hours. Voyager is nearly six times further out than that.
+J: Its twin, Voyager Two, took the full tour, Jupiter, Saturn, Uranus and Neptune. Voyager One took the express route out, after Jupiter and Saturn.
+F: And it's not dawdling, either. It's travelling at about seventeen kilometres a second. That's about sixty-one thousand kilometres an hour. It could cross the Atlantic in about five minutes.
+J: And yet it's taken nearly fifty years to get here. Which tells you how enormous the solar system is. And that's just our own back garden.
+F: And it has left the garden, actually. In twenty twelve, it crossed into interstellar space, which means it passed beyond the bubble of particles blown out by the Sun.
+J: One of my favourite Voyager moments happened before that, in nineteen ninety. Voyager One turned its camera back and took a photo of the Earth from about six billion kilometres away.
+J: The Pale Blue Dot.
+F: Yes. In it, the Earth is less than a single pixel. Just a tiny speck, hanging in a beam of sunlight. And the astronomer Carl Sagan wrote about that picture, that everyone you've ever known, and everything that's ever happened, was on that dot.
+J: Which is a bit humbling. And think about this, the computers on board. They've got about sixty-nine kilobytes of memory. That's less than a single photo on your phone, many times less. And they're still working, nearly fifty years on.
+F: And it carries a golden record, as well. A message in a bottle, with greetings in fifty-five languages, music, and sounds from Earth. The sound of a kiss, of waves, of a mother talking to her child.
+J: It's powered by a small lump of radioactive plutonium, which gives off heat as it decays, and that heat is turned into electricity. But it's slowly fading, and engineers are switching off instruments one at a time to keep the rest alive.
+F: So it'll probably go quiet in the next decade or so. But it won't stop. Out there, nothing slows it down. It'll keep drifting through the galaxy for billions of years.
+J: I find that really moving, actually. A little machine from nineteen seventy-seven, on its own, in the dark, still going.
+F: Okay. Down we go, a very long way. To a virus.
+J: A typical virus is about a hundred nanometres across. A nanometre is a billionth of a metre. It's a thousand times smaller than a micrometre.
+F: So a virus is a tenth of a micrometre. The mitochondrion from yesterday was about one micrometre, so about ten viruses could line up across one. And a bacterium is about twenty times bigger than a virus.
+J: To see a virus, an ordinary light microscope isn't any use. Their details are smaller than the wavelength of visible light. We need an electron microscope, which uses a beam of electrons instead.
+F: And many of them are beautiful. Some are perfect geometric shapes, with twenty flat faces like a dice. Some bacteriophages look like tiny lunar landers, with a head and spindly legs, which they use to land on a bacterium and inject their instructions.
+J: Which is exactly what they do. They land, and they inject.
+F: And viruses are really weird, because they're not quite alive. On their own they can't eat, or grow, or make energy. All a virus is, in the end, is a set of instructions wrapped in a protein coat.
+J: To do anything, it has to get inside a living cell and hijack it. The cell reads the virus's instructions, and starts building more copies of the virus. Sometimes thousands of them, until the cell is exhausted, or bursts.
+F: And there are so many of them. In the oceans alone, there are thought to be about ten to the thirty of them. That's a one with thirty zeros. More than all the stars in the universe, by a very big margin.
+J: And some of them attack bacteria. Even the bacteria from day four have viruses that hunt them. They're called bacteriophages.
+F: Which is why viruses are hard to treat. Antibiotics are designed to attack bacteria, which are living cells. They don't work on viruses at all. We need different tools. Vaccines are the big one, which teach your immune system to recognise a virus before it can do much harm.
+J: And the link today is delivery. Voyager carries a message across space, in a golden record, to whoever might one day find it. A virus carries a message into a cell, in the form of a set of instructions.
+F: One travels twenty-six billion kilometres. The other, a tenth of a micrometre. But both are about information, and how it travels.
+J: Which is something we'll come back to. Because soon we're going to meet the most famous information store in the body, DNA.
+F: And in terms of the ladder, Voyager One is about thirteen orders of magnitude above you, and a virus about seven below.
+J: So the total gap, from the farthest thing we've ever sent out, to a virus, is about twenty orders of magnitude. And yet both are things humans have made sense of.
+F: Tomorrow, we leave the solar system properly and measure the distance to the nearest star. And we go inside a protein.
+J: See you then.
+F: Bye for now.
