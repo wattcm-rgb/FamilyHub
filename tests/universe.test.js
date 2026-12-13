@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import { lessonIndex, lessonFor, rulerPos } from '../js/logic/universe.js';
 import { renderUniverse } from '../js/pages/universe.js';
 const data = JSON.parse(fs.readFileSync(new URL('../data/universe.json', import.meta.url)));
-test('30 complete lessons, no duplicate topics', () => {
-  assert.equal(data.days.length, 30);
+test('a full year of complete lessons, no duplicate topics', () => {
+  assert.ok(data.days.length >= 365);
   const names = new Set();
   data.days.forEach((d, i) => {
     assert.equal(d.day, i + 1);
@@ -15,14 +15,17 @@ test('bigger entries are bigger than a person, smaller are smaller (except the m
   for (const d of data.days) { if (d.bigger.log < data.human) assert.fail('bigger too small day ' + d.day); if (d.smaller.log > data.human) assert.fail('smaller too big day ' + d.day); }
 });
 test('lesson cycle', () => {
-  assert.equal(lessonIndex('2026-12-14', data.start, 30), 0);
-  assert.equal(lessonIndex('2027-01-12', data.start, 30), 29);
-  assert.equal(lessonIndex('2027-01-13', data.start, 30), 0);
-  assert.equal(lessonIndex('2026-12-13', data.start, 30), 29);
+  const n = data.days.length;
+  assert.equal(lessonIndex('2026-12-14', data.start, n), 0);
+  assert.equal(lessonIndex('2026-12-13', data.start, n), 0, 'before the start date shows lesson 1, not the last lesson');
+  assert.equal(lessonIndex('2027-01-12', data.start, n), 29);
+  assert.equal(lessonIndex('2027-01-13', data.start, n), 30);
+  assert.equal(lessonIndex('2027-12-13', data.start, n), 364);
+  assert.equal(lessonIndex('2027-12-14', data.start, n), 0, 'repeats only after the full list');
   assert.equal(lessonFor('2026-12-15', data).day, 2);
 });
 test('ruler clamps', () => { assert.equal(rulerPos(-100), 0); assert.equal(rulerPos(100), 1); assert.ok(rulerPos(0.23) > 0.5 && rulerPos(0.23) < 0.6); });
 test('render', () => {
   const h = renderUniverse({ iso: '2026-12-14' }, data);
-  assert.match(h, /Lesson 1 of 30/); assert.match(h, /Mount Everest/); assert.match(h, /A human hair/); assert.match(h, /Smaller than you/);
+  assert.match(h, new RegExp('Lesson 1 of ' + data.days.length)); assert.match(h, /Mount Everest/); assert.match(h, /A human hair/); assert.match(h, /Smaller than you/);
 });

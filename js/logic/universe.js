@@ -1,9 +1,9 @@
 const utc = (iso) => Date.UTC(...iso.split('-').map((n, i) => (i === 1 ? n - 1 : +n)));
 
-/** Which lesson (0-based) to show on a date: cycles through the list, repeating every days.length days. */
+/** Which lesson (0-based) to show on a date: one per day from the start date, repeating only after the whole list. Dates before the start show lesson 1. */
 export function lessonIndex(todayISO, startISO, count) {
   const d = Math.round((utc(todayISO) - utc(startISO)) / 86400000);
-  return ((d % count) + count) % count;
+  return d < 0 ? 0 : d % count;
 }
 export const lessonFor = (todayISO, data) => data.days[lessonIndex(todayISO, data.start, data.days.length)];
 

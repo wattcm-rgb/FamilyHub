@@ -1,7 +1,7 @@
 import { lessonFor, rulerPos } from '../logic/universe.js';
 import { esc } from '../ui/util.js';
 
-const col = (kind, label, arrow, item) => `<div class="u-card u-${kind}"><div class="label">${arrow} ${label}</div><div class="u-name">${esc(item.name)}</div><div class="u-size">${esc(item.size)}</div><div class="u-fact">${esc(item.fact)}</div></div>`;
+const col = (kind, label, arrow, item) => `<div class="u-card u-${kind}"><div class="label">${arrow} ${label}</div><div class="u-name${item.name.length > 22 ? ' long' : ''}">${esc(item.name)}</div><div class="u-size">${esc(item.size)}</div><div class="u-fact${item.fact.length > 150 ? ' long' : ''}">${esc(item.fact)}</div></div>`;
 
 function ruler(lesson, human) {
   const pct = (l) => (rulerPos(l) * 100).toFixed(2) + '%';

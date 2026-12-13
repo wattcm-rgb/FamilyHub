@@ -1,456 +1,5481 @@
 {
- "start": "2026-12-14",
- "human": 0.23,
- "days": [
-  {
-   "day": 1,
-   "bigger": {
-    "name": "Mount Everest",
-    "size": "8.8 km tall",
-    "log": 3.95,
-    "fact": "The tallest point on Earth is 8.8 km high, yet jumbo jets cruise higher, at around 11 km. To the planet, Everest is just a tiny wrinkle."
-   },
-   "smaller": {
-    "name": "A human hair",
-    "size": "0.07 mm wide",
-    "log": -4.15,
-    "fact": "About 14 hairs side by side would fit across one millimetre. A hair is already far smaller than anything most of us can measure by eye."
-   }
-  },
-  {
-   "day": 2,
-   "bigger": {
-    "name": "The Earth",
-    "size": "12,742 km across",
-    "log": 7.1,
-    "fact": "Drive right round the equator without stopping at 100 km/h and it would take about 17 days. And that is just our home."
-   },
-   "smaller": {
-    "name": "A human cell",
-    "size": "about 0.02 mm wide",
-    "log": -4.7,
-    "fact": "Your body has about 30 trillion human cells. Each one is a tiny, busy city with its own power station, post office and recycling centre."
-   }
-  },
-  {
-   "day": 3,
-   "bigger": {
-    "name": "The Moon",
-    "size": "384,400 km away",
-    "log": 8.58,
-    "fact": "About 30 Earths could fit in a row between us and the Moon. Light makes the trip in 1.3 seconds. The Apollo astronauts needed about three days."
-   },
-   "smaller": {
-    "name": "A red blood cell",
-    "size": "0.0075 mm wide",
-    "log": -5.12,
-    "fact": "Your bone marrow makes about 2 million new red blood cells every single second. Each one lives for about four months."
-   }
-  },
-  {
-   "day": 4,
-   "bigger": {
-    "name": "The Sun",
-    "size": "1.39 million km across",
-    "log": 9.14,
-    "fact": "About 109 Earths would fit across the Sun, and over a million Earths would fit inside it. It is a pretty ordinary star."
-   },
-   "smaller": {
-    "name": "A bacterium",
-    "size": "0.002 mm long",
-    "log": -5.7,
-    "fact": "There are about as many bacteria living in and on you as there are human cells. Most of them live in your gut and are helpful."
-   }
-  },
-  {
-   "day": 5,
-   "bigger": {
-    "name": "Sunlight to Neptune",
-    "size": "4.5 billion km away",
-    "log": 12.65,
-    "fact": "Sunlight takes 8 minutes to reach Earth, but about 4 hours to reach Neptune, the farthest planet from the Sun."
-   },
-   "smaller": {
-    "name": "A mitochondrion",
-    "size": "about 0.001 mm long",
-    "log": -6.0,
-    "fact": "The powerhouse of the cell. It turns food and oxygen into energy, and it has its own DNA, passed down from your mother."
-   }
-  },
-  {
-   "day": 6,
-   "bigger": {
-    "name": "Voyager 1",
-    "size": "about 1 light-day away",
-    "log": 13.4,
-    "fact": "Launched in 1977, it is now so far away that a radio message at the speed of light takes about a whole day to get there."
-   },
-   "smaller": {
-    "name": "A virus",
-    "size": "about 100 nanometres",
-    "log": -7.0,
-    "fact": "Much smaller than a bacterium, and not quite alive. It can do nothing until it gets inside a cell and takes over."
-   }
-  },
-  {
-   "day": 7,
-   "bigger": {
-    "name": "Proxima Centauri",
-    "size": "4.2 light-years away",
-    "log": 16.6,
-    "fact": "A light-year is how far light travels in a year: about 9.5 trillion km. The nearest star is 4.2 of them away, so we see it as it was 4.2 years ago."
-   },
-   "smaller": {
-    "name": "A protein",
-    "size": "haemoglobin, 6 nanometres",
-    "log": -8.2,
-    "fact": "Proteins are tiny folded machines. Each red blood cell carries about 270 million haemoglobin molecules, all grabbing oxygen to deliver round your body."
-   }
-  },
-  {
-   "day": 8,
-   "bigger": {
-    "name": "Betelgeuse",
-    "size": "about 550 light-years away",
-    "log": 18.7,
-    "fact": "This red supergiant is so big that, put where the Sun is, it would swallow Mercury, Venus, Earth and Mars and reach into the asteroid belt."
-   },
-   "smaller": {
-    "name": "DNA",
-    "size": "2 nanometres wide",
-    "log": -8.7,
-    "fact": "The DNA in one cell would stretch to about 2 metres. Lined up end to end, all of yours would reach the Sun and back around 200 times."
-   }
-  },
-  {
-   "day": 9,
-   "bigger": {
-    "name": "The Milky Way",
-    "size": "100,000 light-years across",
-    "log": 20.98,
-    "fact": "Our galaxy holds 100 to 400 billion stars. The Sun takes about 230 million years to go round its centre just once."
-   },
-   "smaller": {
-    "name": "A water molecule",
-    "size": "0.28 nanometres",
-    "log": -9.55,
-    "fact": "One glass of water holds roughly 8 trillion trillion of them. Two hydrogen atoms and one oxygen atom: that is all water is."
-   }
-  },
-  {
-   "day": 10,
-   "bigger": {
-    "name": "Andromeda Galaxy",
-    "size": "2.5 million light-years away",
-    "log": 22.4,
-    "fact": "You can see it with your own eyes on a dark night. The light reaching you left before humans existed. It is heading our way, and we will merge in about 4 to 5 billion years."
-   },
-   "smaller": {
-    "name": "An atom",
-    "size": "0.1 nanometres",
-    "log": -10.0,
-    "fact": "Atoms are almost entirely empty space. If an atom were a football stadium, its nucleus would be a pea in the middle."
-   }
-  },
-  {
-   "day": 11,
-   "bigger": {
-    "name": "The Virgo Cluster",
-    "size": "about 54 million light-years away",
-    "log": 23.7,
-    "fact": "A crowd of over a thousand galaxies, and the centre of the huge supercluster that our own galaxy belongs to."
-   },
-   "smaller": {
-    "name": "The electron cloud",
-    "size": "a cloud, not an orbit",
-    "log": -10.0,
-    "fact": "Electrons do not circle the nucleus like planets. They are fuzzy clouds showing where an electron is most likely to be found."
-   }
-  },
-  {
-   "day": 12,
-   "bigger": {
-    "name": "The cosmic web",
-    "size": "hundreds of millions of light-years",
-    "log": 24.7,
-    "fact": "Galaxies are not spread out evenly. They sit along giant threads around enormous empty voids, a bit like the film on soap bubbles."
-   },
-   "smaller": {
-    "name": "The nucleus",
-    "size": "about 0.00001 nanometres",
-    "log": -14.2,
-    "fact": "A tiny core holding over 99.9% of the atom's mass, packed together by the strongest force in nature."
-   }
-  },
-  {
-   "day": 13,
-   "bigger": {
-    "name": "The observable universe",
-    "size": "93 billion light-years across",
-    "log": 26.9,
-    "fact": "Everything we could ever see from Earth. It holds at least a couple of hundred billion galaxies, each with billions of stars."
-   },
-   "smaller": {
-    "name": "A proton",
-    "size": "about 1 femtometre",
-    "log": -14.8,
-    "fact": "A femtometre is a millionth of a billionth of a metre. Every proton is made of three smaller particles called quarks."
-   }
-  },
-  {
-   "day": 14,
-   "bigger": {
-    "name": "The Webb telescope",
-    "size": "1.5 million km from Earth",
-    "log": 26.1,
-    "fact": "It sees in infrared and spots galaxies as they were only a few hundred million years after the Big Bang. Looking far away is looking back in time."
-   },
-   "smaller": {
-    "name": "Quarks",
-    "size": "too small to measure",
-    "log": -18.0,
-    "fact": "Most of a proton's mass is not the quarks at all. It is the energy of the force holding them together, because E=mc squared."
-   }
-  },
-  {
-   "day": 15,
-   "bigger": {
-    "name": "The cosmic calendar",
-    "size": "13.8 billion years",
-    "log": 26.9,
-    "fact": "Squash the universe's age into one year. Earth appears in early September, dinosaurs around Christmas, and humans in the last dozen minutes of New Year's Eve."
-   },
-   "smaller": {
-    "name": "The electron",
-    "size": "a single point",
-    "log": -18.0,
-    "fact": "As far as we can tell, an electron has no size at all. It is a point, and yet it decides how all of chemistry works."
-   }
-  },
-  {
-   "day": 16,
-   "bigger": {
-    "name": "Gravity",
-    "size": "bends space and time",
-    "log": 7.1,
-    "fact": "Einstein said mass bends space-time, like a bowling ball on a trampoline. Planets are not pulled, they roll along the curves."
-   },
-   "smaller": {
-    "name": "The neutrino",
-    "size": "almost no mass",
-    "log": -18.0,
-    "fact": "About 65 billion neutrinos from the Sun pass through every square centimetre of you each second, and nearly all of them go straight through."
-   }
-  },
-  {
-   "day": 17,
-   "bigger": {
-    "name": "Time and speed",
-    "size": "GPS satellites, 20,200 km up",
-    "log": 7.4,
-    "fact": "Time runs slightly faster where gravity is weaker. GPS clocks gain about 38 millionths of a second a day, and without correction GPS would drift by about 10 km daily."
-   },
-   "smaller": {
-    "name": "The Planck length",
-    "size": "1.6 x 10^-35 metres",
-    "log": -34.8,
-    "fact": "The smallest length that physics can make sense of. Below it, our best theories break down, and nobody knows what is there."
-   }
-  },
-  {
-   "day": 18,
-   "bigger": {
-    "name": "A black hole",
-    "size": "Sagittarius A*, 26,000 light-years away",
-    "log": 20.4,
-    "fact": "At the heart of our galaxy sits a black hole with the mass of 4 million Suns. Inside its edge, not even light can escape."
-   },
-   "smaller": {
-    "name": "The atoms in you",
-    "size": "about 7 octillion",
-    "log": -10.0,
-    "fact": "That is 7 followed by 27 zeros. Nearly all of you is just four kinds: hydrogen, oxygen, carbon and nitrogen."
-   }
-  },
-  {
-   "day": 19,
-   "bigger": {
-    "name": "A neutron star",
-    "size": "about 20 km across",
-    "log": 4.3,
-    "fact": "When a huge star dies, its core can crush into a ball the size of a city. One teaspoon of it would weigh billions of tonnes."
-   },
-   "smaller": {
-    "name": "Stardust",
-    "size": "made in stars",
-    "log": -10.0,
-    "fact": "The hydrogen in you dates from the Big Bang. Carbon, oxygen and iron were made inside stars and flung out when they died."
-   }
-  },
-  {
-   "day": 20,
-   "bigger": {
-    "name": "Dark matter and dark energy",
-    "size": "most of the universe",
-    "log": 21.3,
-    "fact": "Everything we can see makes up only about 5% of the universe. About 27% is dark matter and 68% dark energy, and nobody knows what they really are."
-   },
-   "smaller": {
-    "name": "Banana antimatter",
-    "size": "1 positron every 75 minutes",
-    "log": -18.0,
-    "fact": "Bananas contain a little radioactive potassium. About every 75 minutes one atom in a banana gives off a positron, a bit of antimatter."
-   }
-  },
-  {
-   "day": 21,
-   "bigger": {
-    "name": "The expanding universe",
-    "size": "space itself is stretching",
-    "log": 26.9,
-    "fact": "Far-off galaxies are moving away from us, and the farther away, the faster. Since 1998 we know the stretching is speeding up."
-   },
-   "smaller": {
-    "name": "The cell membrane",
-    "size": "7.5 nanometres thick",
-    "log": -8.1,
-    "fact": "A skin made of two layers of fat, with gates and guards built in. It decides what goes in and out of every cell."
-   }
-  },
-  {
-   "day": 22,
-   "bigger": {
-    "name": "The oldest light",
-    "size": "380,000 years after the Big Bang",
-    "log": 26.6,
-    "fact": "Light from the early universe still fills the sky as faint microwaves, at about 2.7 degrees above absolute zero. A little of the fuzz on old analogue TVs was this."
-   },
-   "smaller": {
-    "name": "A neuron",
-    "size": "one of 86 billion",
-    "log": -4.7,
-    "fact": "Your brain has about 86 billion nerve cells. Their signals can travel at up to 120 metres a second, about 430 km/h."
-   }
-  },
-  {
-   "day": 23,
-   "bigger": {
-    "name": "Planets around other stars",
-    "size": "TRAPPIST-1, 40 light-years away",
-    "log": 17.6,
-    "fact": "We have confirmed over 6,000 planets around other stars. TRAPPIST-1 has seven Earth-sized worlds, and some might be able to hold liquid water."
-   },
-   "smaller": {
-    "name": "A synapse",
-    "size": "a gap of 20 nanometres",
-    "log": -7.7,
-    "fact": "Where one neuron talks to the next. A chemical messenger crosses the gap in under a millisecond, and that is how thoughts happen."
-   }
-  },
-  {
-   "day": 24,
-   "bigger": {
-    "name": "The cosmic speed limit",
-    "size": "Parker Solar Probe, 690,000 km/h",
-    "log": 16.6,
-    "fact": "The fastest thing humans ever made. Even at that speed, it would take about 6,500 years to reach Proxima Centauri."
-   },
-   "smaller": {
-    "name": "A ribosome",
-    "size": "25 nanometres",
-    "log": -7.6,
-    "fact": "A tiny machine that reads instructions and builds proteins, adding a few building blocks every second. One cell can have millions of them."
-   }
-  },
-  {
-   "day": 25,
-   "bigger": {
-    "name": "Kardashev scale",
-    "size": "ranking civilisations",
-    "log": 11.2,
-    "fact": "In 1964 Nikolai Kardashev ranked civilisations by energy: Type I uses a whole planet's, Type II a whole star's, Type III a whole galaxy's. Humans are around 0.7."
-   },
-   "smaller": {
-    "name": "ATP",
-    "size": "the energy coin",
-    "log": -9.0,
-    "fact": "Your cells make and use about your own body weight in ATP every day, recycling the same molecules again and again."
-   }
-  },
-  {
-   "day": 26,
-   "bigger": {
-    "name": "Where is everybody?",
-    "size": "the Fermi paradox",
-    "log": 20.98,
-    "fact": "With hundreds of billions of stars, some far older than the Sun, there should be other civilisations. So why haven't we heard from any? Nobody knows."
-   },
-   "smaller": {
-    "name": "Your genome",
-    "size": "3 billion letters",
-    "log": -5.2,
-    "fact": "Your instruction book has about 20,000 genes, and any two people on Earth have DNA that is about 99.9% identical."
-   }
-  },
-  {
-   "day": 27,
-   "bigger": {
-    "name": "Seeing the past",
-    "size": "everything is old news",
-    "log": 11.2,
-    "fact": "Light takes time to travel. You see the Moon as it was 1.3 seconds ago, the Sun 8 minutes ago and Andromeda 2.5 million years ago."
-   },
-   "smaller": {
-    "name": "Quantum tunnelling",
-    "size": "particles that cheat",
-    "log": -10.0,
-    "fact": "The Sun's core is too cool for protons to collide head-on. They sneak through the barrier by quantum tunnelling, and that is why the Sun shines."
-   }
-  },
-  {
-   "day": 28,
-   "bigger": {
-    "name": "The edge of the universe",
-    "size": "no edge found",
-    "log": 26.9,
-    "fact": "Measurements say the universe is very close to flat, with no edge that we can find. The observable universe is just as far as light has had time to travel."
-   },
-   "smaller": {
-    "name": "Wave or particle?",
-    "size": "the double slit",
-    "log": -10.0,
-    "fact": "Fire electrons one at a time at two slits and they land as dots, yet the dots build up a wave pattern. Tiny things act like both."
-   }
-  },
-  {
-   "day": 29,
-   "bigger": {
-    "name": "The far future",
-    "size": "trillions of years away",
-    "log": 26.9,
-    "fact": "The Sun will swell into a red giant in about 5 billion years. In the very distant future the last stars fade and the universe goes cold and dark."
-   },
-   "smaller": {
-    "name": "Nothing ever touches",
-    "size": "atoms push, never meet",
-    "log": -10.0,
-    "fact": "When you sit on a chair, the electrons in your atoms push away the electrons in the chair. In a way you hover above it."
-   }
-  },
-  {
-   "day": 30,
-   "bigger": {
-    "name": "The Great Attractor",
-    "size": "hundreds of millions of light-years away",
-    "log": 24.4,
-    "fact": "Our whole galaxy is drifting towards it at about 2 million km/h. Much of it is hidden behind the dusty disc of the Milky Way."
-   },
-   "smaller": {
-    "name": "The middle of everything",
-    "size": "about 0.1 mm",
-    "log": -3.9,
-    "fact": "Halfway between the biggest and smallest scales is about a hair's width. At 1.7 metres, we are surprisingly close to the middle of it all."
-   }
-  }
- ]
+"start": "2026-12-14",
+"human": 0.23,
+"days": [
+{
+"day": 1,
+"bigger": {
+"name": "Mount Everest",
+"size": "8.8 km tall",
+"log": 3.95,
+"fact": "The tallest point on Earth is 8.8 km high, yet jumbo jets cruise higher, at around 11 km. To the planet, Everest is just a tiny wrinkle."
+},
+"smaller": {
+"name": "A human hair",
+"size": "0.07 mm wide",
+"log": -4.15,
+"fact": "About 14 hairs side by side would fit across one millimetre. A hair is already far smaller than anything most of us can measure by eye."
+}
+},
+{
+"day": 2,
+"bigger": {
+"name": "The Earth",
+"size": "12,742 km across",
+"log": 7.1,
+"fact": "Drive right round the equator without stopping at 100 km/h and it would take about 17 days. And that is just our home."
+},
+"smaller": {
+"name": "A human cell",
+"size": "about 0.02 mm wide",
+"log": -4.7,
+"fact": "Your body has about 30 trillion human cells. Each one is a tiny, busy city with its own power station, post office and recycling centre."
+}
+},
+{
+"day": 3,
+"bigger": {
+"name": "The Moon",
+"size": "384,400 km away",
+"log": 8.58,
+"fact": "About 30 Earths could fit in a row between us and the Moon. Light makes the trip in 1.3 seconds. The Apollo astronauts needed about three days."
+},
+"smaller": {
+"name": "A red blood cell",
+"size": "0.0075 mm wide",
+"log": -5.12,
+"fact": "Your bone marrow makes about 2 million new red blood cells every single second. Each one lives for about four months."
+}
+},
+{
+"day": 4,
+"bigger": {
+"name": "The Sun",
+"size": "1.39 million km across",
+"log": 9.14,
+"fact": "About 109 Earths would fit across the Sun, and over a million Earths would fit inside it. It is a pretty ordinary star."
+},
+"smaller": {
+"name": "A bacterium",
+"size": "0.002 mm long",
+"log": -5.7,
+"fact": "There are about as many bacteria living in and on you as there are human cells. Most of them live in your gut and are helpful."
+}
+},
+{
+"day": 5,
+"bigger": {
+"name": "Sunlight to Neptune",
+"size": "4.5 billion km away",
+"log": 12.65,
+"fact": "Sunlight takes 8 minutes to reach Earth, but about 4 hours to reach Neptune, the farthest planet from the Sun."
+},
+"smaller": {
+"name": "A mitochondrion",
+"size": "about 0.001 mm long",
+"log": -6.0,
+"fact": "The powerhouse of the cell. It turns food and oxygen into energy, and it has its own DNA, passed down from your mother."
+}
+},
+{
+"day": 6,
+"bigger": {
+"name": "Voyager 1",
+"size": "about 1 light-day away",
+"log": 13.4,
+"fact": "Launched in 1977, it is now so far away that a radio message at the speed of light takes about a whole day to get there."
+},
+"smaller": {
+"name": "A virus",
+"size": "about 100 nanometres",
+"log": -7.0,
+"fact": "Much smaller than a bacterium, and not quite alive. It can do nothing until it gets inside a cell and takes over."
+}
+},
+{
+"day": 7,
+"bigger": {
+"name": "Proxima Centauri",
+"size": "4.2 light-years away",
+"log": 16.6,
+"fact": "A light-year is how far light travels in a year: about 9.5 trillion km. The nearest star is 4.2 of them away, so we see it as it was 4.2 years ago."
+},
+"smaller": {
+"name": "A protein",
+"size": "haemoglobin, 6 nanometres",
+"log": -8.2,
+"fact": "Proteins are tiny folded machines. Each red blood cell carries about 270 million haemoglobin molecules, all grabbing oxygen to deliver round your body."
+}
+},
+{
+"day": 8,
+"bigger": {
+"name": "Betelgeuse",
+"size": "about 550 light-years away",
+"log": 18.7,
+"fact": "This red supergiant is so big that, put where the Sun is, it would swallow Mercury, Venus, Earth and Mars and reach into the asteroid belt."
+},
+"smaller": {
+"name": "DNA",
+"size": "2 nanometres wide",
+"log": -8.7,
+"fact": "The DNA in one cell would stretch to about 2 metres. Lined up end to end, all of yours would reach the Sun and back around 200 times."
+}
+},
+{
+"day": 9,
+"bigger": {
+"name": "The Milky Way",
+"size": "100,000 light-years across",
+"log": 20.98,
+"fact": "Our galaxy holds 100 to 400 billion stars. The Sun takes about 230 million years to go round its centre just once."
+},
+"smaller": {
+"name": "A water molecule",
+"size": "0.28 nanometres",
+"log": -9.55,
+"fact": "One glass of water holds roughly 8 trillion trillion of them. Two hydrogen atoms and one oxygen atom: that is all water is."
+}
+},
+{
+"day": 10,
+"bigger": {
+"name": "Andromeda Galaxy",
+"size": "2.5 million light-years away",
+"log": 22.4,
+"fact": "You can see it with your own eyes on a dark night. The light reaching you left before humans existed. It is heading our way, and we will merge in about 4 to 5 billion years."
+},
+"smaller": {
+"name": "An atom",
+"size": "0.1 nanometres",
+"log": -10.0,
+"fact": "Atoms are almost entirely empty space. If an atom were a football stadium, its nucleus would be a pea in the middle."
+}
+},
+{
+"day": 11,
+"bigger": {
+"name": "The Virgo Cluster",
+"size": "about 54 million light-years away",
+"log": 23.7,
+"fact": "A crowd of over a thousand galaxies, and the centre of the huge supercluster that our own galaxy belongs to."
+},
+"smaller": {
+"name": "The electron cloud",
+"size": "a cloud, not an orbit",
+"log": -10.0,
+"fact": "Electrons do not circle the nucleus like planets. They are fuzzy clouds showing where an electron is most likely to be found."
+}
+},
+{
+"day": 12,
+"bigger": {
+"name": "The cosmic web",
+"size": "hundreds of millions of light-years",
+"log": 24.7,
+"fact": "Galaxies are not spread out evenly. They sit along giant threads around enormous empty voids, a bit like the film on soap bubbles."
+},
+"smaller": {
+"name": "The nucleus",
+"size": "about 0.00001 nanometres",
+"log": -14.2,
+"fact": "A tiny core holding over 99.9% of the atom's mass, packed together by the strongest force in nature."
+}
+},
+{
+"day": 13,
+"bigger": {
+"name": "The observable universe",
+"size": "93 billion light-years across",
+"log": 26.9,
+"fact": "Everything we could ever see from Earth. It holds at least a couple of hundred billion galaxies, each with billions of stars."
+},
+"smaller": {
+"name": "A proton",
+"size": "about 1 femtometre",
+"log": -14.8,
+"fact": "A femtometre is a millionth of a billionth of a metre. Every proton is made of three smaller particles called quarks."
+}
+},
+{
+"day": 14,
+"bigger": {
+"name": "The Webb telescope",
+"size": "1.5 million km from Earth",
+"log": 26.1,
+"fact": "It sees in infrared and spots galaxies as they were only a few hundred million years after the Big Bang. Looking far away is looking back in time."
+},
+"smaller": {
+"name": "Quarks",
+"size": "too small to measure",
+"log": -18.0,
+"fact": "Most of a proton's mass is not the quarks at all. It is the energy of the force holding them together, because E=mc squared."
+}
+},
+{
+"day": 15,
+"bigger": {
+"name": "The cosmic calendar",
+"size": "13.8 billion years",
+"log": 26.9,
+"fact": "Squash the universe's age into one year. Earth appears in early September, dinosaurs around Christmas, and humans in the last dozen minutes of New Year's Eve."
+},
+"smaller": {
+"name": "The electron",
+"size": "a single point",
+"log": -18.0,
+"fact": "As far as we can tell, an electron has no size at all. It is a point, and yet it decides how all of chemistry works."
+}
+},
+{
+"day": 16,
+"bigger": {
+"name": "Gravity",
+"size": "bends space and time",
+"log": 7.1,
+"fact": "Einstein said mass bends space-time, like a bowling ball on a trampoline. Planets are not pulled, they roll along the curves."
+},
+"smaller": {
+"name": "The neutrino",
+"size": "almost no mass",
+"log": -18.0,
+"fact": "About 65 billion neutrinos from the Sun pass through every square centimetre of you each second, and nearly all of them go straight through."
+}
+},
+{
+"day": 17,
+"bigger": {
+"name": "Time and speed",
+"size": "GPS satellites, 20,200 km up",
+"log": 7.4,
+"fact": "Time runs slightly faster where gravity is weaker. GPS clocks gain about 38 millionths of a second a day, and without a fix GPS would drift by about 10 km daily."
+},
+"smaller": {
+"name": "The Planck length",
+"size": "1.6 x 10^-35 metres",
+"log": -34.8,
+"fact": "The smallest length that physics can make sense of. Below it, our best theories break down, and nobody knows what is there."
+}
+},
+{
+"day": 18,
+"bigger": {
+"name": "A black hole",
+"size": "Sagittarius A*, 26,000 light-years away",
+"log": 20.4,
+"fact": "At the heart of our galaxy sits a black hole with the mass of 4 million Suns. Inside its edge, not even light can escape."
+},
+"smaller": {
+"name": "The atoms in you",
+"size": "about 7 octillion",
+"log": -10.0,
+"fact": "That is 7 followed by 27 zeros. Nearly all of you is just four kinds: hydrogen, oxygen, carbon and nitrogen."
+}
+},
+{
+"day": 19,
+"bigger": {
+"name": "A neutron star",
+"size": "about 20 km across",
+"log": 4.3,
+"fact": "When a huge star dies, its core can crush into a ball the size of a city. One teaspoon of it would weigh billions of tonnes."
+},
+"smaller": {
+"name": "Stardust",
+"size": "made in stars",
+"log": -10.0,
+"fact": "The hydrogen in you dates from the Big Bang. Carbon, oxygen and iron were made inside stars and flung out when they died."
+}
+},
+{
+"day": 20,
+"bigger": {
+"name": "Dark matter and dark energy",
+"size": "most of the universe",
+"log": 21.3,
+"fact": "Everything we can see makes up only about 5% of the universe. About 27% is dark matter and 68% dark energy, and nobody knows what they really are."
+},
+"smaller": {
+"name": "Banana antimatter",
+"size": "1 positron every 75 minutes",
+"log": -18.0,
+"fact": "Bananas contain a little radioactive potassium. About every 75 minutes one atom in a banana gives off a positron, a bit of antimatter."
+}
+},
+{
+"day": 21,
+"bigger": {
+"name": "The expanding universe",
+"size": "space itself is stretching",
+"log": 26.9,
+"fact": "Far-off galaxies are moving away from us, and the farther away, the faster. Since 1998 we know the stretching is speeding up."
+},
+"smaller": {
+"name": "The cell membrane",
+"size": "7.5 nanometres thick",
+"log": -8.1,
+"fact": "A skin made of two layers of fat, with gates and guards built in. It decides what goes in and out of every cell."
+}
+},
+{
+"day": 22,
+"bigger": {
+"name": "The oldest light",
+"size": "380,000 years after the Big Bang",
+"log": 26.6,
+"fact": "Light from the early universe still fills the sky as faint microwaves, at about 2.7 degrees above absolute zero. A little of the fuzz on old analogue TVs was this."
+},
+"smaller": {
+"name": "A neuron",
+"size": "one of 86 billion",
+"log": -4.7,
+"fact": "Your brain has about 86 billion nerve cells. Their signals can travel at up to 120 metres a second, about 430 km/h."
+}
+},
+{
+"day": 23,
+"bigger": {
+"name": "Planets around other stars",
+"size": "TRAPPIST-1, 40 light-years away",
+"log": 17.6,
+"fact": "We have confirmed over 6,000 planets around other stars. TRAPPIST-1 has seven Earth-sized worlds, and some might be able to hold liquid water."
+},
+"smaller": {
+"name": "A synapse",
+"size": "a gap of 20 nanometres",
+"log": -7.7,
+"fact": "Where one neuron talks to the next. A chemical messenger crosses the gap in under a millisecond, and that is how thoughts happen."
+}
+},
+{
+"day": 24,
+"bigger": {
+"name": "The cosmic speed limit",
+"size": "Parker Solar Probe, 690,000 km/h",
+"log": 16.6,
+"fact": "The fastest thing humans ever made. Even at that speed, it would take about 6,500 years to reach Proxima Centauri."
+},
+"smaller": {
+"name": "A ribosome",
+"size": "25 nanometres",
+"log": -7.6,
+"fact": "A tiny machine that reads instructions and builds proteins, adding a few building blocks every second. One cell can have millions of them."
+}
+},
+{
+"day": 25,
+"bigger": {
+"name": "Kardashev scale",
+"size": "ranking civilisations",
+"log": 11.2,
+"fact": "In 1964 Nikolai Kardashev ranked civilisations by energy: Type I uses a whole planet's, Type II a whole star's, Type III a whole galaxy's. Humans are around 0.7."
+},
+"smaller": {
+"name": "ATP",
+"size": "the energy coin",
+"log": -9.0,
+"fact": "Your cells make and use about your own body weight in ATP every day, recycling the same molecules again and again."
+}
+},
+{
+"day": 26,
+"bigger": {
+"name": "Where is everybody?",
+"size": "the Fermi paradox",
+"log": 20.98,
+"fact": "With hundreds of billions of stars, some far older than the Sun, there should be other civilisations. So why haven't we heard from any? Nobody knows."
+},
+"smaller": {
+"name": "Your genome",
+"size": "3 billion letters",
+"log": -5.2,
+"fact": "Your instruction book has about 20,000 genes, and any two people on Earth have DNA that is about 99.9% identical."
+}
+},
+{
+"day": 27,
+"bigger": {
+"name": "Seeing the past",
+"size": "everything is old news",
+"log": 11.2,
+"fact": "Light takes time to travel. You see the Moon as it was 1.3 seconds ago, the Sun 8 minutes ago and Andromeda 2.5 million years ago."
+},
+"smaller": {
+"name": "Quantum tunnelling",
+"size": "particles that cheat",
+"log": -10.0,
+"fact": "The Sun's core is too cool for protons to collide head-on. They sneak through the barrier by quantum tunnelling, and that is why the Sun shines."
+}
+},
+{
+"day": 28,
+"bigger": {
+"name": "The edge of the universe",
+"size": "no edge found",
+"log": 26.9,
+"fact": "Measurements say the universe is very close to flat, with no edge that we can find. The observable universe is just as far as light has had time to travel."
+},
+"smaller": {
+"name": "Wave or particle?",
+"size": "the double slit",
+"log": -10.0,
+"fact": "Fire electrons one at a time at two slits and they land as dots, yet the dots build up a wave pattern. Tiny things act like both."
+}
+},
+{
+"day": 29,
+"bigger": {
+"name": "The far future",
+"size": "trillions of years away",
+"log": 26.9,
+"fact": "The Sun will swell into a red giant in about 5 billion years. In the very distant future the last stars fade and the universe goes cold and dark."
+},
+"smaller": {
+"name": "Nothing ever touches",
+"size": "atoms push, never meet",
+"log": -10.0,
+"fact": "When you sit on a chair, the electrons in your atoms push away the electrons in the chair. In a way you hover above it."
+}
+},
+{
+"day": 30,
+"bigger": {
+"name": "The Great Attractor",
+"size": "hundreds of millions of light-years away",
+"log": 24.4,
+"fact": "Our whole galaxy is drifting towards it at about 2 million km/h. Much of it is hidden behind the dusty disc of the Milky Way."
+},
+"smaller": {
+"name": "The middle of everything",
+"size": "about 0.1 mm",
+"log": -3.9,
+"fact": "Halfway between the biggest and smallest scales is about a hair's width. At 1.7 metres, we are surprisingly close to the middle of it all."
+}
+},
+{
+"day": 31,
+"bigger": {
+"name": "Io",
+"size": "3,640 km across",
+"log": 6.56,
+"fact": "A moon of Jupiter with over 400 active volcanoes, the most volcanic place in the solar system, flexed by Jupiter's gravity."
+},
+"smaller": {
+"name": "The tau and its family",
+"size": "heavier cousins",
+"log": -18.0,
+"fact": "There are three copies of each kind of matter particle, getting heavier each time. No one knows why nature repeats itself in this way."
+}
+},
+{
+"day": 32,
+"bigger": {
+"name": "Omega Centauri",
+"size": "about 17,000 light-years away",
+"log": 20.1,
+"fact": "The biggest globular cluster of the Milky Way. It packs about ten million old stars into a ball only 150 light-years across."
+},
+"smaller": {
+"name": "The positron",
+"size": "the electron's anti-twin",
+"log": -18.0,
+"fact": "It was predicted by Paul Dirac in 1928 and found in 1932. PET scanners in hospitals use positrons to make pictures of the inside of your body."
+}
+},
+{
+"day": 33,
+"bigger": {
+"name": "Breakthrough Starshot",
+"size": "tiny ships on light sails",
+"log": 16.6,
+"fact": "A proposal to send gram-sized probes with laser-pushed sails to Alpha Centauri at 20 percent of light speed, arriving in about 20 years."
+},
+"smaller": {
+"name": "Alexander Fleming",
+"size": "penicillin",
+"log": -5.7,
+"fact": "In 1928 he noticed a mould had killed the bacteria near it on a dish he forgot to clean. It was developed into the first antibiotic by Howard Florey and Ernst Chain."
+}
+},
+{
+"day": 34,
+"bigger": {
+"name": "The telescope",
+"size": "invented in 1608",
+"log": 0.5,
+"fact": "Galileo heard of the Dutch invention and built his own in 1609. He saw the moons of Jupiter, the phases of Venus and mountains on the Moon."
+},
+"smaller": {
+"name": "Silver",
+"size": "element number 47",
+"log": -9.5,
+"fact": "The best conductor of electricity and heat of all the metals. It also kills bacteria, and is why silver cutlery was prized."
+}
+},
+{
+"day": 35,
+"bigger": {
+"name": "Saturn's rings",
+"size": "280,000 km wide",
+"log": 8.45,
+"fact": "They stretch farther than the distance to the Moon, yet in most places they are only about ten metres thick, thinner than a house."
+},
+"smaller": {
+"name": "An oxygen molecule",
+"size": "0.3 nanometres",
+"log": -9.5,
+"fact": "Two oxygen atoms joined together. About one air molecule in five is oxygen, and it is what your mitochondria use to release energy from food."
+}
+},
+{
+"day": 36,
+"bigger": {
+"name": "The cosmological constant",
+"size": "dark energy's simplest form",
+"log": 26.9,
+"fact": "Einstein added a term to his equations to keep the universe still, then called it his biggest blunder. Today it is our best guess for dark energy."
+},
+"smaller": {
+"name": "Max Planck",
+"size": "the quantum begins",
+"log": -34.8,
+"fact": "In 1900 he suggested that energy comes in tiny packets. He did it reluctantly, as a trick to make his maths work, and started the quantum age."
+}
+},
+{
+"day": 37,
+"bigger": {
+"name": "The Carrington Event",
+"size": "the biggest solar storm",
+"log": 8.0,
+"fact": "In 1859, a huge solar storm made auroras seen as far south as the Caribbean, and set telegraph wires on fire. A similar storm today could damage power grids."
+},
+"smaller": {
+"name": "Serotonin",
+"size": "a calming messenger",
+"log": -9.0,
+"fact": "Most of the serotonin in your body is not in your brain but in your gut. It is involved in mood, digestion and sleep."
+}
+},
+{
+"day": 38,
+"bigger": {
+"name": "The first stars",
+"size": "about 100 to 200 million years after the Big Bang",
+"log": 26.9,
+"fact": "Huge, hot stars made only of hydrogen and helium, much heavier than any today. They lived briefly and exploded, making the first heavy elements."
+},
+"smaller": {
+"name": "Quantum computers",
+"size": "using superposition",
+"log": -6.0,
+"fact": "They use quantum bits that can be a blend of 0 and 1. For a few special problems they may eventually be far faster than any ordinary computer."
+}
+},
+{
+"day": 39,
+"bigger": {
+"name": "The Gaia satellite",
+"size": "a billion-star map",
+"log": 9.0,
+"fact": "Launched in 2013, it has measured the positions and movements of nearly two billion stars, the most detailed 3D map of our galaxy."
+},
+"smaller": {
+"name": "Cell division",
+"size": "one cell becomes two",
+"log": -4.7,
+"fact": "Each time a cell divides, it copies all 3 billion letters of DNA, makes a spare set of organelles, and splits. The splitting itself takes about an hour."
+}
+},
+{
+"day": 40,
+"bigger": {
+"name": "The Chandra X-ray telescope",
+"size": "launched in 1999",
+"log": 1.0,
+"fact": "X-rays do not get through our air, so telescopes must go into space to see black holes, hot gas and exploding stars."
+},
+"smaller": {
+"name": "Water's three states",
+"size": "ice, liquid, steam",
+"log": -9.5,
+"fact": "It is one of the very few common substances that can be found as a solid, liquid and gas on Earth's surface."
+}
+},
+{
+"day": 41,
+"bigger": {
+"name": "The Sun's corona",
+"size": "millions of degrees",
+"log": 9.2,
+"fact": "The Sun's outer atmosphere is hotter than its surface, over a million degrees, and nobody is completely sure why. You can see it during an eclipse."
+},
+"smaller": {
+"name": "Up and down quarks",
+"size": "inside every proton",
+"log": -18.0,
+"fact": "A proton is two up quarks and one down quark. A neutron is two downs and one up. Everything you can touch is built from just these and electrons."
+}
+},
+{
+"day": 42,
+"bigger": {
+"name": "Enceladus",
+"size": "504 km across",
+"log": 5.7,
+"fact": "A small icy moon of Saturn that shoots fountains of water into space from cracks near its south pole, hinting at a hidden ocean."
+},
+"smaller": {
+"name": "A tardigrade",
+"size": "0.5 mm long",
+"log": -3.3,
+"fact": "This tiny water bear can survive being dried out, frozen, and even a trip into the vacuum of space, then wake up again afterwards."
+}
+},
+{
+"day": 43,
+"bigger": {
+"name": "Tycho's supernova",
+"size": "8,000 light-years away",
+"log": 19.4,
+"fact": "In 1572 the astronomer Tycho Brahe saw a new star appear in the sky, which disproved the idea that the heavens never change."
+},
+"smaller": {
+"name": "DNA in a forensic lab",
+"size": "a fingerprint made of molecules",
+"log": -8.7,
+"fact": "Short repeating patterns of DNA vary from person to person. Comparing a handful of them can identify someone with a probability of one in billions."
+}
+},
+{
+"day": 44,
+"bigger": {
+"name": "The first humans",
+"size": "about 300,000 years ago",
+"log": 0.3,
+"fact": "Our species, Homo sapiens, appeared in Africa. For most of that time we lived as hunter-gatherers, and farming only began about 10,000 years ago."
+},
+"smaller": {
+"name": "A telomere",
+"size": "the end of a chromosome",
+"log": -8.5,
+"fact": "A protective cap on the end of each chromosome, like the plastic tip of a shoelace. It gets a little shorter each time a cell divides."
+}
+},
+{
+"day": 45,
+"bigger": {
+"name": "Lightning",
+"size": "electrons in a hurry",
+"log": 3.7,
+"fact": "A bolt carries about 30,000 amps and heats the air to five times hotter than the surface of the Sun. It is also the electric charge of ice crystals rubbing in a cloud."
+},
+"smaller": {
+"name": "Insulin",
+"size": "about 3 nanometres",
+"log": -8.5,
+"fact": "A small protein that tells your cells to take in sugar from the blood. It was first used to treat diabetes in 1922 and saved many lives."
+}
+},
+{
+"day": 46,
+"bigger": {
+"name": "Time dilation at speed",
+"size": "moving clocks run slow",
+"log": 8.5,
+"fact": "Fast-moving particles called muons last much longer than they should. They reach the ground only because time slows down for them."
+},
+"smaller": {
+"name": "Adrenaline",
+"size": "the fight-or-flight hormone",
+"log": -9.0,
+"fact": "When you are scared or excited it makes your heart race, widens your airways and sharpens your senses within seconds."
+}
+},
+{
+"day": 47,
+"bigger": {
+"name": "Alpha Centauri",
+"size": "4.4 light-years away",
+"log": 16.6,
+"fact": "Our nearest neighbour system is three stars: two Sun-like ones circling each other, and little Proxima Centauri orbiting far out."
+},
+"smaller": {
+"name": "Isotopes",
+"size": "the same element, different weights",
+"log": -10.0,
+"fact": "Atoms with the same number of protons but different numbers of neutrons. Carbon-12 is ordinary and carbon-14 is radioactive, which is useful for dating."
+}
+},
+{
+"day": 48,
+"bigger": {
+"name": "The Sun's magnetic field",
+"size": "flips every 11 years",
+"log": 9.14,
+"fact": "The Sun's north and south magnetic poles swap places about every 11 years, during the peak of its activity."
+},
+"smaller": {
+"name": "A hydrogen atom",
+"size": "about 0.1 nanometres",
+"log": -10.3,
+"fact": "The simplest atom: one proton and one electron. It makes up about three-quarters of all ordinary matter in the universe."
+}
+},
+{
+"day": 49,
+"bigger": {
+"name": "The tides",
+"size": "reaches the whole ocean",
+"log": 7.1,
+"fact": "The Moon's pull makes the sea bulge, so there are two high tides a day. In the Bay of Fundy in Canada the water can rise by 16 metres."
+},
+"smaller": {
+"name": "An electron microscope image",
+"size": "seeing atoms",
+"log": -9.5,
+"fact": "The best electron microscopes can pick out single atoms, and even show how the atoms in a crystal are arranged."
+}
+},
+{
+"day": 50,
+"bigger": {
+"name": "Mount Vesuvius",
+"size": "1,281 metres tall",
+"log": 3.1,
+"fact": "The volcano that buried Pompeii in AD 79. A cloud of hot gas killed people in minutes, and ash preserved the town for 1,700 years."
+},
+"smaller": {
+"name": "CRISPR",
+"size": "molecular scissors",
+"log": -8.7,
+"fact": "A tool borrowed from bacteria that can cut DNA at a chosen spot. In 2020 its inventors, Jennifer Doudna and Emmanuelle Charpentier, won the Nobel Prize."
+}
+},
+{
+"day": 51,
+"bigger": {
+"name": "A light-second",
+"size": "300,000 km",
+"log": 8.5,
+"fact": "Light crosses the gap between Earth and the Moon in a bit more than a second, so a radio message to an astronaut there has a one-second delay each way."
+},
+"smaller": {
+"name": "A drop of water",
+"size": "about 4 mm across",
+"log": -2.4,
+"fact": "A single drop holds around 1.7 sextillion water molecules. Surface tension pulls it into a rounded shape as the molecules stick together."
+}
+},
+{
+"day": 52,
+"bigger": {
+"name": "The Sombrero Galaxy",
+"size": "28 million light-years away",
+"log": 23.4,
+"fact": "A galaxy seen edge-on, with a bright bulge and a dark dust lane, so it looks like a hat with a brim."
+},
+"smaller": {
+"name": "Plutonium",
+"size": "element number 94",
+"log": -9.5,
+"fact": "A man-made element named after the dwarf planet Pluto. It powers space probes such as the Voyagers and the Mars rovers, using the heat given off as it decays."
+}
+},
+{
+"day": 53,
+"bigger": {
+"name": "A solar flare",
+"size": "an explosion on the Sun",
+"log": 8.0,
+"fact": "The biggest flares release in minutes as much energy as millions of hydrogen bombs, and can disturb satellites and power grids."
+},
+"smaller": {
+"name": "A touch receptor",
+"size": "feeling the world",
+"log": -4.0,
+"fact": "Your fingertips have thousands of tiny sensors per square centimetre, so they can feel a bump only a thousandth of a millimetre high."
+}
+},
+{
+"day": 54,
+"bigger": {
+"name": "A brown dwarf",
+"size": "between a planet and a star",
+"log": 8.1,
+"fact": "Too small to start fusion like a proper star, but far bigger than any planet. It is sometimes called a failed star."
+},
+"smaller": {
+"name": "Actin and myosin",
+"size": "muscle proteins",
+"log": -8.0,
+"fact": "Myosin heads grab actin and pull, like rowers, thousands of times a second. They use ATP as fuel, and when you die and ATP runs out, muscles stiffen."
+}
+},
+{
+"day": 55,
+"bigger": {
+"name": "The Fermi bubbles",
+"size": "50,000 light-years tall",
+"log": 20.7,
+"fact": "Two huge bubbles of gamma-ray glowing gas above and below the Milky Way's centre, perhaps from a meal that our black hole had a few million years ago."
+},
+"smaller": {
+"name": "A paramecium",
+"size": "0.2 mm long",
+"log": -3.7,
+"fact": "A single cell that swims about in ponds by beating thousands of tiny hairs, and steers around obstacles with no brain at all."
+}
+},
+{
+"day": 56,
+"bigger": {
+"name": "The Earth from the Moon",
+"size": "Earthrise in 1968",
+"log": 8.58,
+"fact": "On Apollo 8, astronauts saw the Earth rise over the Moon's horizon and took a photo, Earthrise, which helped start the environmental movement."
+},
+"smaller": {
+"name": "An enzyme",
+"size": "a few nanometres",
+"log": -8.5,
+"fact": "Enzymes speed up chemistry. The amylase in your saliva starts digesting starch, which is why bread tastes sweeter the longer you chew it."
+}
+},
+{
+"day": 57,
+"bigger": {
+"name": "Voyager's Pale Blue Dot",
+"size": "a photo from 6 billion km",
+"log": 12.8,
+"fact": "In 1990 Voyager 1 turned and took a photo of Earth as a speck less than a pixel wide. Carl Sagan wrote about it: everyone you have ever known was on that dot."
+},
+"smaller": {
+"name": "Archaea",
+"size": "the third kind of life",
+"log": -6.0,
+"fact": "They look like bacteria but are as different as we are, and are a separate branch of life. We are in fact more closely related to archaea than bacteria."
+}
+},
+{
+"day": 58,
+"bigger": {
+"name": "Stephen Hawking",
+"size": "black holes and time",
+"log": 4.0,
+"fact": "He showed that black holes give off a faint glow and slowly evaporate. His book A Brief History of Time sold over 25 million copies."
+},
+"smaller": {
+"name": "Plastic",
+"size": "long chains",
+"log": -8.0,
+"fact": "Plastics are polymers, extremely long chains of repeating units. A polythene molecule can be tens of thousands of carbon atoms in a row."
+}
+},
+{
+"day": 59,
+"bigger": {
+"name": "The first minutes",
+"size": "when hydrogen and helium formed",
+"log": 26.9,
+"fact": "In the first three minutes the universe was hot enough to fuse hydrogen into helium. That is why about a quarter of ordinary matter is still helium."
+},
+"smaller": {
+"name": "Bioluminescence",
+"size": "living light",
+"log": -6.0,
+"fact": "Fireflies, jellyfish and deep-sea fish make light with a chemical reaction. In some places, plankton make waves glow blue at night."
+}
+},
+{
+"day": 60,
+"bigger": {
+"name": "The twin paradox",
+"size": "a traveller ages less",
+"log": 8.5,
+"fact": "If one twin goes off in a fast spaceship and comes back, they will be younger than the twin who stayed. This has been measured with clocks on fast aircraft."
+},
+"smaller": {
+"name": "A bacteriophage",
+"size": "about 200 nanometres",
+"log": -6.7,
+"fact": "A virus that attacks bacteria. Many look like tiny lunar landers, and they land on a bacterium and inject their DNA through a needle."
+}
+},
+{
+"day": 61,
+"bigger": {
+"name": "The Arecibo message",
+"size": "sent in 1974",
+"log": 3.0,
+"fact": "We beamed a short message towards a star cluster 25,000 light-years away. It will take 25,000 years to arrive, and the same again for any reply."
+},
+"smaller": {
+"name": "Methane",
+"size": "the simplest hydrocarbon",
+"log": -9.6,
+"fact": "One carbon with four hydrogens. It is the main part of natural gas, and cows burp it, and it traps heat much better than carbon dioxide."
+}
+},
+{
+"day": 62,
+"bigger": {
+"name": "The Whirlpool Galaxy",
+"size": "23 million light-years away",
+"log": 23.3,
+"fact": "It was the first galaxy found to have a spiral shape, in 1845, drawn by Lord Rosse using a giant telescope in Ireland."
+},
+"smaller": {
+"name": "Background radiation",
+"size": "you are slightly radioactive",
+"log": -10.0,
+"fact": "There is natural radioactivity in the ground, the air, food, and even you. A banana is a tiny source, and so is granite."
+}
+},
+{
+"day": 63,
+"bigger": {
+"name": "Orbits",
+"size": "falling and missing",
+"log": 7.1,
+"fact": "Satellites are not floating. They are falling around Earth, going sideways so fast that the ground curves away beneath them as they fall."
+},
+"smaller": {
+"name": "Epigenetics",
+"size": "switches on the DNA",
+"log": -8.7,
+"fact": "Tiny chemical tags switch genes on and off without changing the letters. They explain why a skin cell and a nerve cell have the same DNA but behave differently."
+}
+},
+{
+"day": 64,
+"bigger": {
+"name": "The cosmic microwave background map",
+"size": "a baby picture",
+"log": 26.6,
+"fact": "Tiny temperature differences, about one part in 100,000, in the oldest light show where matter would later clump into galaxies."
+},
+"smaller": {
+"name": "An octopus",
+"size": "about 1 m across",
+"log": -0.2,
+"fact": "It has three hearts, blue blood and nine brains, with one in the head and one in each arm. Octopuses can open jars and escape from tanks."
+}
+},
+{
+"day": 65,
+"bigger": {
+"name": "The Burj Khalifa",
+"size": "828 metres tall",
+"log": 2.9,
+"fact": "The tallest building in the world. At the top, the Sun sets about two minutes later than at the bottom."
+},
+"smaller": {
+"name": "The smallpox virus",
+"size": "about 250 nanometres",
+"log": -6.6,
+"fact": "Smallpox killed hundreds of millions of people and then was wiped out. The last natural case was in 1977, and in 1980 the world was declared free of it."
+}
+},
+{
+"day": 66,
+"bigger": {
+"name": "The water cycle",
+"size": "the planet's plumbing",
+"log": 7.1,
+"fact": "The same water has been going around for billions of years. The water in your glass may have been drunk by a dinosaur."
+},
+"smaller": {
+"name": "Robert Hooke",
+"size": "the first look at cells",
+"log": -4.7,
+"fact": "In 1665 he looked at cork through a microscope and saw tiny boxes. He called them cells because they looked like the rooms of a monastery."
+}
+},
+{
+"day": 67,
+"bigger": {
+"name": "The Hertzsprung-Russell diagram",
+"size": "a map of all stars",
+"log": 10.0,
+"fact": "Plot stars by brightness and colour and they fall into patterns. That one chart shows how stars are born, live and die."
+},
+"smaller": {
+"name": "A skin cell",
+"size": "about 0.03 mm",
+"log": -4.5,
+"fact": "You shed tens of thousands of dead skin cells every minute, and the outer layer of your skin is replaced about every month."
+}
+},
+{
+"day": 68,
+"bigger": {
+"name": "The Shapley Supercluster",
+"size": "about 650 million light-years away",
+"log": 24.8,
+"fact": "One of the biggest clumps of galaxies we know. It is a major part of what our own galaxy is slowly being pulled towards."
+},
+"smaller": {
+"name": "A Lego brick",
+"size": "3.2 cm long",
+"log": -1.5,
+"fact": "Bricks made in 1958 still click together with ones made today. The company makes about 36 billion each year, more than any other toy maker."
+}
+},
+{
+"day": 69,
+"bigger": {
+"name": "Proxima b",
+"size": "4.2 light-years away",
+"log": 16.6,
+"fact": "A planet about the size of Earth in the habitable zone of our nearest star. But red dwarf stars send out flares that could strip its air."
+},
+"smaller": {
+"name": "Glass",
+"size": "a frozen liquid",
+"log": -9.0,
+"fact": "Sand melted and cooled quickly so its atoms never settle into a regular pattern. The old myth that old windows flow and sag is false."
+}
+},
+{
+"day": 70,
+"bigger": {
+"name": "Hubble's law",
+"size": "farther galaxies run faster",
+"log": 25.0,
+"fact": "In 1929 Edwin Hubble showed that a galaxy twice as far away is moving away twice as fast, which is how we know the universe is expanding."
+},
+"smaller": {
+"name": "Gut bacteria",
+"size": "your inner garden",
+"log": -6.0,
+"fact": "There are hundreds of kinds living in your gut. They help digest food, make vitamins, and train your immune system."
+}
+},
+{
+"day": 71,
+"bigger": {
+"name": "The Total Solar Eclipse of 2026",
+"size": "a modern spectacle",
+"log": 8.58,
+"fact": "On 12 August 2026 a total solar eclipse crossed Greenland, Iceland and northern Spain, and a deep partial eclipse was visible from Britain."
+},
+"smaller": {
+"name": "Dopamine",
+"size": "the motivation molecule",
+"log": -9.0,
+"fact": "It is not just pleasure. Dopamine is released when you expect a reward, and it helps you learn what is worth doing."
+}
+},
+{
+"day": 72,
+"bigger": {
+"name": "Vega",
+"size": "25 light-years away",
+"log": 17.4,
+"fact": "One of the brightest stars in the sky. It was the first star other than the Sun to be photographed, in 1850."
+},
+"smaller": {
+"name": "Cyanobacteria",
+"size": "blue-green microbes",
+"log": -5.7,
+"fact": "They were among the first to make oxygen through photosynthesis, about 2.4 billion years ago. Fossils of them are 3.5 billion years old."
+}
+},
+{
+"day": 73,
+"bigger": {
+"name": "The ISS pass",
+"size": "a bright dot crossing the sky",
+"log": 5.6,
+"fact": "You can see the space station with your own eyes. It looks like a very bright star moving steadily across the sky, and takes about five minutes to go from horizon to horizon."
+},
+"smaller": {
+"name": "Sulfur",
+"size": "element number 16",
+"log": -10.0,
+"fact": "A yellow rock that smells like rotten eggs when it is in the form of a gas. Volcanoes spew it out, and it is in some amino acids."
+}
+},
+{
+"day": 74,
+"bigger": {
+"name": "The Big Rip",
+"size": "a stranger possible end",
+"log": 27.0,
+"fact": "If dark energy gets stronger over time it could tear apart galaxies, then planets, then atoms. Current measurements do not suggest this will happen."
+},
+"smaller": {
+"name": "An action potential",
+"size": "a nerve signal",
+"log": -8.0,
+"fact": "A wave of sodium rushing in and potassium rushing out that travels down the axon like a spark along a fuse. Each spike lasts about a millisecond."
+}
+},
+{
+"day": 75,
+"bigger": {
+"name": "Sedna",
+"size": "a distant world",
+"log": 12.5,
+"fact": "A tiny world with a 11,000-year orbit that takes it out to 900 times the Earth's distance from the Sun. It is one of the coldest and most remote objects known."
+},
+"smaller": {
+"name": "Your skeleton",
+"size": "206 bones",
+"log": -0.5,
+"fact": "Babies are born with about 300 bones, and many fuse together as they grow. Almost half of all your bones are in your hands and feet."
+}
+},
+{
+"day": 76,
+"bigger": {
+"name": "Pluto",
+"size": "2,377 km across",
+"log": 6.38,
+"fact": "It has a huge heart-shaped plain of nitrogen ice. It was renamed a dwarf planet in 2006 because it shares its neighbourhood with many similar objects."
+},
+"smaller": {
+"name": "mRNA vaccines",
+"size": "a message that is read once",
+"log": -8.7,
+"fact": "They carry the instructions for one harmless piece of a virus. Your cells make it, your immune system learns it, and then the message breaks down."
+}
+},
+{
+"day": 77,
+"bigger": {
+"name": "Albert Einstein",
+"size": "space and time bend",
+"log": 8.5,
+"fact": "In 1915 his theory of general relativity explained gravity as bent space-time. In 1919 a solar eclipse showed that starlight really does bend around the Sun, and made him famous."
+},
+"smaller": {
+"name": "A hedgehog",
+"size": "about 25 cm long",
+"log": -0.6,
+"fact": "It has about 5,000 spines, and it curls up in a ball when scared. It is nocturnal and can wander about 2 km in a night looking for slugs and beetles."
+}
+},
+{
+"day": 78,
+"bigger": {
+"name": "Parallax",
+"size": "measuring distance with two views",
+"log": 13.4,
+"fact": "Hold up a finger and look at it with one eye then the other. It seems to jump. Astronomers use that same trick with Earth's orbit to measure nearby stars."
+},
+"smaller": {
+"name": "The Golgi apparatus",
+"size": "a stack of flat sacs",
+"log": -6.0,
+"fact": "The cell's post office. It sorts and packs proteins and sends them off to where they are needed. It is named after Camillo Golgi."
+}
+},
+{
+"day": 79,
+"bigger": {
+"name": "The wobble method",
+"size": "spotting planets by tugs",
+"log": 17.0,
+"fact": "A planet's gravity makes its star wobble slightly. In 1995 a wobble in 51 Pegasi revealed the first planet found around a Sun-like star."
+},
+"smaller": {
+"name": "Nanomedicine",
+"size": "particles that deliver drugs",
+"log": -8.0,
+"fact": "Tiny fat bubbles about 100 nanometres wide can carry medicine or mRNA into cells. They are how some COVID-19 vaccines worked."
+}
+},
+{
+"day": 80,
+"bigger": {
+"name": "Cosmic inflation",
+"size": "a split-second growth spurt",
+"log": 26.9,
+"fact": "A fraction of a second after the start, space may have stretched by an enormous amount, smoothing out the universe and planting the seeds of galaxies."
+},
+"smaller": {
+"name": "A gene",
+"size": "a recipe for a protein",
+"log": -8.7,
+"fact": "A gene is a stretch of DNA that holds the recipe for one protein. You have about 20,000, and they make up only around 2 percent of your DNA."
+}
+},
+{
+"day": 81,
+"bigger": {
+"name": "Radio telescopes",
+"size": "Jodrell Bank, 76 metres wide",
+"log": 1.9,
+"fact": "Radio waves pass through clouds and dust. In 1967 Jocelyn Bell Burnell used one to find the first pulsar, a flashing neutron star."
+},
+"smaller": {
+"name": "Antimatter",
+"size": "the mirror image",
+"log": -18.0,
+"fact": "Every particle has an antiparticle with the opposite charge. When matter meets antimatter, both vanish in a flash of energy."
+}
+},
+{
+"day": 82,
+"bigger": {
+"name": "A star's colour",
+"size": "tells you its temperature",
+"log": 9.0,
+"fact": "Red stars are the coolest, about 3,000 degrees, yellow ones like the Sun are 5,500, and the bluest stars can be over 30,000."
+},
+"smaller": {
+"name": "Inheritance",
+"size": "where you got your genes",
+"log": -5.3,
+"fact": "You have 23 pairs of chromosomes, one of each pair from each parent. That is why you can look like both, or like neither."
+}
+},
+{
+"day": 83,
+"bigger": {
+"name": "Leap years",
+"size": "keeping the calendar right",
+"log": 11.2,
+"fact": "A year is about 365.2422 days, so every four years we add a day. Century years need a special rule, to stop the calendar drifting."
+},
+"smaller": {
+"name": "A bumblebee",
+"size": "about 2 cm long",
+"log": -1.7,
+"fact": "Its wings beat about 200 times a second. A bumblebee can use its flight muscles to shiver and warm itself up on cold mornings."
+}
+},
+{
+"day": 84,
+"bigger": {
+"name": "Lagrange points",
+"size": "parking spots in space",
+"log": 9.2,
+"fact": "Five places where the pull of the Sun and Earth balance out, so things can stay in place. The Webb telescope sits at one of them."
+},
+"smaller": {
+"name": "Calcium",
+"size": "element number 20",
+"log": -10.0,
+"fact": "It makes your bones and teeth hard. It is also what triggers your muscles to contract, and your heart to beat."
+}
+},
+{
+"day": 85,
+"bigger": {
+"name": "Hot Jupiters",
+"size": "giant planets on tiny orbits",
+"log": 10.0,
+"fact": "Some giant planets circle their stars in just a few days, so close that they are hotter than lava. Nobody expected such worlds."
+},
+"smaller": {
+"name": "A snail",
+"size": "about 3 cm long",
+"log": -1.5,
+"fact": "It moves on a layer of slime, and a garden snail has about 14,000 tiny teeth on its tongue. It can even sleep for years."
+}
+},
+{
+"day": 86,
+"bigger": {
+"name": "Algol",
+"size": "93 light-years away",
+"log": 17.5,
+"fact": "The Demon Star dims every three days as a dimmer companion passes in front of it. Arab astronomers noticed it a thousand years ago."
+},
+"smaller": {
+"name": "A chloroplast",
+"size": "about 0.005 mm",
+"log": -5.3,
+"fact": "The green solar panel inside plant cells that turns sunlight, water and air into sugar. Like mitochondria, it began as a bacterium."
+}
+},
+{
+"day": 87,
+"bigger": {
+"name": "An elliptical galaxy",
+"size": "a smooth ball of old stars",
+"log": 21.0,
+"fact": "Without spiral arms and with little new star-making gas, these are some of the largest galaxies and are mostly made of old red stars."
+},
+"smaller": {
+"name": "Absolute zero",
+"size": "the coldest possible",
+"log": -10.0,
+"fact": "At minus 273.15 degrees Celsius, atoms have nearly stopped moving. Nothing can be colder, but labs have come within a billionth of a degree of it."
+}
+},
+{
+"day": 88,
+"bigger": {
+"name": "Binary stars",
+"size": "two stars orbiting each other",
+"log": 11.0,
+"fact": "More than half of all Sun-like stars have a partner. Some are so close that they share their outer layers."
+},
+"smaller": {
+"name": "The flu virus",
+"size": "about 100 nanometres",
+"log": -7.0,
+"fact": "It changes a little every year, which is why you need a new flu jab each autumn. Its genes are on eight separate strands of RNA that can swap with other flu viruses."
+}
+},
+{
+"day": 89,
+"bigger": {
+"name": "The galactic bar",
+"size": "a bar of stars in our galaxy",
+"log": 20.5,
+"fact": "The Milky Way has a long bar of stars through its centre, about 27,000 light-years long. We found this by looking at infrared light."
+},
+"smaller": {
+"name": "Haemoglobin and iron",
+"size": "the oxygen catchers",
+"log": -8.5,
+"fact": "Each haemoglobin molecule has four iron atoms, and the iron is what binds oxygen and gives blood its red colour."
+}
+},
+{
+"day": 90,
+"bigger": {
+"name": "Antarctica",
+"size": "14 million square km",
+"log": 6.6,
+"fact": "It holds about 90 percent of the world's ice. If it all melted, sea levels would rise about 58 metres."
+},
+"smaller": {
+"name": "A neutron",
+"size": "no charge",
+"log": -14.8,
+"fact": "It was only found in 1932. Outside a nucleus, a free neutron falls apart in about 15 minutes."
+}
+},
+{
+"day": 91,
+"bigger": {
+"name": "GW170817",
+"size": "two neutron stars merge",
+"log": 23.0,
+"fact": "In 2017 we saw a collision of two neutron stars using gravitational waves and light together, and learned that it makes gold."
+},
+"smaller": {
+"name": "Caffeine",
+"size": "a molecule in your coffee",
+"log": -9.5,
+"fact": "It blocks the receptors that tell your brain you are tired. It is the most widely used drug in the world, and plants make it to deter insects."
+}
+},
+{
+"day": 92,
+"bigger": {
+"name": "The Amazon rainforest",
+"size": "5.5 million square km",
+"log": 6.4,
+"fact": "It holds about one in ten of all the known species on Earth, and over 16,000 kinds of tree."
+},
+"smaller": {
+"name": "Nuclear fusion",
+"size": "joining atoms",
+"log": -14.0,
+"fact": "Light nuclei join and release energy, the way the Sun works. Scientists are trying to copy it on Earth, and in 2022 one experiment got out more energy than the laser put in."
+}
+},
+{
+"day": 93,
+"bigger": {
+"name": "The solar wind",
+"size": "400 km every second",
+"log": 11.2,
+"fact": "The Sun constantly breathes out a stream of charged particles that flows past every planet, and it takes a few days to reach Earth."
+},
+"smaller": {
+"name": "The uncertainty principle",
+"size": "you cannot know everything",
+"log": -10.0,
+"fact": "The more precisely you know where a particle is, the less you can know about how it is moving, and the other way around. It is a fact of nature and not a flaw in our tools."
+}
+},
+{
+"day": 94,
+"bigger": {
+"name": "Tectonic plates",
+"size": "continents on the move",
+"log": 6.9,
+"fact": "The ground is made of giant slabs that move at about the speed your fingernails grow, which is how mountains are made and why earthquakes happen."
+},
+"smaller": {
+"name": "A housefly",
+"size": "about 7 mm long",
+"log": -2.2,
+"fact": "It tastes with its feet and beats its wings about 200 times a second. It is hard to catch because it sees the world in slow motion compared to us."
+}
+},
+{
+"day": 95,
+"bigger": {
+"name": "A supernova",
+"size": "a star's explosion",
+"log": 10.0,
+"fact": "A dying star blows up and for a few weeks outshines its whole galaxy. This is how elements like iron and calcium are spread around space."
+},
+"smaller": {
+"name": "A frog",
+"size": "about 7 cm long",
+"log": -1.2,
+"fact": "It breathes partly through its skin and can absorb water through it too. Frogs have been on Earth for about 200 million years."
+}
+},
+{
+"day": 96,
+"bigger": {
+"name": "The Pioneer plaque",
+"size": "a message from 1972",
+"log": 8.0,
+"fact": "Pioneer 10 and 11 carry plaques showing a man, a woman, and our place in the galaxy. Pioneer 10 sent its last signal in 2003."
+},
+"smaller": {
+"name": "Smell",
+"size": "molecules that fit receptors",
+"log": -9.0,
+"fact": "You have about 400 types of smell receptor, and together they can tell apart a huge number of smells. One study claimed over a trillion, though that number is disputed."
+}
+},
+{
+"day": 97,
+"bigger": {
+"name": "Dyson spheres",
+"size": "a star-sized power plant",
+"log": 11.2,
+"fact": "Freeman Dyson suggested in 1960 that an advanced civilisation might build a shell of solar panels around its star. We look for stars that dim oddly."
+},
+"smaller": {
+"name": "Magnetism",
+"size": "from spinning electrons",
+"log": -10.0,
+"fact": "A fridge magnet works because the tiny magnets inside the iron atoms all line up in the same direction."
+}
+},
+{
+"day": 98,
+"bigger": {
+"name": "The aurora",
+"size": "about 100 km up",
+"log": 5.0,
+"fact": "Particles from the Sun hit the air in our upper atmosphere. Oxygen glows green and sometimes red, and nitrogen glows blue and purple."
+},
+"smaller": {
+"name": "Lead",
+"size": "element number 82",
+"log": -9.5,
+"fact": "A heavy, soft, poisonous metal. The Romans used it in water pipes, and the Latin name for lead is the reason its symbol is Pb."
+}
+},
+{
+"day": 99,
+"bigger": {
+"name": "An active galactic nucleus",
+"size": "a black hole's engine",
+"log": 23.0,
+"fact": "Gas spiralling into a black hole heats up and glows fiercely, and shoots out jets of particles almost at the speed of light."
+},
+"smaller": {
+"name": "Temperature",
+"size": "how fast atoms jiggle",
+"log": -10.0,
+"fact": "Heat is just atoms and molecules moving about. The faster they go, the hotter something feels."
+}
+},
+{
+"day": 100,
+"bigger": {
+"name": "Galloway Forest Dark Sky Park",
+"size": "stars in Scotland",
+"log": 4.8,
+"fact": "In south-west Scotland, a couple of hours' drive from Lenzie, is one of the darkest places in Britain. On a clear night you can see over 7,000 stars and even the Milky Way."
+},
+"smaller": {
+"name": "Capillaries",
+"size": "your smallest blood vessels",
+"log": -5.2,
+"fact": "So narrow that red blood cells must squeeze through in single file. If all your blood vessels were laid end to end they would reach about 100,000 km."
+}
+},
+{
+"day": 101,
+"bigger": {
+"name": "Apollo 11",
+"size": "384,000 km to the Moon",
+"log": 8.58,
+"fact": "In 1969 two astronauts walked on the Moon. The computer that guided them had less power than a simple pocket calculator today."
+},
+"smaller": {
+"name": "A spider",
+"size": "about 1 cm long",
+"log": -2.0,
+"fact": "Spider silk is stronger than steel of the same thickness. A spider makes it in glands in its body and can have several types of silk."
+}
+},
+{
+"day": 102,
+"bigger": {
+"name": "A parsec",
+"size": "3.26 light-years",
+"log": 16.5,
+"fact": "The distance at which a star would shift by one second of arc when seen from opposite sides of Earth's orbit. Astronomers often use it instead of light-years."
+},
+"smaller": {
+"name": "A solar cell",
+"size": "sunlight to electricity",
+"log": -6.0,
+"fact": "A photon knocks an electron free in silicon and it flows as a current. A modern panel converts about a fifth of the sunlight that hits it."
+}
+},
+{
+"day": 103,
+"bigger": {
+"name": "Mars's moons",
+"size": "Phobos and Deimos",
+"log": 4.3,
+"fact": "Phobos is about 22 km wide and is slowly spiralling towards Mars. In about 50 million years it may break up or crash."
+},
+"smaller": {
+"name": "An amino acid",
+"size": "about 0.5 nanometres",
+"log": -9.3,
+"fact": "The 20 building blocks that cells link into chains to make every protein in your body. Your body can make most of them, but 9 must come from food."
+}
+},
+{
+"day": 104,
+"bigger": {
+"name": "Triton",
+"size": "2,707 km across",
+"log": 6.43,
+"fact": "Neptune's big moon orbits backwards, which suggests it was captured from the Kuiper Belt. It has geysers of nitrogen."
+},
+"smaller": {
+"name": "A pollen allergy",
+"size": "a tiny trigger",
+"log": -4.5,
+"fact": "Birch pollen grains are about 0.02 mm across, small enough to be breathed in deeply, and a single tree can release millions of them."
+}
+},
+{
+"day": 105,
+"bigger": {
+"name": "Katherine Johnson",
+"size": "the maths of Apollo",
+"log": 8.58,
+"fact": "A NASA mathematician who calculated the paths of early American spaceflights by hand. John Glenn asked for her to check the computers' numbers before his flight."
+},
+"smaller": {
+"name": "Superposition",
+"size": "being in two states",
+"log": -10.0,
+"fact": "Before you measure it, a quantum particle can be in a blend of states at once. Measuring picks one. Schrodinger's cat was his way of showing how odd that sounds."
+}
+},
+{
+"day": 106,
+"bigger": {
+"name": "A dark matter halo",
+"size": "an invisible cloud around a galaxy",
+"log": 21.5,
+"fact": "Each galaxy sits inside a huge, round cloud of dark matter, many times bigger than the galaxy itself, which holds it together."
+},
+"smaller": {
+"name": "Evolution",
+"size": "change over generations",
+"log": -8.7,
+"fact": "Over time, small inherited differences that help creatures survive get passed on more often. Charles Darwin described how this works in 1859."
+}
+},
+{
+"day": 107,
+"bigger": {
+"name": "A quasar",
+"size": "a galaxy's blazing centre",
+"log": 25.0,
+"fact": "A supermassive black hole eating gas so fast that it outshines all the stars in its galaxy, bright enough to see across the universe."
+},
+"smaller": {
+"name": "A mutation",
+"size": "a typo in DNA",
+"log": -8.7,
+"fact": "Each of us is born with around 70 new mutations that neither parent had. Most do nothing, and a few are the raw material of evolution."
+}
+},
+{
+"day": 108,
+"bigger": {
+"name": "Mae Jemison",
+"size": "first Black woman in space",
+"log": 5.6,
+"fact": "She flew on the Space Shuttle Endeavour in 1992. Before she was an astronaut she was a doctor, and she has an asteroid and a school named after her."
+},
+"smaller": {
+"name": "Healing a cut",
+"size": "rebuilding",
+"log": -5.0,
+"fact": "Within hours, cells rush in to clean the wound, and then skin cells crawl across to close it. A new skin layer can form in a couple of weeks."
+}
+},
+{
+"day": 109,
+"bigger": {
+"name": "A neutron star's gravity",
+"size": "a ball of pure neutrons",
+"log": 4.3,
+"fact": "Gravity at the surface is about 100 billion times stronger than on Earth, and the surface is so smooth that its tallest mountains would be less than a millimetre high."
+},
+"smaller": {
+"name": "Fever",
+"size": "heat as a defence",
+"log": -3.0,
+"fact": "When you are ill your brain turns up the thermostat to make it harder for germs to multiply. A fever is a sign the immune system is working."
+}
+},
+{
+"day": 110,
+"bigger": {
+"name": "Solar panels in space",
+"size": "power from the Sun",
+"log": 1.3,
+"fact": "The ISS has solar panels that cover about 2,500 square metres, bigger than a tennis court. Together they make enough electricity to power around 40 homes."
+},
+"smaller": {
+"name": "Louis Pasteur",
+"size": "germs cause disease",
+"log": -5.7,
+"fact": "In the 1860s he showed that germs, not bad air, spread disease, and he developed vaccines for rabies and anthrax. Pasteurised milk is named after him."
+}
+},
+{
+"day": 111,
+"bigger": {
+"name": "Perseverance",
+"size": "about 3 metres long",
+"log": 0.5,
+"fact": "A car-sized rover that landed on Mars in 2021 and carried a small helicopter, Ingenuity, that flew 72 times."
+},
+"smaller": {
+"name": "An antibody",
+"size": "about 10 nanometres",
+"log": -8.0,
+"fact": "A Y-shaped protein that sticks to germs and marks them for destruction. Your body can make billions of different kinds."
+}
+},
+{
+"day": 112,
+"bigger": {
+"name": "Starlink and satellites",
+"size": "thousands in orbit",
+"log": 6.0,
+"fact": "There are now over 10,000 working satellites around Earth, many more than in the 2010s, and astronomers worry about the streaks they leave in telescope images."
+},
+"smaller": {
+"name": "Your microbiome's genes",
+"size": "a second genome",
+"log": -6.0,
+"fact": "The bacteria in and on you carry over 100 times more genes than your own DNA does, and they help with digestion and immunity."
+}
+},
+{
+"day": 113,
+"bigger": {
+"name": "Neptune's discovery",
+"size": "found with a pen",
+"log": 9.0,
+"fact": "In 1846 Urbain Le Verrier predicted where an unseen planet had to be to explain Uranus's odd orbit. Astronomers looked and found Neptune within an hour."
+},
+"smaller": {
+"name": "A hiccup",
+"size": "a spasm",
+"log": -1.0,
+"fact": "Your diaphragm jerks and your voice box snaps shut with a hic. Nobody is sure why we have them, and the record is a man who hiccuped for 68 years."
+}
+},
+{
+"day": 114,
+"bigger": {
+"name": "Orion",
+"size": "the hunter in the winter sky",
+"log": 18.8,
+"fact": "Look for the three stars in a row that make his belt. The stars are not related, and they are at very different distances from us."
+},
+"smaller": {
+"name": "A rod cell",
+"size": "sees in the dark",
+"log": -5.0,
+"fact": "Your retina has about 120 million of these cells. They are very sensitive to dim light but cannot see colour, which is why it all looks grey at night."
+}
+},
+{
+"day": 115,
+"bigger": {
+"name": "The transit method",
+"size": "spotting planets as shadows",
+"log": 17.0,
+"fact": "When a planet passes in front of its star, the star dips in brightness by a tiny amount. The Kepler telescope found thousands of planets this way."
+},
+"smaller": {
+"name": "Blood clotting",
+"size": "plugging a leak",
+"log": -6.0,
+"fact": "When you cut yourself, platelets and proteins build a mesh of tiny fibres, called fibrin, that traps blood cells and makes a scab."
+}
+},
+{
+"day": 116,
+"bigger": {
+"name": "The Euclid telescope",
+"size": "1.5 million km from Earth",
+"log": 9.2,
+"fact": "Launched in 2023, it is mapping about a third of the sky to study dark matter and dark energy in billions of galaxies."
+},
+"smaller": {
+"name": "Ageing",
+"size": "wear on the cells",
+"log": -5.0,
+"fact": "As we get older our cells repair damage less well, and the ends of the chromosomes shorten. Scientists are studying whether we can slow this down."
+}
+},
+{
+"day": 117,
+"bigger": {
+"name": "The atmosphere",
+"size": "a thin layer about 100 km deep",
+"log": 5.0,
+"fact": "If Earth were an apple, the air would be thinner than the skin, yet it gives us oxygen, weather and protection."
+},
+"smaller": {
+"name": "Gravity at the smallest scale",
+"size": "the weakest force",
+"log": -35.0,
+"fact": "Gravity is by far the weakest force. A small fridge magnet can hold up a paperclip against the pull of the whole Earth, but quantum gravity is still unsolved."
+}
+},
+{
+"day": 118,
+"bigger": {
+"name": "The honey fungus",
+"size": "9 square km of fungus",
+"log": 3.5,
+"fact": "A single fungus in Oregon covers about nine square kilometres underground and is thousands of years old. It may be the biggest living organism."
+},
+"smaller": {
+"name": "An earthworm",
+"size": "about 15 cm long",
+"log": -0.8,
+"fact": "Worms eat soil and leaves and leave behind rich earth. Charles Darwin spent 40 years studying them and found they turn over the whole top layer of soil."
+}
+},
+{
+"day": 119,
+"bigger": {
+"name": "The Big Bang",
+"size": "13.8 billion years ago",
+"log": 26.9,
+"fact": "Not an explosion in space, but the start of space itself. The whole universe was once hot, dense and smaller than an atom, and it has been expanding ever since."
+},
+"smaller": {
+"name": "A mushroom's mycelium",
+"size": "the underground network",
+"log": -4.0,
+"fact": "The mushroom is just the fruit. Underground, a web of tiny threads connects tree roots in a forest, passing along nutrients and chemical signals."
+}
+},
+{
+"day": 120,
+"bigger": {
+"name": "The Local Group",
+"size": "about 10 million light-years across",
+"log": 23.0,
+"fact": "The Milky Way, Andromeda, Triangulum and more than 50 small galaxies are all pulled together by gravity."
+},
+"smaller": {
+"name": "Hair follicles",
+"size": "a hair factory",
+"log": -4.0,
+"fact": "You have about 5 million of these. Each hair grows for years, rests, falls out, and is replaced by another one from the same follicle."
+}
+},
+{
+"day": 121,
+"bigger": {
+"name": "Europa",
+"size": "3,120 km across",
+"log": 6.49,
+"fact": "Under its icy shell there is probably a salty ocean holding about twice as much water as all of Earth's oceans."
+},
+"smaller": {
+"name": "The brain's energy use",
+"size": "a 20 watt computer",
+"log": -1.0,
+"fact": "Your brain weighs about 2 percent of your body but uses about 20 percent of your energy, roughly the power of a dim light bulb."
+}
+},
+{
+"day": 122,
+"bigger": {
+"name": "A white dwarf",
+"size": "about the size of Earth",
+"log": 6.9,
+"fact": "The glowing leftover core of a Sun-like star. It is as heavy as the Sun but squeezed to the size of Earth, and a teaspoon would weigh tonnes."
+},
+"smaller": {
+"name": "A flea",
+"size": "about 2 mm long",
+"log": -2.7,
+"fact": "A flea can jump over 100 times its own length. Like a spring, it stores up the energy and then releases it all at once."
+}
+},
+{
+"day": 123,
+"bigger": {
+"name": "Space debris",
+"size": "junk in orbit",
+"log": 6.0,
+"fact": "There are millions of pieces of rubbish up there, from old rockets to flecks of paint, moving at about 28,000 km/h, fast enough for a speck to damage a satellite."
+},
+"smaller": {
+"name": "HIV",
+"size": "about 120 nanometres",
+"log": -6.9,
+"fact": "The virus that causes AIDS attacks the immune system. Modern medicines can keep it under control, and people with treatment can live long, healthy lives."
+}
+},
+{
+"day": 124,
+"bigger": {
+"name": "A red dwarf",
+"size": "a small cool star",
+"log": 9.0,
+"fact": "The most common stars of all, about three in four. They are small and dim and burn so slowly that they could shine for trillions of years."
+},
+"smaller": {
+"name": "A quantum dot",
+"size": "a tiny crystal",
+"log": -8.0,
+"fact": "A speck of semiconductor a few nanometres wide that glows a different colour depending on its size. It is used in some TV screens."
+}
+},
+{
+"day": 125,
+"bigger": {
+"name": "Earthshine",
+"size": "the old Moon in the new Moon's arms",
+"log": 8.58,
+"fact": "When the Moon is a thin crescent you can often see the dark part glowing faintly. That is sunlight bouncing off the Earth onto the Moon and back to you."
+},
+"smaller": {
+"name": "A lotus leaf",
+"size": "nature's non-stick",
+"log": -5.0,
+"fact": "Tiny bumps on its surface make water roll up in beads and wash away the dirt. Scientists copy this to make self-cleaning surfaces."
+}
+},
+{
+"day": 126,
+"bigger": {
+"name": "An iceberg",
+"size": "90 percent underwater",
+"log": 3.0,
+"fact": "Only about a tenth of an iceberg is above the water. In 2017 one the size of Norfolk, called A68, broke off from Antarctica."
+},
+"smaller": {
+"name": "An LED",
+"size": "a tiny light",
+"log": -3.0,
+"fact": "A small piece of semiconductor that gives off light when a current passes through it. It makes about the same light as an old bulb with a tenth of the electricity."
+}
+},
+{
+"day": 127,
+"bigger": {
+"name": "Interstellar objects",
+"size": "visitors from other stars",
+"log": 12.0,
+"fact": "In 2017 a cigar-shaped rock called Oumuamua passed through the solar system from another star. It was the first interstellar visitor we ever saw."
+},
+"smaller": {
+"name": "A membrane pore",
+"size": "a tiny gate",
+"log": -9.0,
+"fact": "Proteins that form a hole through a cell's wall allow specific things through. Some water channels let in a billion water molecules a second."
+}
+},
+{
+"day": 128,
+"bigger": {
+"name": "The Sun's age",
+"size": "4.6 billion years",
+"log": 9.14,
+"fact": "It is about halfway through its life. Meteorites show the whole solar system formed at about the same time."
+},
+"smaller": {
+"name": "Synaptic plasticity",
+"size": "brain cells re-wire",
+"log": -7.7,
+"fact": "Every time you learn something, the connections between certain neurons get stronger. As neuroscientists say, neurons that fire together wire together."
+}
+},
+{
+"day": 129,
+"bigger": {
+"name": "The asteroid belt",
+"size": "between Mars and Jupiter",
+"log": 11.7,
+"fact": "Millions of rocks, but spread so thinly that their total mass is less than the Moon's, so spacecraft pass through without trouble."
+},
+"smaller": {
+"name": "A snowflake",
+"size": "about 5 mm across",
+"log": -2.3,
+"fact": "Each one grows as water vapour freezes on a speck of dust. They are always six-sided because of the shape of the water molecule, but no two are exactly alike."
+}
+},
+{
+"day": 130,
+"bigger": {
+"name": "Noctilucent clouds",
+"size": "the highest clouds",
+"log": 4.9,
+"fact": "Glowing blue-silver clouds around 80 km up, seen in summer twilight in Scotland. They are made of ice crystals on dust from meteors."
+},
+"smaller": {
+"name": "A clownfish",
+"size": "about 10 cm long",
+"log": -1.0,
+"fact": "It lives safely among the stinging arms of a sea anemone, which it protects. All clownfish are born male, and the biggest one turns female."
+}
+},
+{
+"day": 131,
+"bigger": {
+"name": "The Jovian radiation belts",
+"size": "deadly to spacecraft",
+"log": 8.5,
+"fact": "Jupiter's magnetic field traps particles at speeds that would be deadly to an astronaut. The Juno spacecraft flies in a path that dodges the worst."
+},
+"smaller": {
+"name": "Balance",
+"size": "fluid in your inner ear",
+"log": -3.0,
+"fact": "Three fluid-filled loops in each ear tell you which way you are turning. Spinning around makes the fluid keep moving after you stop, and that is why you feel dizzy."
+}
+},
+{
+"day": 132,
+"bigger": {
+"name": "Messier 87",
+"size": "55 million light-years away",
+"log": 23.7,
+"fact": "A giant galaxy at the heart of the Virgo Cluster whose black hole was the first to be photographed, in 2019."
+},
+"smaller": {
+"name": "James Chadwick",
+"size": "the neutron",
+"log": -14.8,
+"fact": "In 1932 he found the neutron, from Cambridge. It explained why atoms weigh more than just their protons."
+}
+},
+{
+"day": 133,
+"bigger": {
+"name": "Dust devils on Mars",
+"size": "whirlwinds",
+"log": 3.0,
+"fact": "Mars has dust devils up to 800 metres across that can reach 20 km high. They have helped to clean the solar panels of rovers."
+},
+"smaller": {
+"name": "The electron microscope",
+"size": "seeing the very small",
+"log": -9.0,
+"fact": "Instead of light, it uses a beam of electrons, which have a much shorter wavelength, so it can see things a thousand times smaller than a normal microscope can."
+}
+},
+{
+"day": 134,
+"bigger": {
+"name": "The main sequence",
+"size": "where stars spend most of their lives",
+"log": 9.0,
+"fact": "Stars spend about 90 percent of their lives quietly fusing hydrogen into helium. The Sun is halfway through this stage."
+},
+"smaller": {
+"name": "Your liver",
+"size": "a chemical factory",
+"log": -1.0,
+"fact": "It does over 500 jobs, including cleaning your blood and storing energy. It is the only organ that can regrow itself after part of it is removed."
+}
+},
+{
+"day": 135,
+"bigger": {
+"name": "The Bullet Cluster",
+"size": "about 3.7 billion light-years away",
+"log": 25.1,
+"fact": "Two galaxy clusters that collided. Most of the mass stayed separate from the hot gas, strong evidence for dark matter."
+},
+"smaller": {
+"name": "Aluminium",
+"size": "element number 13",
+"log": -10.0,
+"fact": "The most common metal in Earth's crust. A hundred and fifty years ago it was more valuable than gold, until a cheap way to extract it was found."
+}
+},
+{
+"day": 136,
+"bigger": {
+"name": "A volcano",
+"size": "Krakatoa, 1883",
+"log": 4.5,
+"fact": "The eruption was heard 4,800 km away, and was the loudest sound in recorded history. It made sunsets red around the world for months."
+},
+"smaller": {
+"name": "A nitrogen molecule",
+"size": "0.3 nanometres",
+"log": -9.5,
+"fact": "Nearly four out of five of the molecules in the air are this. It is very unreactive, so plants rely on bacteria to turn it into a usable form."
+}
+},
+{
+"day": 137,
+"bigger": {
+"name": "Mars",
+"size": "6,779 km across",
+"log": 6.83,
+"fact": "The Red Planet gets its colour from rusty iron in the dust. It has two tiny moons, Phobos and Deimos, shaped like lumpy potatoes."
+},
+"smaller": {
+"name": "Sugar",
+"size": "a sweet molecule",
+"log": -9.5,
+"fact": "Table sugar is a pair of simpler sugar molecules, glucose and fructose, joined together. Your digestive system splits them again."
+}
+},
+{
+"day": 138,
+"bigger": {
+"name": "The age of the universe",
+"size": "13.8 billion years",
+"log": 26.9,
+"fact": "We worked this out by measuring how fast space is expanding and winding the clock back, and it agrees with the oldest stars we know."
+},
+"smaller": {
+"name": "Alpha particles",
+"size": "a helium nucleus",
+"log": -14.5,
+"fact": "Heavy atoms such as uranium shoot out these chunks of two protons and two neutrons. A sheet of paper can stop them."
+}
+},
+{
+"day": 139,
+"bigger": {
+"name": "A giant sequoia",
+"size": "about 84 metres tall",
+"log": 1.9,
+"fact": "General Sherman, in California, is the biggest tree by volume. It is over 2,000 years old and weighs about 1,200 tonnes."
+},
+"smaller": {
+"name": "A lichen",
+"size": "algae and fungus together",
+"log": -2.0,
+"fact": "It is not one thing but a partnership: a fungus gives shelter, and an alga makes food. Lichens grow on bare rock and some are thousands of years old."
+}
+},
+{
+"day": 140,
+"bigger": {
+"name": "Rigel",
+"size": "about 860 light-years away",
+"log": 19.4,
+"fact": "A blue supergiant in Orion's foot, about 120,000 times brighter than the Sun and 78 times wider."
+},
+"smaller": {
+"name": "Your skin's layers",
+"size": "a waterproof coat",
+"log": -3.0,
+"fact": "The outer layer is just a few cells thick, but it keeps water in and germs out. You shed roughly half a kilogram of skin a year, mostly as dust."
+}
+},
+{
+"day": 141,
+"bigger": {
+"name": "The Mars Ingenuity helicopter",
+"size": "first flight on another planet",
+"log": 0.5,
+"fact": "On 19 April 2021 it flew for 39 seconds above Mars, where the air is about 1 percent as thick as on Earth, so its blades spin at about 2,400 turns a minute."
+},
+"smaller": {
+"name": "A shark's skin",
+"size": "a rough surface",
+"log": -4.0,
+"fact": "It is covered in tiny toothlike scales that reduce drag, and that discourage things growing on it. Swimsuits and boats have copied the design."
+}
+},
+{
+"day": 142,
+"bigger": {
+"name": "Baryon acoustic oscillations",
+"size": "a ruler in the sky",
+"log": 25.5,
+"fact": "Sound waves in the early universe left ripples that show up as a favourite spacing between galaxies, about 500 million light-years, which acts as a giant ruler."
+},
+"smaller": {
+"name": "A water flea",
+"size": "about 2 mm long",
+"log": -2.7,
+"fact": "A see-through creature in ponds whose heart you can see beating under a microscope. A female can make clones of herself without any mate."
+}
+},
+{
+"day": 143,
+"bigger": {
+"name": "LIGO",
+"size": "two arms, each 4 km long",
+"log": 3.6,
+"fact": "It fires lasers down two long tunnels, and a passing gravitational wave changes their lengths by a tiny amount. It measures a change thousands of times smaller than a proton."
+},
+"smaller": {
+"name": "The cell nucleus",
+"size": "about 0.006 mm",
+"log": -5.2,
+"fact": "The control room of the cell. It holds your DNA inside a double wall with tiny gates that let messages out."
+}
+},
+{
+"day": 144,
+"bigger": {
+"name": "The Perseid meteor shower",
+"size": "every August",
+"log": 4.0,
+"fact": "Each year Earth passes through a trail of dust left by comet Swift-Tuttle, and you can see dozens of shooting stars an hour at the peak."
+},
+"smaller": {
+"name": "Graphene",
+"size": "a sheet one atom thick",
+"log": -9.5,
+"fact": "A single layer of carbon atoms in a honeycomb. It is about 200 times stronger than steel by weight and was first made in 2004 using sticky tape."
+}
+},
+{
+"day": 145,
+"bigger": {
+"name": "Entropy",
+"size": "disorder always grows",
+"log": 3.0,
+"fact": "A tidy room gets messy by itself, but a messy room never tidies by itself. Entropy is a measure of how many ways things can be arranged."
+},
+"smaller": {
+"name": "DNA origami",
+"size": "folding DNA into shapes",
+"log": -7.5,
+"fact": "Scientists can fold DNA into smiley faces, boxes and tiny robots. It works because the four letters of DNA stick together in pairs."
+}
+},
+{
+"day": 146,
+"bigger": {
+"name": "The curvature of space",
+"size": "the universe seems flat",
+"log": 26.9,
+"fact": "If you draw a triangle across the whole sky, its angles add up to very close to 180 degrees, so space is flat, not curved."
+},
+"smaller": {
+"name": "A mosquito",
+"size": "about 5 mm long",
+"log": -2.3,
+"fact": "Only females bite, and they need blood to make eggs. Mosquitoes cause more human deaths than any other animal because of the diseases they spread."
+}
+},
+{
+"day": 147,
+"bigger": {
+"name": "Halley's Comet and Mark Twain",
+"size": "born and died with it",
+"log": 4.2,
+"fact": "The writer Mark Twain was born in 1835 when Halley's comet appeared, and he died in 1910 when it came back. He had predicted exactly that."
+},
+"smaller": {
+"name": "A helium atom",
+"size": "about 0.1 nanometres",
+"log": -10.2,
+"fact": "The second simplest atom. It was discovered in the Sun's light in 1868, before anyone found it on Earth, and its name comes from the Greek for sun."
+}
+},
+{
+"day": 148,
+"bigger": {
+"name": "A kilonova",
+"size": "colliding neutron stars",
+"log": 4.3,
+"fact": "When two neutron stars smash together, they make a blast that forges gold and platinum. Astronomers saw one in 2017."
+},
+"smaller": {
+"name": "A paperclip",
+"size": "about 3 cm long",
+"log": -1.5,
+"fact": "The paperclip was patented in 1899. It is a simple loop of bent wire that works because the wire is springy and wants to return to its shape."
+}
+},
+{
+"day": 149,
+"bigger": {
+"name": "Niagara Falls",
+"size": "51 metres tall",
+"log": 1.7,
+"fact": "About 3,000 tonnes of water fall over the edge every second. The falls have moved about 11 km upstream since the end of the last ice age."
+},
+"smaller": {
+"name": "Myelin",
+"size": "insulation for nerves",
+"log": -6.0,
+"fact": "A fatty wrapping around axons that speeds up signals by up to about a hundred times. In multiple sclerosis the immune system attacks it."
+}
+},
+{
+"day": 150,
+"bigger": {
+"name": "Jocelyn Bell Burnell",
+"size": "the pulsar",
+"log": 4.3,
+"fact": "As a student in 1967 she spotted a strange regular signal in her radar data. It turned out to be a spinning neutron star, the first pulsar."
+},
+"smaller": {
+"name": "A mould",
+"size": "a fungus on food",
+"log": -4.0,
+"fact": "The grey fuzz on stale bread is thousands of tiny threads that spread through the food. Penicillin was found in a mould, which saved millions of lives."
+}
+},
+{
+"day": 151,
+"bigger": {
+"name": "The Oort Cloud",
+"size": "up to about 1.5 light-years away",
+"log": 15.2,
+"fact": "A giant shell of icy lumps that probably surrounds the solar system. We have never seen it, but it is where long-period comets seem to come from."
+},
+"smaller": {
+"name": "A cell's energy",
+"size": "about 10 million ATP a second",
+"log": -8.0,
+"fact": "A single cell uses and recycles around ten million ATP molecules every second. Together, your cells make about your body weight in ATP every day."
+}
+},
+{
+"day": 152,
+"bigger": {
+"name": "Marie Curie",
+"size": "radioactivity",
+"log": 0.3,
+"fact": "She won two Nobel Prizes, in physics and chemistry, and discovered polonium and radium. Her notebooks are still radioactive and are kept in lead boxes."
+},
+"smaller": {
+"name": "A sodium-potassium pump",
+"size": "a cell's power-hungry guard",
+"log": -8.5,
+"fact": "A pump that keeps pushing sodium out and potassium in. It uses about a third of all the energy your body makes while you rest."
+}
+},
+{
+"day": 153,
+"bigger": {
+"name": "Hypervelocity stars",
+"size": "stars flung at huge speed",
+"log": 10.0,
+"fact": "Some stars have been thrown out of the Milky Way at over a thousand kilometres a second after a close encounter with the central black hole."
+},
+"smaller": {
+"name": "Red blood cell journey",
+"size": "a minute-long loop",
+"log": -5.1,
+"fact": "A red blood cell travels around your whole body in about a minute. It will do that well over 100,000 times in its four-month life."
+}
+},
+{
+"day": 154,
+"bigger": {
+"name": "The Great Barrier Reef",
+"size": "2,300 km long",
+"log": 6.4,
+"fact": "The biggest structure made by living things, built by tiny coral animals. You can see it from space."
+},
+"smaller": {
+"name": "A hummingbird",
+"size": "about 8 cm long",
+"log": -1.1,
+"fact": "Its wings beat up to 80 times a second, and it can hover and even fly backwards. Its heart beats over 1,000 times a minute."
+}
+},
+{
+"day": 155,
+"bigger": {
+"name": "The printing press",
+"size": "invented around 1440",
+"log": 0.5,
+"fact": "Johannes Gutenberg's invention made books cheap. Within 50 years, millions of books had been printed in Europe, and knowledge spread much faster."
+},
+"smaller": {
+"name": "Combustion",
+"size": "a fire",
+"log": -10.0,
+"fact": "A fire is a fast chemical reaction where a fuel combines with oxygen, releasing heat and light. It needs fuel, heat and oxygen, and taking any one away puts it out."
+}
+},
+{
+"day": 156,
+"bigger": {
+"name": "A tornado",
+"size": "a spinning funnel",
+"log": 2.5,
+"fact": "Winds can reach 480 km/h in the strongest ones, and the largest outbreaks can produce hundreds of tornadoes in a day."
+},
+"smaller": {
+"name": "A diatom",
+"size": "about 0.03 mm",
+"log": -4.5,
+"fact": "A microscopic alga with a glass shell. Diatoms drift in the sea and make about a fifth of the oxygen we breathe."
+}
+},
+{
+"day": 157,
+"bigger": {
+"name": "The Ring Nebula",
+"size": "about 2,300 light-years away",
+"log": 17.0,
+"fact": "A shell of gas puffed out by a dying star. In about five billion years the Sun is likely to make something similar."
+},
+"smaller": {
+"name": "Thermophiles",
+"size": "microbes in hot springs",
+"log": -6.0,
+"fact": "Life in the boiling pools of Yellowstone. An enzyme from one of these microbes is what makes the PCR test for DNA possible."
+}
+},
+{
+"day": 158,
+"bigger": {
+"name": "Valles Marineris",
+"size": "4,000 km long",
+"log": 6.6,
+"fact": "A canyon on Mars as long as the United States is wide, and up to 7 km deep. The Grand Canyon would be a small side crack."
+},
+"smaller": {
+"name": "Electron shells",
+"size": "the layers of an atom",
+"log": -10.0,
+"fact": "Electrons sit in layers around the nucleus. Atoms with full outer layers, like helium and neon, are unreactive, and others bond to fill theirs."
+}
+},
+{
+"day": 159,
+"bigger": {
+"name": "Jupiter's gravity",
+"size": "the solar system's bouncer",
+"log": 8.15,
+"fact": "It flings comets away and shields the inner planets from some impacts. In 1994 it caught comet Shoemaker-Levy 9 and tore it into pieces that crashed into the planet."
+},
+"smaller": {
+"name": "The cerebellum",
+"size": "the little brain",
+"log": -1.5,
+"fact": "It holds about 80 percent of all your neurons and keeps your movements smooth. It lets you ride a bike without thinking about it."
+}
+},
+{
+"day": 160,
+"bigger": {
+"name": "Climate",
+"size": "the greenhouse effect",
+"log": 7.1,
+"fact": "Carbon dioxide and methane let sunlight in and slow the heat from leaving, like a blanket. Without it Earth would average about minus 18 degrees Celsius."
+},
+"smaller": {
+"name": "RNA",
+"size": "DNA's messenger",
+"log": -8.7,
+"fact": "A working copy of a gene. Cells make RNA copies of the genes they need, and ribosomes read them to build proteins."
+}
+},
+{
+"day": 161,
+"bigger": {
+"name": "Wolf-Rayet stars",
+"size": "stars blowing themselves away",
+"log": 10.0,
+"fact": "Huge stars so hot and bright that they blow off their own outer layers in a wind of over a thousand kilometres a second."
+},
+"smaller": {
+"name": "Colour",
+"size": "a light wavelength",
+"log": -6.2,
+"fact": "Red light has a wavelength of about 700 nanometres, and violet about 400. A rainbow spreads the wavelengths out by bending them different amounts in raindrops."
+}
+},
+{
+"day": 162,
+"bigger": {
+"name": "The Great Wall of China",
+"size": "over 20,000 km long",
+"log": 7.3,
+"fact": "Built and rebuilt across many centuries. It is a myth that you can see it from the Moon, and it is hard to see even from low orbit."
+},
+"smaller": {
+"name": "A taste bud",
+"size": "about 0.05 mm wide",
+"log": -4.3,
+"fact": "You have thousands of taste buds, mostly on your tongue. Each lasts only about ten days before it is replaced."
+}
+},
+{
+"day": 163,
+"bigger": {
+"name": "Astronomical seeing",
+"size": "why stars twinkle",
+"log": 5.0,
+"fact": "Stars twinkle because their light is bent by moving pockets of air. Planets shine steadily, because they are bigger discs, and not mere points."
+},
+"smaller": {
+"name": "A chromosome",
+"size": "about 0.005 mm",
+"log": -5.3,
+"fact": "DNA wound up into a tight bundle. You have 46 of them, 23 from each parent, and they only look like Xs just before a cell divides."
+}
+},
+{
+"day": 164,
+"bigger": {
+"name": "Europa Clipper",
+"size": "launched in 2024",
+"log": 8.9,
+"fact": "A NASA probe heading for Jupiter's moon Europa to find out if its hidden ocean could support life. It is due to arrive in 2030."
+},
+"smaller": {
+"name": "A goldfish",
+"size": "about 15 cm long",
+"log": -0.8,
+"fact": "Its memory is much better than the myth says. Goldfish can be trained and remember things for months."
+}
+},
+{
+"day": 165,
+"bigger": {
+"name": "Helen Sharman",
+"size": "the first Briton in space",
+"log": 5.6,
+"fact": "In 1991 she flew to the Mir space station after being chosen from 13,000 applicants who answered an advert on the radio."
+},
+"smaller": {
+"name": "A grain of sand",
+"size": "about 0.5 mm",
+"log": -3.3,
+"fact": "There are an estimated 7.5 quintillion grains of sand on Earth, but there are probably more stars in the universe than that."
+}
+},
+{
+"day": 166,
+"bigger": {
+"name": "A hurricane",
+"size": "up to 1,000 km wide",
+"log": 6.0,
+"fact": "A spinning storm fuelled by warm sea. The biggest ones release the energy of hundreds of times the world's electricity production."
+},
+"smaller": {
+"name": "A tooth",
+"size": "enamel, the hardest part of you",
+"log": -2.0,
+"fact": "Enamel is the hardest substance in the human body, harder than bone. But it cannot repair itself, which is why we have dentists."
+}
+},
+{
+"day": 167,
+"bigger": {
+"name": "The Large Hadron Collider",
+"size": "a 27 km ring under Switzerland",
+"log": 4.4,
+"fact": "Protons race around it nearly at the speed of light, 11,000 times a second, before they are smashed together so scientists can see what they are made of."
+},
+"smaller": {
+"name": "Pixels",
+"size": "the dots of a screen",
+"log": -4.0,
+"fact": "A phone screen has a pixel about 0.05 mm wide, and each is made of red, green and blue dots that your eyes blend together."
+}
+},
+{
+"day": 168,
+"bigger": {
+"name": "Valentina Tereshkova",
+"size": "first woman in space",
+"log": 5.6,
+"fact": "In 1963 she orbited the Earth 48 times in three days. It was almost 20 years before another woman went to space."
+},
+"smaller": {
+"name": "Allergies",
+"size": "the immune system overreacting",
+"log": -6.0,
+"fact": "With hay fever, your body treats harmless pollen like a threat and releases histamine, which gives you a runny nose and itchy eyes."
+}
+},
+{
+"day": 169,
+"bigger": {
+"name": "A solar eclipse",
+"size": "Sun and Moon look the same size",
+"log": 8.58,
+"fact": "The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they appear the same size and the Moon can cover it exactly."
+},
+"smaller": {
+"name": "Salt in water",
+"size": "why it dissolves",
+"log": -9.5,
+"fact": "Water molecules pull salt's sodium and chlorine atoms apart, and surround each one. That is why salt vanishes when you stir it into a glass."
+}
+},
+{
+"day": 170,
+"bigger": {
+"name": "The Great Pyramid",
+"size": "139 metres tall",
+"log": 2.1,
+"fact": "Built around 4,500 years ago from over two million blocks, and for nearly 4,000 years it was the tallest human-made structure."
+},
+"smaller": {
+"name": "A salt crystal",
+"size": "about 0.3 mm",
+"log": -3.5,
+"fact": "Salt is made of sodium and chlorine atoms, arranged in a perfect cube pattern, which is why grains of salt are little cubes. One grain holds over a quintillion atoms."
+}
+},
+{
+"day": 171,
+"bigger": {
+"name": "Technosignatures",
+"size": "signs of technology",
+"log": 17.0,
+"fact": "Rather than life itself, astronomers also look for signs of technology: laser pulses, radio beams, or pollution gases that nature does not make."
+},
+"smaller": {
+"name": "Oganesson",
+"size": "element number 118",
+"log": -9.5,
+"fact": "The heaviest element ever made. Only a handful of atoms have ever been seen, and each one lasts less than a millisecond."
+}
+},
+{
+"day": 172,
+"bigger": {
+"name": "Standard candles",
+"size": "stars of known brightness",
+"log": 20.0,
+"fact": "If you know how bright something really is, how dim it looks tells you how far away it is, a bit like judging a car by its headlights."
+},
+"smaller": {
+"name": "Semiconductors",
+"size": "the basis of computers",
+"log": -7.0,
+"fact": "Silicon can be made to conduct or not. A modern chip has billions of tiny switches called transistors, each only a few dozen nanometres across."
+}
+},
+{
+"day": 173,
+"bigger": {
+"name": "The Sun's fate",
+"size": "a red giant in 5 billion years",
+"log": 9.14,
+"fact": "When the Sun runs out of hydrogen in its core, it will swell up and swallow Mercury and Venus, then shrink to a white dwarf."
+},
+"smaller": {
+"name": "A mantis shrimp",
+"size": "about 10 cm long",
+"log": -1.0,
+"fact": "The mantis shrimp punches with its club so fast that the water boils for an instant and makes a flash of light, and it can break aquarium glass."
+}
+},
+{
+"day": 174,
+"bigger": {
+"name": "The arrow of time",
+"size": "why time goes one way",
+"log": 3.0,
+"fact": "Eggs break but never un-break. That is because disorder, called entropy, only goes up, and it gives time its direction."
+},
+"smaller": {
+"name": "An egg cell",
+"size": "0.1 mm wide",
+"log": -4.0,
+"fact": "The biggest cell in the human body. It is about the size of the full stop at the end of this sentence."
+}
+},
+{
+"day": 175,
+"bigger": {
+"name": "An astronomical unit",
+"size": "150 million km",
+"log": 11.2,
+"fact": "The average distance from Earth to the Sun. Astronomers use it as a ruler for the solar system, so Neptune is about 30 of them away."
+},
+"smaller": {
+"name": "Streptococcus",
+"size": "chains of bacteria",
+"log": -6.0,
+"fact": "Round bacteria that grow in chains. One type causes strep throat, and another makes yoghurt."
+}
+},
+{
+"day": 176,
+"bigger": {
+"name": "Faster than light",
+"size": "space can stretch faster",
+"log": 26.9,
+"fact": "Nothing moves through space faster than light, but space itself can stretch faster. Very distant galaxies are drifting away faster than light already."
+},
+"smaller": {
+"name": "The photon",
+"size": "a particle of light",
+"log": -6.0,
+"fact": "Light comes in tiny packets called photons. Your eye can detect a single one in the dark, though you need a few to be sure you have seen something."
+}
+},
+{
+"day": 177,
+"bigger": {
+"name": "Neptune",
+"size": "49,500 km across",
+"log": 7.69,
+"fact": "The windiest planet, with storms blowing at over 2,000 km/h. It was found by maths before anyone saw it through a telescope."
+},
+"smaller": {
+"name": "Fats",
+"size": "molecules that store energy",
+"log": -8.5,
+"fact": "A fat molecule has a backbone with three long tails. Fat stores more than twice as much energy per gram as sugar."
+}
+},
+{
+"day": 178,
+"bigger": {
+"name": "The Local Bubble",
+"size": "about 1,000 light-years wide",
+"log": 19.0,
+"fact": "The Sun sits inside a huge, nearly empty bubble in space, probably carved out by exploding stars millions of years ago."
+},
+"smaller": {
+"name": "A peacock feather",
+"size": "tiny structures that make colour",
+"log": -6.0,
+"fact": "Its blues and greens are not pigment. Microscopic layers in the feather reflect certain colours of light, and so the colour changes as you move."
+}
+},
+{
+"day": 179,
+"bigger": {
+"name": "Gravitational microlensing",
+"size": "a star as a magnifying glass",
+"log": 18.0,
+"fact": "When one star passes in front of another, its gravity bends the light and briefly brightens it. This finds planets we could never otherwise see."
+},
+"smaller": {
+"name": "Water in a cell",
+"size": "about 70 percent",
+"log": -9.5,
+"fact": "Most of a cell is water. All the chemistry of life happens in this watery soup, and a cell is so crowded that it is more like jelly than a bag of liquid."
+}
+},
+{
+"day": 180,
+"bigger": {
+"name": "Titan",
+"size": "5,150 km across",
+"log": 6.71,
+"fact": "Saturn's biggest moon has thick orange air and lakes of liquid methane. In 2005 the Huygens probe landed on it."
+},
+"smaller": {
+"name": "Plankton",
+"size": "drifting life",
+"log": -4.0,
+"fact": "Tiny plants and animals that float in the sea. Phytoplankton make half of the oxygen we breathe, and they are the base of the ocean food chain."
+}
+},
+{
+"day": 181,
+"bigger": {
+"name": "The Great Red Spot",
+"size": "about 16,000 km wide",
+"log": 7.2,
+"fact": "A storm on Jupiter wider than Earth that has been raging for at least 150 years, and slowly shrinking."
+},
+"smaller": {
+"name": "A pencil",
+"size": "about 18 cm long",
+"log": -0.7,
+"fact": "A pencil can draw a line about 56 km long before it runs out. The lead is not lead at all but graphite, mixed with clay."
+}
+},
+{
+"day": 182,
+"bigger": {
+"name": "The Wow! signal",
+"size": "a strong radio burst in 1977",
+"log": 19.0,
+"fact": "A radio telescope in Ohio picked up an unusually strong signal lasting 72 seconds. The astronomer circled it and wrote Wow! on the printout. It never came again."
+},
+"smaller": {
+"name": "A mouse",
+"size": "about 8 cm long",
+"log": -1.1,
+"fact": "House mice can squeeze through a gap the size of a pencil, and their teeth never stop growing. Mice can also sing at pitches too high for us to hear."
+}
+},
+{
+"day": 183,
+"bigger": {
+"name": "Sunspots",
+"size": "can be bigger than Earth",
+"log": 7.5,
+"fact": "Dark patches on the Sun, cooler than the area around them. Their number rises and falls on an 11-year cycle."
+},
+"smaller": {
+"name": "Polymers in nature",
+"size": "rubber, silk, DNA",
+"log": -8.0,
+"fact": "Nature makes polymers too. Natural rubber, spider silk, cotton and even your DNA are long chains built from small repeating pieces."
+}
+},
+{
+"day": 184,
+"bigger": {
+"name": "The Earth's spin",
+"size": "1,670 km/h",
+"log": 7.1,
+"fact": "At the equator the ground is moving at about 1,670 km/h. In Scotland it is about 930 km/h, and you do not feel a thing."
+},
+"smaller": {
+"name": "A carbon atom",
+"size": "about 0.15 nanometres",
+"log": -10.1,
+"fact": "It can join up with four others, which is why it is the backbone of life. The same atoms make soft pencil lead or a hard diamond, depending on how they are arranged."
+}
+},
+{
+"day": 185,
+"bigger": {
+"name": "The Triangulum Galaxy",
+"size": "2.7 million light-years away",
+"log": 22.4,
+"fact": "The third largest galaxy in our Local Group. It is a spiral that some people with very dark skies can see by eye."
+},
+"smaller": {
+"name": "Fred Sanger",
+"size": "reading DNA",
+"log": -8.7,
+"fact": "A British biochemist who won two Nobel Prizes, for sequencing insulin and for a method to read DNA. His method was used for 40 years."
+}
+},
+{
+"day": 186,
+"bigger": {
+"name": "Johannes Kepler",
+"size": "the laws of planets",
+"log": 11.2,
+"fact": "Kepler spent years trying to fit circles to the orbit of Mars and eventually realised that it is an ellipse, a stretched circle."
+},
+"smaller": {
+"name": "X-rays",
+"size": "invisible light",
+"log": -10.0,
+"fact": "Wilhelm Rontgen found them in 1895. They pass through soft tissue but not bone, so they can photograph your skeleton. The first X-ray picture was of his wife's hand."
+}
+},
+{
+"day": 187,
+"bigger": {
+"name": "A glacier",
+"size": "a slow river of ice",
+"log": 4.0,
+"fact": "Ice flows downhill under its own weight, at speeds from centimetres to metres a day. The Aletsch Glacier in Switzerland is 23 km long."
+},
+"smaller": {
+"name": "Fluorine",
+"size": "element number 9",
+"log": -10.1,
+"fact": "The most reactive element. Tiny amounts in toothpaste make the enamel on your teeth stronger."
+}
+},
+{
+"day": 188,
+"bigger": {
+"name": "The carbon cycle",
+"size": "carbon on the move",
+"log": 7.1,
+"fact": "Carbon moves between air, oceans, plants, animals and rocks. A carbon atom in your breath may have been in a tree, or the sea, a million years ago."
+},
+"smaller": {
+"name": "A spider's silk thread",
+"size": "about 0.003 mm thick",
+"log": -5.5,
+"fact": "Thinner than a hair but, weight for weight, stronger than steel."
+}
+},
+{
+"day": 189,
+"bigger": {
+"name": "Centaurus A",
+"size": "13 million light-years away",
+"log": 23.2,
+"fact": "A galaxy with a huge dust lane that swallowed a smaller one. Jets from its central black hole stretch for hundreds of thousands of light-years."
+},
+"smaller": {
+"name": "Ultraviolet light",
+"size": "beyond violet",
+"log": -7.0,
+"fact": "It has more energy than visible light. It causes sunburn by damaging DNA in skin cells, which is why sunscreen matters."
+}
+},
+{
+"day": 190,
+"bigger": {
+"name": "Curiosity",
+"size": "a rover since 2012",
+"log": 0.5,
+"fact": "A car-sized robot that has driven over 30 km on Mars. It found that Gale Crater once had a lake, with the chemistry that life needs."
+},
+"smaller": {
+"name": "Electromagnetism",
+"size": "light, electricity and magnets",
+"log": -10.0,
+"fact": "The force between charged particles. It holds atoms together, makes chemistry work, and is behind light, electricity, magnets and nearly everything you touch."
+}
+},
+{
+"day": 191,
+"bigger": {
+"name": "Hawking radiation",
+"size": "black holes slowly evaporate",
+"log": 4.0,
+"fact": "In 1974 Stephen Hawking showed that black holes should give off a faint glow and slowly shrink. For a big black hole it would take longer than the universe's age to matter."
+},
+"smaller": {
+"name": "Seeing colour",
+"size": "three kinds of cone",
+"log": -5.0,
+"fact": "Your brain compares signals from red, green and blue cones. Some people, mostly men, have a gene variant that makes it hard to tell red from green."
+}
+},
+{
+"day": 192,
+"bigger": {
+"name": "Redshift",
+"size": "light stretched by motion",
+"log": 20.0,
+"fact": "When something moves away, its light is stretched to redder colours. The same effect happens with the siren of a passing ambulance."
+},
+"smaller": {
+"name": "Tin",
+"size": "element number 50",
+"log": -9.5,
+"fact": "Mixed with copper, it made bronze, which gave its name to the Bronze Age about 5,000 years ago."
+}
+},
+{
+"day": 193,
+"bigger": {
+"name": "The habitable zone",
+"size": "the Goldilocks zone",
+"log": 11.2,
+"fact": "The range of distances from a star where liquid water could exist on a planet's surface: not too hot, not too cold, but just right."
+},
+"smaller": {
+"name": "Tooth plaque",
+"size": "a city of microbes",
+"log": -5.0,
+"fact": "A sticky film on your teeth that has hundreds of kinds of bacteria. Brushing breaks up the film before it can eat through the enamel."
+}
+},
+{
+"day": 194,
+"bigger": {
+"name": "Type Ia supernovae",
+"size": "standard candles that explode",
+"log": 23.0,
+"fact": "White dwarfs that blow up with a very predictable brightness. In 1998 their dimness showed that the universe is speeding up."
+},
+"smaller": {
+"name": "Hearing",
+"size": "waves that move bones",
+"log": -7.0,
+"fact": "Sound shakes your eardrum, which moves three tiny bones, the smallest in your body, and then fluid in the cochlea, where hair cells turn it into signals."
+}
+},
+{
+"day": 195,
+"bigger": {
+"name": "The Pacific Ocean",
+"size": "about 20,000 km wide",
+"log": 7.3,
+"fact": "It covers about a third of the planet, and it is bigger than all the land on Earth put together."
+},
+"smaller": {
+"name": "Carbon dating",
+"size": "how old is it?",
+"log": -10.0,
+"fact": "Living things take in carbon-14, and when they die it slowly decays. Measuring what is left can date things up to about 50,000 years old."
+}
+},
+{
+"day": 196,
+"bigger": {
+"name": "The Hubble Deep Field",
+"size": "a tiny patch of sky",
+"log": 26.0,
+"fact": "In 1995 Hubble stared at an empty-looking dot of sky for ten days and found over 3,000 galaxies in it."
+},
+"smaller": {
+"name": "Placebo",
+"size": "belief changes the body",
+"log": -8.0,
+"fact": "When people take a sugar pill believing it is medicine, many feel better. It shows how much the brain and the body affect each other."
+}
+},
+{
+"day": 197,
+"bigger": {
+"name": "Mars's lost water",
+"size": "rivers and lakes long ago",
+"log": 6.8,
+"fact": "Rovers have found dry riverbeds and lake sediments. Mars was warmer and wetter about 3.5 billion years ago, so life might have started there."
+},
+"smaller": {
+"name": "Liquid crystals",
+"size": "between solid and liquid",
+"log": -6.0,
+"fact": "The molecules in your phone's screen can be twisted by electricity to let light through or block it. Each pixel is a tiny shutter."
+}
+},
+{
+"day": 198,
+"bigger": {
+"name": "The Himalayas",
+"size": "2,400 km long",
+"log": 6.4,
+"fact": "They are still growing about a centimetre a year as India pushes into Asia. Fossil sea creatures are found near the summit of Everest."
+},
+"smaller": {
+"name": "A bone cell",
+"size": "an osteocyte",
+"log": -5.0,
+"fact": "Bone is alive. Cells inside it constantly remove old bone and build new bone, so your whole skeleton is replaced about every ten years."
+}
+},
+{
+"day": 199,
+"bigger": {
+"name": "The Pierre Auger Observatory",
+"size": "3,000 square km of detectors",
+"log": 4.5,
+"fact": "Spread across the Argentine plains, it catches showers of particles made when cosmic rays hit the air. The fastest ever seen carried the energy of a thrown baseball."
+},
+"smaller": {
+"name": "An iron atom",
+"size": "about 0.25 nanometres",
+"log": -9.6,
+"fact": "Stars make iron right before they die. It is the metal in your blood that grabs oxygen, and it is what makes blood red."
+}
+},
+{
+"day": 200,
+"bigger": {
+"name": "Gravitational waves",
+"size": "ripples in space-time",
+"log": 6.0,
+"fact": "In 2015 the LIGO detectors felt a ripple from two black holes that collided over a billion years ago. It stretched the 4 km arms by less than a proton."
+},
+"smaller": {
+"name": "Natural selection",
+"size": "survival of the fittest?",
+"log": -8.7,
+"fact": "It does not mean strongest. It means best suited to the surroundings. Peppered moths turned dark when soot blackened trees and then pale again as the air cleaned up."
+}
+},
+{
+"day": 201,
+"bigger": {
+"name": "The International Space Station",
+"size": "109 metres long",
+"log": 2.04,
+"fact": "It circles Earth every 90 minutes at 28,000 km/h, so the crew see about 16 sunrises a day. People have lived on it without a break since 2000."
+},
+"smaller": {
+"name": "Keratin",
+"size": "a tough protein",
+"log": -8.5,
+"fact": "The protein in your hair, nails and the outer layer of your skin. Horns, claws, feathers and hooves are made of it too."
+}
+},
+{
+"day": 202,
+"bigger": {
+"name": "The dinosaurs",
+"size": "about 165 million years",
+"log": 1.0,
+"fact": "They ruled for far longer than humans have existed. Birds are their living descendants, so a robin is a small dinosaur."
+},
+"smaller": {
+"name": "A grasshopper",
+"size": "about 5 cm long",
+"log": -1.3,
+"fact": "It can jump about twenty times its own body length. It hears with ears on its belly."
+}
+},
+{
+"day": 203,
+"bigger": {
+"name": "The Vera Rubin Observatory",
+"size": "a giant camera in Chile",
+"log": 1.0,
+"fact": "Its three-gigapixel camera takes a picture of the whole southern sky every few nights, making a movie of the changing universe."
+},
+"smaller": {
+"name": "Your blind spot",
+"size": "a hole in your vision",
+"log": -3.0,
+"fact": "Where the optic nerve leaves your eye there are no light sensors, so you have a blind spot in each eye. Your brain fills the gap in without telling you."
+}
+},
+{
+"day": 204,
+"bigger": {
+"name": "A magnetar",
+"size": "a neutron star with a monster magnet",
+"log": 4.3,
+"fact": "The strongest magnets in the universe, trillions of times stronger than a fridge magnet. One flare in 2004 briefly affected the Earth's upper atmosphere from 50,000 light-years away."
+},
+"smaller": {
+"name": "DNA storage",
+"size": "data in molecules",
+"log": -8.7,
+"fact": "All the world's data could, in theory, fit in a few kilos of DNA. It would last thousands of years, but reading it back is slow."
+}
+},
+{
+"day": 205,
+"bigger": {
+"name": "The Drake equation",
+"size": "how many civilisations?",
+"log": 20.9,
+"fact": "In 1961 Frank Drake wrote a formula to guess how many alien civilisations exist. Some terms are still unknown, so answers range from none to millions."
+},
+"smaller": {
+"name": "Rust",
+"size": "iron meeting oxygen",
+"log": -9.6,
+"fact": "Iron slowly combines with oxygen and water to make iron oxide. It is why old cars rot, and also why Mars looks red."
+}
+},
+{
+"day": 206,
+"bigger": {
+"name": "The Hubble Space Telescope",
+"size": "13 metres long",
+"log": 1.1,
+"fact": "Launched in 1990, it orbits 540 km above the blur of the air, and has taken pictures of galaxies billions of light-years away."
+},
+"smaller": {
+"name": "Bone marrow",
+"size": "a blood factory",
+"log": -3.0,
+"fact": "The soft middle of your bones makes about 500 billion blood cells every day. Most are red blood cells and platelets."
+}
+},
+{
+"day": 207,
+"bigger": {
+"name": "The jet stream",
+"size": "a river of wind",
+"log": 4.5,
+"fact": "A fast ribbon of air, up to 400 km/h, about 10 km up. Flights from New York to London are shorter than the return trip because of it."
+},
+"smaller": {
+"name": "Oxygen",
+"size": "element number 8",
+"log": -10.1,
+"fact": "The third most common element in the universe. It makes up about 21 percent of air, nearly half of Earth's crust, and two-thirds of your body weight."
+}
+},
+{
+"day": 208,
+"bigger": {
+"name": "New Horizons",
+"size": "a trip to Pluto",
+"log": 12.7,
+"fact": "Launched in 2006 at nearly 60,000 km/h, it reached Pluto in 2015 after nine years. It is still travelling out into the Kuiper belt."
+},
+"smaller": {
+"name": "A cone cell",
+"size": "sees in colour",
+"log": -5.0,
+"fact": "You have three types, for red, green and blue light, and your brain mixes their signals to make every colour you see."
+}
+},
+{
+"day": 209,
+"bigger": {
+"name": "Parker Solar Probe",
+"size": "touching the Sun",
+"log": 9.1,
+"fact": "In December 2024 it flew through the Sun's outer atmosphere only 6 million km from the surface, at about 690,000 km/h, the fastest human-made object ever."
+},
+"smaller": {
+"name": "A collagen fibre",
+"size": "your body's rope",
+"log": -6.0,
+"fact": "Fibres of collagen are stronger than steel for their weight. They hold your skin, tendons and the glue between your cells together."
+}
+},
+{
+"day": 210,
+"bigger": {
+"name": "An accretion disc",
+"size": "food swirling into a black hole",
+"log": 13.0,
+"fact": "Gas falling into a black hole forms a flat spinning disc that gets so hot that it glows brighter than a galaxy."
+},
+"smaller": {
+"name": "A raindrop",
+"size": "about 2 mm across",
+"log": -2.7,
+"fact": "A raindrop is round, not teardrop-shaped. Large ones fall at about 30 km/h, and rain smells fresh because the drops release scents from soil."
+}
+},
+{
+"day": 211,
+"bigger": {
+"name": "Spectroscopy",
+"size": "splitting light into its colours",
+"log": 9.0,
+"fact": "The dark lines in a star's spectrum are like barcodes. They tell us what the star is made of, even though no one has ever touched one."
+},
+"smaller": {
+"name": "Chlorine",
+"size": "element number 17",
+"log": -10.0,
+"fact": "A poisonous green gas that is also used to keep swimming pools clean. In salt it is harmless and your stomach acid contains it."
+}
+},
+{
+"day": 212,
+"bigger": {
+"name": "Brian Cox and Jim Al-Khalili",
+"size": "science storytellers",
+"log": 1.0,
+"fact": "In Britain, presenters like them and Hannah Fry have inspired a generation to ask big questions about the universe, and shown that science is a human story."
+},
+"smaller": {
+"name": "Why the sky is blue",
+"size": "scattering",
+"log": -6.3,
+"fact": "Tiny air molecules scatter blue light much more than red, so blue arrives from every direction. At sunset the light has farther to travel, so the blue is scattered away and the sky turns red."
+}
+},
+{
+"day": 213,
+"bigger": {
+"name": "Copernicus",
+"size": "the Sun at the centre",
+"log": 11.2,
+"fact": "In 1543 Nicolaus Copernicus published the idea that the Earth goes around the Sun, and not the other way round. It took more than a century to be widely accepted."
+},
+"smaller": {
+"name": "Rosalind Franklin",
+"size": "Photo 51",
+"log": -8.7,
+"fact": "She took the X-ray image that revealed DNA's helix, and she died young in 1958, before the Nobel Prize was awarded for the discovery."
+}
+},
+{
+"day": 214,
+"bigger": {
+"name": "The galactic centre",
+"size": "26,000 light-years away",
+"log": 20.4,
+"fact": "The middle of the Milky Way is crowded with millions of stars and hidden behind dust. Radio waves and infrared light let us see through it."
+},
+"smaller": {
+"name": "Ozone",
+"size": "three oxygen atoms",
+"log": -9.5,
+"fact": "A layer of it, about 20 to 30 km up, blocks most of the Sun's harmful ultraviolet light. In the 1980s chemicals called CFCs made a hole in it, and a ban has helped it recover."
+}
+},
+{
+"day": 215,
+"bigger": {
+"name": "Special relativity",
+"size": "nothing goes faster than light",
+"log": 8.5,
+"fact": "Einstein's 1905 idea: the speed of light is the same for everyone. From that follow strange results, like time slowing down for fast movers."
+},
+"smaller": {
+"name": "Lasers",
+"size": "light in step",
+"log": -6.0,
+"fact": "A laser works by making atoms release photons in perfect step. That tidy light is used in barcode scanners, surgery and the internet's cables."
+}
+},
+{
+"day": 216,
+"bigger": {
+"name": "Wormholes",
+"size": "a bridge in space-time",
+"log": 3.0,
+"fact": "Einstein's equations allow tunnels through space-time, but no one has ever seen one, and they might need strange material that may not exist."
+},
+"smaller": {
+"name": "Nitrogen",
+"size": "element number 7",
+"log": -10.1,
+"fact": "It makes up four-fifths of the air, but plants cannot use it directly. It is in all proteins, and in your DNA."
+}
+},
+{
+"day": 217,
+"bigger": {
+"name": "Tim Peake",
+"size": "a Briton on the ISS",
+"log": 2.0,
+"fact": "In 2015 he became the first British astronaut with the European Space Agency to live on the ISS. He ran the London Marathon while on a treadmill in orbit."
+},
+"smaller": {
+"name": "A pollen grain",
+"size": "about 0.03 mm",
+"log": -4.5,
+"fact": "Each pollen grain is a tiny packet carrying half the genes of a plant. Under a microscope, each type has its own pattern of spikes and ridges."
+}
+},
+{
+"day": 218,
+"bigger": {
+"name": "The phosphine debate",
+"size": "a gas on Venus?",
+"log": 7.1,
+"fact": "In 2020 astronomers reported a gas that on Earth is made by life in Venus's clouds. Other scientists dispute the claim, so it is still unresolved."
+},
+"smaller": {
+"name": "Collagen",
+"size": "300 nanometres long",
+"log": -6.5,
+"fact": "Three protein strands twisted into a rope. It is the most common protein in your body, and it holds your skin, bones and tendons together."
+}
+},
+{
+"day": 219,
+"bigger": {
+"name": "Ganymede",
+"size": "5,268 km across",
+"log": 6.72,
+"fact": "The biggest moon in the solar system, bigger than the planet Mercury, and the only moon with its own magnetic field."
+},
+"smaller": {
+"name": "A nematode worm",
+"size": "1 mm long",
+"log": -3.0,
+"fact": "The most abundant animals on Earth. Four out of five animals on the planet are nematodes, and the tiny C. elegans worm was the first animal to have its whole genome read."
+}
+},
+{
+"day": 220,
+"bigger": {
+"name": "Comet tails",
+"size": "always pointing away from the Sun",
+"log": 9.0,
+"fact": "A comet's tail is blown away by sunlight and the solar wind. So when it is heading away from the Sun, its tail points forwards."
+},
+"smaller": {
+"name": "A gold atom",
+"size": "about 0.3 nanometres",
+"log": -9.5,
+"fact": "It has 79 protons. Much of the gold on Earth is thought to have been made when neutron stars crashed together, billions of years ago."
+}
+},
+{
+"day": 221,
+"bigger": {
+"name": "Earth's magnetic field",
+"size": "stretches tens of thousands of km into space",
+"log": 7.8,
+"fact": "Swirling liquid iron deep inside makes a magnetic shield that protects us from the solar wind. Its north and south flip every few hundred thousand years, on average."
+},
+"smaller": {
+"name": "Nuclear fission",
+"size": "splitting atoms",
+"log": -14.0,
+"fact": "When a heavy nucleus such as uranium splits, it releases a lot of energy. It is how nuclear power stations and the first atom bombs work."
+}
+},
+{
+"day": 222,
+"bigger": {
+"name": "Barnard's Star",
+"size": "6 light-years away",
+"log": 16.8,
+"fact": "A faint red dwarf, the fastest-moving star across our sky. It would take about 180 years to shift the width of the Moon."
+},
+"smaller": {
+"name": "The Human Genome Project",
+"size": "reading all 3 billion letters",
+"log": -8.7,
+"fact": "It took 13 years and about 3 billion dollars to finish in 2003. Today you can read a person's genome in a day for a few hundred pounds."
+}
+},
+{
+"day": 223,
+"bigger": {
+"name": "Carl Sagan",
+"size": "Cosmos",
+"log": 12.8,
+"fact": "The astronomer and storyteller presented the TV series Cosmos in 1980 and made millions of people fall in love with the universe."
+},
+"smaller": {
+"name": "Neon",
+"size": "element number 10",
+"log": -10.1,
+"fact": "A glowing gas that gives neon signs their orange-red light. It is so unreactive that it does not form compounds with anything."
+}
+},
+{
+"day": 224,
+"bigger": {
+"name": "Pulsar timing",
+"size": "the galaxy's clock",
+"log": 20.0,
+"fact": "Pulsars flash so regularly that tiny changes in the timing can reveal gravitational waves from supermassive black holes passing in the cosmos."
+},
+"smaller": {
+"name": "A sneeze",
+"size": "a reflex",
+"log": -3.0,
+"fact": "A sneeze can blow droplets out at over 100 km/h. It is a myth that your heart stops when you sneeze."
+}
+},
+{
+"day": 225,
+"bigger": {
+"name": "The Kuiper Belt",
+"size": "30 to 50 times Earth's distance from the Sun",
+"log": 12.9,
+"fact": "A huge ring of icy leftovers beyond Neptune, where Pluto lives. In 2019 New Horizons flew past a snowman-shaped one called Arrokoth."
+},
+"smaller": {
+"name": "Microwaves",
+"size": "waves about 12 cm long",
+"log": -0.9,
+"fact": "A microwave oven uses radio waves that make water molecules vibrate, which heats the food from the inside. The oven was invented after a chocolate bar melted in an engineer's pocket in 1945."
+}
+},
+{
+"day": 226,
+"bigger": {
+"name": "Reionisation",
+"size": "the universe lights up",
+"log": 26.9,
+"fact": "The first stars and galaxies produced so much ultraviolet light that they stripped electrons from the surrounding hydrogen gas and made space transparent."
+},
+"smaller": {
+"name": "A microtubule",
+"size": "25 nanometres wide",
+"log": -7.6,
+"fact": "Part of the cell's scaffold. Little motor proteins called kinesins walk along it on two legs, carrying cargo, like delivery drivers."
+}
+},
+{
+"day": 227,
+"bigger": {
+"name": "The multiverse",
+"size": "one idea, not yet tested",
+"log": 27.0,
+"fact": "Some theories suggest our universe is one of many. It is an interesting idea, but we have no way of testing it yet, so it is not established science."
+},
+"smaller": {
+"name": "The Higgs boson",
+"size": "found in 2012",
+"log": -18.0,
+"fact": "A particle linked to the field that gives other particles their mass. Scientists at CERN found it after a 50-year search, and Peter Higgs won a Nobel Prize in 2013."
+}
+},
+{
+"day": 228,
+"bigger": {
+"name": "Generation ships",
+"size": "slow journeys to the stars",
+"log": 10.0,
+"fact": "If we ever travel to another star using today's technology, it would take thousands of years, so people would live and die on the way."
+},
+"smaller": {
+"name": "Nanotechnology",
+"size": "machines the size of molecules",
+"log": -8.5,
+"fact": "In 2016 the Nobel Prize in Chemistry was awarded for tiny molecular machines, including a car with four wheels that is a thousand times thinner than a hair."
+}
+},
+{
+"day": 229,
+"bigger": {
+"name": "Mercury",
+"size": "4,880 km across",
+"log": 6.69,
+"fact": "The smallest planet. It has almost no air, so it swings from 430 degrees Celsius in the day to minus 180 at night."
+},
+"smaller": {
+"name": "A nerve cell",
+"size": "a metre long, a micrometre wide",
+"log": -6.0,
+"fact": "A single neuron can stretch from the base of your spine all the way to your toes, carrying messages along its long thin fibre."
+}
+},
+{
+"day": 230,
+"bigger": {
+"name": "Halley's Comet",
+"size": "15 km long",
+"log": 4.2,
+"fact": "A dirty snowball that swings by every 76 years, last time in 1986. It will be back in 2061, and the kids will be able to see it."
+},
+"smaller": {
+"name": "Cell death",
+"size": "a cell sacrifices itself",
+"log": -4.7,
+"fact": "Your body removes about 50 to 70 billion cells every day, in an orderly process called apoptosis. Between fingers in an embryo, it is what shapes your hands."
+}
+},
+{
+"day": 231,
+"bigger": {
+"name": "Jupiter",
+"size": "about 140,000 km across",
+"log": 8.15,
+"fact": "It has more than twice the mass of all the other planets put together. More than 1,000 Earths could fit inside it."
+},
+"smaller": {
+"name": "Richard Feynman",
+"size": "there's plenty of room at the bottom",
+"log": -9.0,
+"fact": "In 1959 he gave a talk imagining writing the whole Encyclopaedia Britannica on the head of a pin, which helped to inspire nanotechnology."
+}
+},
+{
+"day": 232,
+"bigger": {
+"name": "Eris",
+"size": "a dwarf planet",
+"log": 6.4,
+"fact": "About the same size as Pluto but more massive, and found in 2005. It was the discovery that led astronomers to decide what a planet is."
+},
+"smaller": {
+"name": "A seahorse",
+"size": "about 12 cm long",
+"log": -0.9,
+"fact": "The male carries the babies in a pouch and gives birth to them. It swims upright and holds on to seaweed with its tail."
+}
+},
+{
+"day": 233,
+"bigger": {
+"name": "The edge of space",
+"size": "100 km up",
+"log": 5.0,
+"fact": "There is no sharp line, but 100 km, the Karman line, is where the air becomes too thin for wings to work, so by agreement space begins there."
+},
+"smaller": {
+"name": "Your heart muscle cell",
+"size": "about 0.1 mm long",
+"log": -4.0,
+"fact": "Heart cells beat together by sending electrical signals to their neighbours. In a lifetime your heart beats about 2.5 billion times without a rest."
+}
+},
+{
+"day": 234,
+"bigger": {
+"name": "A dwarf galaxy",
+"size": "a small galaxy",
+"log": 20.0,
+"fact": "The most common type of galaxy. They can have just a few thousand stars and are often dominated by dark matter."
+},
+"smaller": {
+"name": "A dust mite",
+"size": "0.3 mm long",
+"log": -3.5,
+"fact": "Too small to see, they eat flakes of dead skin in bedding and carpets. There can be thousands in a mattress, and mostly they are harmless."
+}
+},
+{
+"day": 235,
+"bigger": {
+"name": "Panspermia",
+"size": "life spread by rocks?",
+"log": 9.0,
+"fact": "One idea is that life, or its ingredients, travelled between planets on meteorites. Rocks from Mars have been found on Earth, so rocks can travel."
+},
+"smaller": {
+"name": "Mitochondrial DNA",
+"size": "a small circular genome",
+"log": -5.0,
+"fact": "Mitochondria carry a little ring of DNA with 37 genes, passed down almost always from your mother, which scientists use to trace human history."
+}
+},
+{
+"day": 236,
+"bigger": {
+"name": "Polaris",
+"size": "about 430 light-years away",
+"log": 18.6,
+"fact": "The North Star sits almost directly above Earth's north pole, so the sky seems to turn around it. Sailors used it to find north for centuries."
+},
+"smaller": {
+"name": "The strong force",
+"size": "holds nuclei together",
+"log": -14.8,
+"fact": "The strongest of nature's four forces. It glues quarks into protons and neutrons, and those into nuclei, but only works over a few femtometres."
+}
+},
+{
+"day": 237,
+"bigger": {
+"name": "Comet 67P",
+"size": "about 4 km long",
+"log": 3.6,
+"fact": "In 2014 the Rosetta spacecraft went into orbit around this rubber-duck-shaped comet and landed a small robot called Philae on it."
+},
+"smaller": {
+"name": "The cell cycle",
+"size": "how cells grow",
+"log": -4.7,
+"fact": "Cells follow a strict routine of growing, copying DNA, and dividing. Cancer happens when the safety checks in that routine break down."
+}
+},
+{
+"day": 238,
+"bigger": {
+"name": "The Large Magellanic Cloud",
+"size": "160,000 light-years away",
+"log": 21.2,
+"fact": "A small galaxy that orbits ours. From the southern hemisphere it looks like a faint cloud, and sailors such as Magellan noticed it."
+},
+"smaller": {
+"name": "A robin",
+"size": "about 14 cm long",
+"log": -0.9,
+"fact": "Britain's favourite bird. In winter it sings to defend its patch, and its red breast is a warning to other robins to stay away."
+}
+},
+{
+"day": 239,
+"bigger": {
+"name": "Voyager 2",
+"size": "the only visitor to Uranus and Neptune",
+"log": 13.4,
+"fact": "Launched in 1977, it flew past Jupiter, Saturn, Uranus and Neptune. It is the only spacecraft that has ever visited the two outermost planets."
+},
+"smaller": {
+"name": "The weak force",
+"size": "makes atoms change",
+"log": -17.0,
+"fact": "It is responsible for some types of radioactivity and is essential to the fusion that powers the Sun. It works over a tiny distance, less than a proton's width."
+}
+},
+{
+"day": 240,
+"bigger": {
+"name": "Stellar fusion",
+"size": "a star's engine",
+"log": 9.0,
+"fact": "Gravity squeezes a star's core until atoms stick together and release energy. It is the reason a star does not collapse under its own weight."
+},
+"smaller": {
+"name": "Ernest Rutherford",
+"size": "the nucleus",
+"log": -14.2,
+"fact": "In 1911, firing particles at gold foil, he found that a few bounced straight back, which showed that atoms have a tiny, dense core."
+}
+},
+{
+"day": 241,
+"bigger": {
+"name": "Spacetime",
+"size": "space and time as one thing",
+"log": 8.5,
+"fact": "Einstein showed that space and time are linked into one four-dimensional fabric. Heavy things bend it, and bending it is what gravity is."
+},
+"smaller": {
+"name": "Superconductors",
+"size": "zero resistance",
+"log": -10.0,
+"fact": "Some materials, when cold enough, carry electricity with no loss at all. They are used in MRI scanners and in the Large Hadron Collider's magnets."
+}
+},
+{
+"day": 242,
+"bigger": {
+"name": "Saturn's hexagon",
+"size": "a six-sided storm",
+"log": 7.4,
+"fact": "A jet stream around Saturn's north pole makes a hexagon about 29,000 km across, wider than two Earths. It has been there for decades."
+},
+"smaller": {
+"name": "Tardigrade survival",
+"size": "a tiny survivor",
+"log": -3.3,
+"fact": "Tardigrades can survive without water for decades by shrinking into a dry ball. When water comes back they swell up and carry on as if nothing happened."
+}
+},
+{
+"day": 243,
+"bigger": {
+"name": "The Royal Observatory at Greenwich",
+"size": "the home of time",
+"log": 2.0,
+"fact": "It is where the prime meridian runs, zero degrees longitude. Time everywhere in the world is measured from this line."
+},
+"smaller": {
+"name": "Capsaicin",
+"size": "the heat in chillies",
+"log": -9.5,
+"fact": "It tricks your pain sensors into thinking you are burning. Birds do not feel it, so they spread the seeds, which is why chillies evolved it."
+}
+},
+{
+"day": 244,
+"bigger": {
+"name": "Planet Nine",
+"size": "a possible hidden planet",
+"log": 13.0,
+"fact": "Some astronomers think a planet five or ten times heavier than Earth may be hiding far beyond Neptune, since distant objects have odd orbits. Nobody has seen it."
+},
+"smaller": {
+"name": "How you form a memory",
+"size": "strengthened connections",
+"log": -7.7,
+"fact": "Memories are stored in patterns of strong connections between neurons. Sleep helps your brain replay the day and lock new memories in."
+}
+},
+{
+"day": 245,
+"bigger": {
+"name": "Galaxy rotation",
+"size": "stars orbit too fast",
+"log": 21.0,
+"fact": "Vera Rubin measured in the 1970s that stars at the edge of galaxies orbit as fast as ones near the middle, which meant there must be unseen mass."
+},
+"smaller": {
+"name": "A vaccine",
+"size": "a trial run for your immune system",
+"log": -7.0,
+"fact": "It shows the body a harmless piece or copy of a germ. Then when the real germ turns up, the defences already know what to look for."
+}
+},
+{
+"day": 246,
+"bigger": {
+"name": "Zodiacal light",
+"size": "dust in the solar system",
+"log": 11.2,
+"fact": "Dust along the plane of the planets scatters sunlight and makes a faint glow that can be seen in dark skies before dawn or after dusk."
+},
+"smaller": {
+"name": "The visual cortex",
+"size": "how you see",
+"log": -1.0,
+"fact": "A big chunk of your brain works on vision. The image on your retina is upside down, and your brain turns it the right way up without you noticing."
+}
+},
+{
+"day": 247,
+"bigger": {
+"name": "An Einstein ring",
+"size": "a perfect circle of light",
+"log": 24.0,
+"fact": "If a galaxy is lined up exactly behind another, its light is bent into a complete ring around the one in front."
+},
+"smaller": {
+"name": "Sodium",
+"size": "element number 11",
+"log": -10.0,
+"fact": "A soft metal that explodes in water. Combined with chlorine, it is ordinary table salt, which your nerves need to work."
+}
+},
+{
+"day": 248,
+"bigger": {
+"name": "A cumulonimbus cloud",
+"size": "up to 12 km tall",
+"log": 4.1,
+"fact": "A thunderstorm cloud can hold hundreds of thousands of tonnes of water, enough to fill 100,000 elephants. Its updraughts can top 100 km/h."
+},
+"smaller": {
+"name": "Blood pressure",
+"size": "the push in your arteries",
+"log": -3.0,
+"fact": "Your heart pumps about 5 litres a minute, and the 120 over 80 reading you get at the doctor is the pressure of that push in millimetres of mercury."
+}
+},
+{
+"day": 249,
+"bigger": {
+"name": "A galaxy's age",
+"size": "from billions of years",
+"log": 26.0,
+"fact": "The oldest galaxies Webb has found formed within about 300 million years of the Big Bang, much sooner than most scientists expected."
+},
+"smaller": {
+"name": "Bacterial flagellum",
+"size": "a spinning motor",
+"log": -7.0,
+"fact": "Many bacteria swim using a tail turned by a tiny rotary motor, with a rotor, a stator and bearings. It can spin at over 15,000 revolutions a minute."
+}
+},
+{
+"day": 250,
+"bigger": {
+"name": "The Great Filter",
+"size": "why is the sky quiet?",
+"log": 20.9,
+"fact": "One answer to the Fermi paradox is that something is very hard for life to get past. The question is whether it lies behind us or ahead."
+},
+"smaller": {
+"name": "Cortisol",
+"size": "the stress hormone",
+"log": -9.0,
+"fact": "It rises in the morning to help you wake up and in times of stress to prepare you for action. Too much for too long is bad for you."
+}
+},
+{
+"day": 251,
+"bigger": {
+"name": "Kepler-452b",
+"size": "about 1,400 light-years away",
+"log": 19.1,
+"fact": "An Earth-sized planet in the habitable zone of a Sun-like star, nicknamed Earth's cousin, though we do not know if it has air or water."
+},
+"smaller": {
+"name": "A starfish",
+"size": "about 20 cm wide",
+"log": -0.7,
+"fact": "It has no brain or blood. If it loses an arm it can grow a new one, and some can regrow a whole body from one arm."
+}
+},
+{
+"day": 252,
+"bigger": {
+"name": "The cosmic neutrino background",
+"size": "ghosts from the first second",
+"log": 26.9,
+"fact": "The Big Bang left behind a sea of ghostly neutrinos, about 340 in every cubic centimetre, which we have not yet been able to detect."
+},
+"smaller": {
+"name": "A hair cell in the ear",
+"size": "a tiny bristle",
+"log": -5.0,
+"fact": "Sound makes these cells' tiny hairs bend. Once they are damaged by loud noise they do not grow back, so protect your hearing."
+}
+},
+{
+"day": 253,
+"bigger": {
+"name": "The Coma Cluster",
+"size": "320 million light-years away",
+"log": 24.5,
+"fact": "A cluster of thousands of galaxies. In 1933 Fritz Zwicky found they move too fast for the visible matter to hold them, the first hint of dark matter."
+},
+"smaller": {
+"name": "Quantum entanglement",
+"size": "spooky links",
+"log": -10.0,
+"fact": "Two particles can be linked so that measuring one instantly tells you about the other, however far apart. Einstein called it spooky action at a distance."
+}
+},
+{
+"day": 254,
+"bigger": {
+"name": "Day length",
+"size": "a day is getting longer",
+"log": 7.1,
+"fact": "The Moon's tides slow the Earth's spin. When the dinosaurs lived a day was about 23 hours, and in the future it will be longer."
+},
+"smaller": {
+"name": "A dragonfly",
+"size": "about 7 cm long",
+"log": -1.2,
+"fact": "One of the best fliers in the insect world, able to hover, fly backwards, and catch its prey in mid-air about nine times out of ten."
+}
+},
+{
+"day": 255,
+"bigger": {
+"name": "Yuri Gagarin",
+"size": "first human in space",
+"log": 5.2,
+"fact": "On 12 April 1961 he went around the Earth once in 108 minutes, and said he could see how beautiful the planet was."
+},
+"smaller": {
+"name": "A cuttlefish",
+"size": "about 30 cm long",
+"log": -0.5,
+"fact": "It changes colour in a fraction of a second, and has three hearts and blue blood. It is also one of the cleverest invertebrates."
+}
+},
+{
+"day": 256,
+"bigger": {
+"name": "The Gulf Stream",
+"size": "a river in the ocean",
+"log": 6.0,
+"fact": "A warm current carrying about 150 times the flow of all the world's rivers. It keeps Britain milder than other places at the same latitude."
+},
+"smaller": {
+"name": "A coin",
+"size": "a 2 cm pound coin",
+"log": -1.7,
+"fact": "A British pound coin has 12 sides and is made of two metals. It was designed to be very hard to forge and weighs about 9.5 grams."
+}
+},
+{
+"day": 257,
+"bigger": {
+"name": "A black dwarf",
+"size": "a cold dead star",
+"log": 6.9,
+"fact": "A white dwarf slowly cools. After trillions of years it would become a cold dark ball, but the universe is not yet old enough for any to exist."
+},
+"smaller": {
+"name": "A rotifer",
+"size": "about 0.2 mm long",
+"log": -3.7,
+"fact": "A microscopic animal with a crown of beating hairs. Some can dry up completely and be revived by water decades later."
+}
+},
+{
+"day": 258,
+"bigger": {
+"name": "Cassiopeia A",
+"size": "11,000 light-years away",
+"log": 19.5,
+"fact": "The remains of a star that blew up about 350 years ago. The glowing cloud is still expanding at thousands of kilometres per second."
+},
+"smaller": {
+"name": "Silicon",
+"size": "element number 14",
+"log": -10.0,
+"fact": "The second most common element in Earth's crust, found in sand and glass, and the basis of computer chips."
+}
+},
+{
+"day": 259,
+"bigger": {
+"name": "Zero gravity",
+"size": "why astronauts float",
+"log": 5.6,
+"fact": "Astronauts on the ISS are not beyond gravity. Gravity there is about 90 percent as strong as on the ground. They float because they are in constant free fall."
+},
+"smaller": {
+"name": "Scanning tunnelling microscope",
+"size": "feeling atoms",
+"log": -10.0,
+"fact": "A sharp tip scans so close to a surface that electrons tunnel across the gap. In 1989 scientists used one to spell IBM with 35 xenon atoms."
+}
+},
+{
+"day": 260,
+"bigger": {
+"name": "Ceres",
+"size": "940 km across",
+"log": 5.97,
+"fact": "The biggest object in the asteroid belt, and a dwarf planet. It has mysterious bright patches that turned out to be salt."
+},
+"smaller": {
+"name": "Sleep",
+"size": "your brain's cleaning shift",
+"log": -6.0,
+"fact": "While you sleep, the spaces between brain cells widen and fluid washes away waste, including proteins linked to Alzheimer's disease."
+}
+},
+{
+"day": 261,
+"bigger": {
+"name": "A singularity",
+"size": "where our physics breaks",
+"log": 3.0,
+"fact": "At the centre of a black hole our equations say that density becomes infinite. Most scientists think it means we need a better theory."
+},
+"smaller": {
+"name": "A kidney nephron",
+"size": "a tiny filter",
+"log": -3.0,
+"fact": "Each of your kidneys has about a million filters, and together they clean all your blood about 40 times a day."
+}
+},
+{
+"day": 262,
+"bigger": {
+"name": "The Hubble tension",
+"size": "two answers to one question",
+"log": 26.0,
+"fact": "Measuring the universe's expansion rate using nearby stars gives a different answer from using the oldest light. Nobody yet knows why."
+},
+"smaller": {
+"name": "A gecko's foot",
+"size": "sticking by atomic attraction",
+"log": -6.5,
+"fact": "Millions of tiny hairs on a gecko's feet get so close to a surface that the faint attraction between molecules makes them stick, even to glass."
+}
+},
+{
+"day": 263,
+"bigger": {
+"name": "IC 1101",
+"size": "about 4 million light-years across",
+"log": 22.6,
+"fact": "One of the largest known galaxies. It is about 40 times wider than the Milky Way and has trillions of stars."
+},
+"smaller": {
+"name": "A stem cell",
+"size": "a cell that can become anything",
+"log": -4.7,
+"fact": "The cells that can turn into many different kinds. Your bone marrow has them, and they make your blood cells for the rest of your life."
+}
+},
+{
+"day": 264,
+"bigger": {
+"name": "The Space Shuttle",
+"size": "1981 to 2011",
+"log": 1.6,
+"fact": "A reusable spaceplane that flew 135 missions and built much of the International Space Station. It carried astronauts and launched the Hubble telescope."
+},
+"smaller": {
+"name": "Ocean viruses",
+"size": "the most abundant thing",
+"log": -7.5,
+"fact": "There are about 10 million viruses in every millilitre of seawater, and they kill about a fifth of ocean bacteria every day."
+}
+},
+{
+"day": 265,
+"bigger": {
+"name": "Gamma-ray bursts",
+"size": "the biggest blasts since the Big Bang",
+"log": 25.0,
+"fact": "A burst can release more energy in seconds than the Sun will in its whole 10-billion-year life, and some are seen from nearly the edge of the visible universe."
+},
+"smaller": {
+"name": "A honeybee",
+"size": "about 1.5 cm long",
+"log": -1.8,
+"fact": "A bee visits around 2,000 flowers a day, and a colony can make 30 kilograms of honey. One bee makes only about a twelfth of a teaspoon in its life."
+}
+},
+{
+"day": 266,
+"bigger": {
+"name": "The Overview Effect",
+"size": "seeing Earth from space",
+"log": 5.6,
+"fact": "Many astronauts say that seeing the whole Earth from above changes them, and that national borders disappear and the planet seems fragile."
+},
+"smaller": {
+"name": "A chameleon",
+"size": "about 25 cm long",
+"log": -0.6,
+"fact": "Its tongue shoots out in a fraction of a second, longer than its whole body. Each eye can move independently of the other."
+}
+},
+{
+"day": 267,
+"bigger": {
+"name": "The Rare Earth hypothesis",
+"size": "are we special?",
+"log": 20.9,
+"fact": "One idea is that life like ours needs so many lucky conditions that complex life could be extremely rare in the galaxy. We do not yet know."
+},
+"smaller": {
+"name": "Radioactivity",
+"size": "an unstable atom",
+"log": -10.0,
+"fact": "Some atoms are unstable and sooner or later fall apart. The time for half of them to go is called the half-life, and it can be seconds or billions of years."
+}
+},
+{
+"day": 268,
+"bigger": {
+"name": "Neutrino detectors",
+"size": "catching ghost particles",
+"log": 2.0,
+"fact": "IceCube is a cubic kilometre of Antarctic ice wired with sensors, waiting for the rare flash when a neutrino from space hits an atom."
+},
+"smaller": {
+"name": "Your breath",
+"size": "a rhythm you can override",
+"log": -3.0,
+"fact": "Your brain controls your breathing by watching carbon dioxide levels in your blood, not oxygen. That is why holding your breath becomes uncomfortable."
+}
+},
+{
+"day": 269,
+"bigger": {
+"name": "The Sloan Digital Sky Survey",
+"size": "a 3D map of space",
+"log": 26.0,
+"fact": "Since 2000 it has mapped millions of galaxies, creating the biggest three-dimensional map of the universe ever made."
+},
+"smaller": {
+"name": "A bacterium called E. coli",
+"size": "2 micrometres long",
+"log": -5.7,
+"fact": "It lives in your gut and mostly does no harm. It can double its numbers every 20 minutes, so one cell could become a billion in 10 hours."
+}
+},
+{
+"day": 270,
+"bigger": {
+"name": "The James Webb Space Telescope",
+"size": "a 6.5 m gold mirror",
+"log": 0.8,
+"fact": "Its mirror is made of 18 gold-coated hexagons. It sits in the shade of a sunshield the size of a tennis court so that it stays freezing cold."
+},
+"smaller": {
+"name": "Vitamin C",
+"size": "ascorbic acid",
+"log": -9.5,
+"fact": "Sailors on long voyages got scurvy without it. Humans cannot make it ourselves, though most mammals can."
+}
+},
+{
+"day": 271,
+"bigger": {
+"name": "Antimatter in the universe",
+"size": "where did it go?",
+"log": 26.9,
+"fact": "The Big Bang should have made equal amounts of matter and antimatter, which would have wiped each other out. Why matter won is one of the biggest puzzles."
+},
+"smaller": {
+"name": "The photoelectric effect",
+"size": "how Einstein won his Nobel",
+"log": -10.0,
+"fact": "Light knocking electrons out of metal showed that light comes in packets. Einstein explained it in 1905, and it earned him his Nobel Prize in 1921."
+}
+},
+{
+"day": 272,
+"bigger": {
+"name": "The Northern Lights from space",
+"size": "seen from the ISS",
+"log": 5.6,
+"fact": "Astronauts see the aurora from above, as green curtains rippling over the poles. They sometimes fly through them."
+},
+"smaller": {
+"name": "A red squirrel",
+"size": "about 20 cm long",
+"log": -0.7,
+"fact": "Scotland is home to about three-quarters of Britain's red squirrels. They bury thousands of nuts and forget where many of them are, which helps new trees grow."
+}
+},
+{
+"day": 273,
+"bigger": {
+"name": "The Orion Nebula",
+"size": "about 1,350 light-years away",
+"log": 19.1,
+"fact": "A glowing cloud where new stars are being born right now. You can find it as a fuzzy patch in the middle of Orion's sword."
+},
+"smaller": {
+"name": "John Dalton",
+"size": "the atomic idea",
+"log": -10.0,
+"fact": "In 1803 the Manchester teacher proposed that each element is made of its own kind of atom, with its own weight. He was also the first to describe colour blindness."
+}
+},
+{
+"day": 274,
+"bigger": {
+"name": "The Forth Bridge",
+"size": "2.5 km long",
+"log": 3.4,
+"fact": "Opened in 1890 near Edinburgh, it is a famous cantilever railway bridge. It was famously repainted so often that it became a phrase for a never-ending job."
+},
+"smaller": {
+"name": "A moth's eye",
+"size": "a perfect anti-reflective surface",
+"log": -6.5,
+"fact": "Its surface is covered in nanoscale bumps that stop light bouncing off, so it can see at night. The same design is used on phone screens."
+}
+},
+{
+"day": 275,
+"bigger": {
+"name": "Spiral arms",
+"size": "the Milky Way's curves",
+"log": 20.9,
+"fact": "The arms are not solid. They are waves of crowding, like a traffic jam on a motorway, and stars move in and out of them."
+},
+"smaller": {
+"name": "Soap",
+"size": "a molecule with two ends",
+"log": -8.5,
+"fact": "One end loves water and the other loves grease. Soap molecules pull dirt off your hands and carry it away in the wash water."
+}
+},
+{
+"day": 276,
+"bigger": {
+"name": "The Webb sunshield",
+"size": "21 metres long",
+"log": 1.3,
+"fact": "Webb has to stay colder than minus 200 degrees to see faint infrared light, so a five-layer shield, as long as a tennis court, keeps the Sun's heat off it."
+},
+"smaller": {
+"name": "An ant",
+"size": "about 3 mm long",
+"log": -2.5,
+"fact": "An ant can carry something many times its own weight. There are an estimated 20 quadrillion ants on Earth, over a million for every person."
+}
+},
+{
+"day": 277,
+"bigger": {
+"name": "The Three Gorges Dam",
+"size": "2.3 km long",
+"log": 3.4,
+"fact": "The biggest power station in the world. It makes about as much electricity as 15 to 20 large nuclear reactors."
+},
+"smaller": {
+"name": "A coral polyp",
+"size": "about 1 cm wide",
+"log": -2.0,
+"fact": "A tiny soft animal with a ring of tentacles. Millions of them build a reef from limestone, and they live with algae that give them food and colour."
+}
+},
+{
+"day": 278,
+"bigger": {
+"name": "The Sagittarius Dwarf",
+"size": "a galaxy being eaten",
+"log": 20.5,
+"fact": "A small galaxy that is being torn apart by our own. Its stars are strung out in a ring around the Milky Way."
+},
+"smaller": {
+"name": "Diamond",
+"size": "carbon in a strong lattice",
+"log": -9.8,
+"fact": "Each carbon atom is locked to four neighbours in a rigid lattice, making diamond the hardest natural material. It forms under huge pressure 150 km underground."
+}
+},
+{
+"day": 279,
+"bigger": {
+"name": "Fire",
+"size": "a human superpower",
+"log": 0.5,
+"fact": "Early humans were using fire at least 400,000 years ago, and cooking food gave our ancestors more energy for growing bigger brains."
+},
+"smaller": {
+"name": "Yeast making bread",
+"size": "a tiny gas factory",
+"log": -5.1,
+"fact": "Yeast eats the sugars in dough and gives off carbon dioxide, and the bubbles make the bread rise. It has been used in baking for about 5,000 years."
+}
+},
+{
+"day": 280,
+"bigger": {
+"name": "A light-minute",
+"size": "18 million km",
+"log": 10.3,
+"fact": "The Sun is about eight light-minutes away. Mars is between about three and twenty-two light-minutes away, depending on where the planets are in their orbits."
+},
+"smaller": {
+"name": "A transistor",
+"size": "a tiny switch",
+"log": -8.0,
+"fact": "The tiniest ones are a few nanometres across. A phone chip holds around 20 billion of them, and your phone does billions of operations per second."
+}
+},
+{
+"day": 281,
+"bigger": {
+"name": "Moonquakes",
+"size": "the Moon shakes",
+"log": 6.5,
+"fact": "Seismometers left by Apollo astronauts found that the Moon has quakes that can last for ten minutes, because it is so dry and rigid that it rings like a bell."
+},
+"smaller": {
+"name": "Identical twins",
+"size": "the same DNA",
+"log": -5.3,
+"fact": "They start as one egg that splits in two. Their DNA is nearly the same, but small differences build up over a lifetime."
+}
+},
+{
+"day": 282,
+"bigger": {
+"name": "The heat death",
+"size": "the universe fades",
+"log": 27.0,
+"fact": "The most likely future is that stars burn out, black holes evaporate, and the universe spreads thin and cold, with no more energy left to do anything."
+},
+"smaller": {
+"name": "Lactobacillus",
+"size": "the friendly bacteria",
+"log": -5.7,
+"fact": "Rod-shaped bacteria that turn milk sugars into acid. They turn milk into yoghurt, cabbage into sauerkraut, and they live in healthy guts."
+}
+},
+{
+"day": 283,
+"bigger": {
+"name": "Time zones",
+"size": "24 slices of the Earth",
+"log": 7.3,
+"fact": "Before railways, every town kept its own time. In 1884 the world was divided into zones so that trains could run to a timetable."
+},
+"smaller": {
+"name": "A muscle sarcomere",
+"size": "the contracting unit",
+"log": -5.7,
+"fact": "The tiny repeating unit of muscle, about 2.5 micrometres long. Two types of protein filament slide past each other and shorten it."
+}
+},
+{
+"day": 284,
+"bigger": {
+"name": "The event horizon",
+"size": "a black hole's point of no return",
+"log": 4.0,
+"fact": "Past this edge, nothing can escape, not even light. For a black hole as heavy as the Sun, the edge is only about 3 km from the centre."
+},
+"smaller": {
+"name": "An acid",
+"size": "gives away hydrogen",
+"log": -10.0,
+"fact": "Lemon juice, vinegar and your stomach all contain acids, which easily give away hydrogen. The pH scale measures how strong they are."
+}
+},
+{
+"day": 285,
+"bigger": {
+"name": "The Mariana Trench",
+"size": "about 11 km deep",
+"log": 4.04,
+"fact": "The deepest place in the ocean. The water pressure at the bottom is about a thousand times the pressure we feel at the surface."
+},
+"smaller": {
+"name": "Static electricity",
+"size": "electrons on the move",
+"log": -10.0,
+"fact": "Rubbing a balloon on your hair moves electrons from one to the other. The opposite charges attract, so your hair stands on end."
+}
+},
+{
+"day": 286,
+"bigger": {
+"name": "Olympus Mons",
+"size": "600 km wide",
+"log": 5.78,
+"fact": "A volcano on Mars about 22 km high, two and a half times taller than Everest, and about as wide as the state of Arizona,."
+},
+"smaller": {
+"name": "A grain of rice",
+"size": "about 6 mm long",
+"log": -2.2,
+"fact": "Rice feeds about half the world's people. There are over 40,000 kinds of rice, and a single plant makes hundreds of grains."
+}
+},
+{
+"day": 287,
+"bigger": {
+"name": "Saturn",
+"size": "about 116,000 km across",
+"log": 8.07,
+"fact": "It is so light for its size that, in a bathtub big enough, it would float. Its rings are made of billions of chunks of ice."
+},
+"smaller": {
+"name": "Velcro",
+"size": "hooks and loops",
+"log": -3.0,
+"fact": "It was invented by a Swiss engineer, George de Mestral, in 1941, after he noticed how burrs stuck to his dog's fur. Each hook is about a millimetre long."
+}
+},
+{
+"day": 288,
+"bigger": {
+"name": "The cosmic dark ages",
+"size": "before the first stars",
+"log": 26.9,
+"fact": "For a few hundred million years after the oldest light was released, there were no stars at all, only cooling hydrogen gas in the dark."
+},
+"smaller": {
+"name": "A lung's alveolus",
+"size": "0.2 mm wide",
+"log": -3.7,
+"fact": "Your lungs end in about 500 million tiny air sacs, wrapped in blood vessels, where oxygen moves into the blood. Spread out flat, they would cover about half a tennis court."
+}
+},
+{
+"day": 289,
+"bigger": {
+"name": "The Big Crunch",
+"size": "a possible end",
+"log": 27.0,
+"fact": "Once scientists thought gravity might eventually pull everything back together. We now know the expansion is speeding up, so this looks unlikely."
+},
+"smaller": {
+"name": "The muon",
+"size": "a heavy cousin of the electron",
+"log": -18.0,
+"fact": "It is like an electron but 200 times heavier and lives only two millionths of a second. Cosmic rays make them, and thousands pass through your body every minute."
+}
+},
+{
+"day": 290,
+"bigger": {
+"name": "A galaxy merger",
+"size": "galaxies crashing together",
+"log": 22.0,
+"fact": "Galaxies grow by merging. These collisions take hundreds of millions of years and trigger bursts of new stars."
+},
+"smaller": {
+"name": "Beta decay",
+"size": "a neutron turns into a proton",
+"log": -14.8,
+"fact": "In a type of radioactivity, a neutron changes into a proton and shoots out an electron and a neutrino. It was the first clue that neutrinos existed."
+}
+},
+{
+"day": 291,
+"bigger": {
+"name": "Pando",
+"size": "a forest that is one tree",
+"log": 4.0,
+"fact": "A grove of 47,000 quaking aspens in Utah that are all connected by one root system. It is possibly the heaviest living thing on Earth."
+},
+"smaller": {
+"name": "The cell theory",
+"size": "all life is cells",
+"log": -4.7,
+"fact": "In the 1830s scientists decided that all living things are made of cells, and that every cell comes from another cell. It was one of the biggest ideas in biology."
+}
+},
+{
+"day": 292,
+"bigger": {
+"name": "Why the Moon has craters",
+"size": "no air to burn rocks up",
+"log": 8.58,
+"fact": "The Moon has no atmosphere to burn up rocks, so every impact leaves a mark. Footprints there might last millions of years."
+},
+"smaller": {
+"name": "Lithium",
+"size": "element number 3",
+"log": -10.0,
+"fact": "The lightest metal, so soft you can cut it with a knife. It is in the batteries of phones and electric cars."
+}
+},
+{
+"day": 293,
+"bigger": {
+"name": "The Moon illusion",
+"size": "why it looks huge",
+"log": 8.58,
+"fact": "The Moon looks bigger near the horizon, but it is the same size. Your brain compares it with the trees and buildings. Hold up a coin to check."
+},
+"smaller": {
+"name": "Quorum sensing",
+"size": "bacteria that count",
+"log": -6.0,
+"fact": "Bacteria release chemicals and sense how many of them there are. When there are enough, they all act together, for example in making light or an infection."
+}
+},
+{
+"day": 294,
+"bigger": {
+"name": "The oxygen revolution",
+"size": "2.4 billion years ago",
+"log": 7.1,
+"fact": "Bacteria began to make oxygen, and it poisoned most life then and became deadly pollution. Later, it let big animals evolve."
+},
+"smaller": {
+"name": "A bat",
+"size": "wingspan of 20 cm",
+"log": -0.7,
+"fact": "The only mammal that can truly fly. A tiny pipistrelle bat can eat 3,000 midges in one night, finding them with squeaks too high for us to hear."
+}
+},
+{
+"day": 295,
+"bigger": {
+"name": "Newton's gravity",
+"size": "every mass pulls every mass",
+"log": 7.1,
+"fact": "In the 1680s Newton showed that the force that makes an apple fall is the same one that keeps the Moon in orbit, and wrote it as one simple rule."
+},
+"smaller": {
+"name": "Magnesium",
+"size": "element number 12",
+"log": -10.0,
+"fact": "It burns with a dazzling white flame. It is at the centre of every chlorophyll molecule, which makes leaves green."
+}
+},
+{
+"day": 296,
+"bigger": {
+"name": "Reusable rockets",
+"size": "landing back on Earth",
+"log": 1.7,
+"fact": "Landing a rocket booster upright used to be science fiction. Since 2015 it has become routine and has cut the cost of reaching space."
+},
+"smaller": {
+"name": "A muscle fibre",
+"size": "up to 30 cm long",
+"log": -4.0,
+"fact": "Each muscle fibre is a single long cell that is thinner than a hair. It contains many nuclei and thousands of tiny contracting units."
+}
+},
+{
+"day": 297,
+"bigger": {
+"name": "Edwin Hubble",
+"size": "the expanding universe",
+"log": 22.4,
+"fact": "In the 1920s he showed that Andromeda is a separate galaxy far outside ours, then that the galaxies are moving apart. The space telescope is named after him."
+},
+"smaller": {
+"name": "Peter Higgs",
+"size": "a boson from Edinburgh",
+"log": -18.0,
+"fact": "The Edinburgh physicist predicted the Higgs boson in 1964. The particle was found in 2012, and he won the Nobel Prize in 2013."
+}
+},
+{
+"day": 298,
+"bigger": {
+"name": "Orbital speed",
+"size": "Earth at 30 km/s",
+"log": 11.2,
+"fact": "Right now you are moving round the Sun at about 107,000 km/h. You do not feel it because everything around you is going the same way."
+},
+"smaller": {
+"name": "Melatonin",
+"size": "the sleep signal",
+"log": -9.0,
+"fact": "Your brain makes it when it gets dark, to tell your body that it is time to sleep. Bright screens at night can delay it."
+}
+},
+{
+"day": 299,
+"bigger": {
+"name": "The Panama Canal",
+"size": "82 km long",
+"log": 4.9,
+"fact": "Opened in 1914, it lets ships cross between two oceans, lifting them 26 metres up through locks."
+},
+"smaller": {
+"name": "Infrared radiation",
+"size": "heat as light",
+"log": -5.0,
+"fact": "Warm things glow with light we cannot see. Snakes such as pit vipers can sense it, and thermal cameras show it as colours."
+}
+},
+{
+"day": 300,
+"bigger": {
+"name": "Antares",
+"size": "about 550 light-years away",
+"log": 18.7,
+"fact": "A red supergiant, the red eye of Scorpius. If it replaced the Sun, its surface would reach out beyond Mars."
+},
+"smaller": {
+"name": "Fingerprints",
+"size": "ridges on your skin",
+"log": -3.0,
+"fact": "The pattern is set before birth, and nobody, not even identical twins, has the same one. The ridges help you grip."
+}
+},
+{
+"day": 301,
+"bigger": {
+"name": "The Sloan Great Wall",
+"size": "a wall of galaxies",
+"log": 24.8,
+"fact": "A sheet of galaxies about 1.4 billion light-years long, found in 2003. It is one of the biggest structures that astronomers have mapped."
+},
+"smaller": {
+"name": "Dreaming",
+"size": "REM sleep",
+"log": -6.0,
+"fact": "Most vivid dreams happen in REM sleep, when your brain is nearly as active as when you are awake, but your muscles are temporarily paralysed."
+}
+},
+{
+"day": 302,
+"bigger": {
+"name": "A tsunami",
+"size": "a wave that crosses oceans",
+"log": 5.0,
+"fact": "In deep water it is a low swell travelling at 800 km/h, as fast as a jet. It only grows tall when it reaches the shallows."
+},
+"smaller": {
+"name": "A butterfly's wing scale",
+"size": "0.1 mm long",
+"log": -4.0,
+"fact": "A butterfly's wing is covered in thousands of tiny overlapping scales, like roof tiles. Many colours come from their microscopic structure, not from pigment."
+}
+},
+{
+"day": 303,
+"bigger": {
+"name": "Interplanetary travel",
+"size": "the gravity assist",
+"log": 11.0,
+"fact": "Spacecraft can get a free boost by swinging past a planet, stealing a tiny bit of its orbital energy. Voyager 2 used this to visit four planets."
+},
+"smaller": {
+"name": "A villus",
+"size": "a finger in your gut",
+"log": -3.0,
+"fact": "The lining of your small intestine is covered in tiny fingers that soak up nutrients. They give it a surface area of a few tens of square metres."
+}
+},
+{
+"day": 304,
+"bigger": {
+"name": "The speed of light",
+"size": "299,792 km/s",
+"log": 8.5,
+"fact": "It is the fastest speed in the universe and the same for every observer. In one second, light could go around the Earth about seven and a half times."
+},
+"smaller": {
+"name": "A virus particle in a sneeze",
+"size": "a droplet of 0.01 mm",
+"log": -5.0,
+"fact": "Tiny droplets can hang in the air for minutes, and fresh air or an open window carries them away quickly. This is why ventilation helps."
+}
+},
+{
+"day": 305,
+"bigger": {
+"name": "The blue whale",
+"size": "about 30 metres long",
+"log": 1.5,
+"fact": "The biggest animal ever, bigger than any dinosaur. Its heart is the size of a small car and its tongue weighs as much as an elephant."
+},
+"smaller": {
+"name": "A neurotransmitter",
+"size": "a chemical messenger",
+"log": -9.0,
+"fact": "Dopamine, serotonin and others carry signals across the gaps between neurons. Too much or too little can change mood, attention and sleep."
+}
+},
+{
+"day": 306,
+"bigger": {
+"name": "Rainbows",
+"size": "light in raindrops",
+"log": 3.5,
+"fact": "A rainbow is a full circle, but the ground gets in the way. From a plane you can sometimes see a complete circle around the shadow of the plane."
+},
+"smaller": {
+"name": "Pain",
+"size": "a warning system",
+"log": -8.0,
+"fact": "Pain is made by your brain, not your skin. Some people are born unable to feel it, and they get severely injured as a result."
+}
+},
+{
+"day": 307,
+"bigger": {
+"name": "The Plough",
+"size": "seven bright stars",
+"log": 18.0,
+"fact": "Also known as the Big Dipper. Two of its stars point straight to Polaris, the North Star, which is how people have found north for centuries."
+},
+"smaller": {
+"name": "Antibiotics",
+"size": "drugs that fight bacteria",
+"log": -6.0,
+"fact": "Penicillin was discovered in 1928 by Alexander Fleming, when a mould on a dish killed the bacteria around it. They do not work against viruses."
+}
+},
+{
+"day": 308,
+"bigger": {
+"name": "The heliosphere",
+"size": "about 120 times Earth's distance from the Sun",
+"log": 13.3,
+"fact": "A bubble around the Sun blown by its wind. Voyager 1 left it in 2012, and that is where interstellar space starts."
+},
+"smaller": {
+"name": "Ancient DNA",
+"size": "reading the past",
+"log": -8.7,
+"fact": "Scientists have read the genomes of Neanderthals who died 40,000 years ago. Many people today have a small percentage of Neanderthal DNA, usually about 2 percent."
+}
+},
+{
+"day": 309,
+"bigger": {
+"name": "Cepheid variable stars",
+"size": "stars that pulse",
+"log": 10.0,
+"fact": "They swell and shrink on a regular beat. In 1912 Henrietta Leavitt found that the slower the beat, the brighter the star, a way to measure distances."
+},
+"smaller": {
+"name": "A neuron's structure",
+"size": "dendrites, soma and axon",
+"log": -4.7,
+"fact": "Dendrites receive signals, the cell body adds them up, and the axon sends one on if the total is big enough. It is an all-or-nothing spark."
+}
+},
+{
+"day": 310,
+"bigger": {
+"name": "Light pollution",
+"size": "losing the stars",
+"log": 5.0,
+"fact": "Streetlights and cities wash out the sky. Most children in cities have never seen the Milky Way, which our ancestors saw every clear night."
+},
+"smaller": {
+"name": "Taste",
+"size": "five basic tastes",
+"log": -9.0,
+"fact": "Sweet, salty, sour, bitter and savoury, which is called umami. Most of what you call flavour is really smell."
+}
+},
+{
+"day": 311,
+"bigger": {
+"name": "The Moon's colour",
+"size": "red moon in an eclipse",
+"log": 8.58,
+"fact": "In a total lunar eclipse the Moon turns a coppery red, because the only light reaching it has been bent through Earth's atmosphere, the sunsets of the whole world."
+},
+"smaller": {
+"name": "Microchip features",
+"size": "a few nanometres",
+"log": -8.0,
+"fact": "The smallest parts of the latest computer chips are only a few nanometres, about 15 atoms wide. They are made using ultraviolet light and tiny mirrors."
+}
+},
+{
+"day": 312,
+"bigger": {
+"name": "The Southern Cross",
+"size": "a small constellation",
+"log": 18.5,
+"fact": "Crux points the way to the south pole. It is on flags of Australia and New Zealand, and cannot be seen from Britain."
+},
+"smaller": {
+"name": "Polio",
+"size": "a tiny virus",
+"log": -7.5,
+"fact": "About 30 nanometres, one of the smallest viruses. Vaccines have reduced polio cases by over 99 percent since 1988."
+}
+},
+{
+"day": 313,
+"bigger": {
+"name": "Galileo",
+"size": "the first look through a telescope",
+"log": 8.58,
+"fact": "In 1610 he saw four moons circling Jupiter, which proved that not everything goes around the Earth. He was later put under house arrest for defending the Sun-centred idea."
+},
+"smaller": {
+"name": "The gut-brain link",
+"size": "the second brain",
+"log": -4.0,
+"fact": "Your gut has about 500 million neurons, and it talks to your brain through a nerve called the vagus. This helps explain butterflies in your stomach."
+}
+},
+{
+"day": 314,
+"bigger": {
+"name": "An earthquake",
+"size": "waves in the ground",
+"log": 4.5,
+"fact": "P-waves and S-waves race outward from a fault. The 2004 Indian Ocean quake was so strong that it made the whole Earth ring like a bell."
+},
+"smaller": {
+"name": "Cilia",
+"size": "about 0.01 mm long",
+"log": -5.0,
+"fact": "Tiny hairs that line your airways and beat about ten times a second, sweeping dust and mucus up and out of your lungs."
+}
+},
+{
+"day": 315,
+"bigger": {
+"name": "The 2017 and 2024 eclipses",
+"size": "crossing America",
+"log": 8.58,
+"fact": "In 2017 and again in 2024 the Moon's shadow swept across the United States, with millions of people watching as day turned into night."
+},
+"smaller": {
+"name": "Uranium",
+"size": "element number 92",
+"log": -9.5,
+"fact": "The heaviest element found in large amounts in nature. It is slightly radioactive, and some of its atoms can be split to make nuclear power."
+}
+},
+{
+"day": 316,
+"bigger": {
+"name": "The Magellanic Stream",
+"size": "a river of gas",
+"log": 21.5,
+"fact": "A long trail of gas stretching more than 200,000 light-years, pulled from the Magellanic Clouds as they fall toward the Milky Way."
+},
+"smaller": {
+"name": "The genetic code",
+"size": "three-letter words",
+"log": -8.7,
+"fact": "DNA is read three letters at a time. Each three-letter word, called a codon, stands for one amino acid, and the same code is used by nearly all life."
+}
+},
+{
+"day": 317,
+"bigger": {
+"name": "The zodiac",
+"size": "constellations on the Sun's path",
+"log": 18.5,
+"fact": "The Sun appears to pass through twelve constellations during the year, because the Earth orbits it. Thirteen constellations touch the path, in fact."
+},
+"smaller": {
+"name": "A soap bubble",
+"size": "a skin a few hundred nanometres thick",
+"log": -6.5,
+"fact": "The rainbow colours are caused by light reflecting from the front and back of the thin film, and the colours change as the film gets thinner."
+}
+},
+{
+"day": 318,
+"bigger": {
+"name": "Henrietta Leavitt",
+"size": "a ruler for the universe",
+"log": 22.0,
+"fact": "Working at Harvard in the early 1900s as a human computer, she found how pulsing stars could be used to measure distance, work that Hubble relied on."
+},
+"smaller": {
+"name": "The periodic table",
+"size": "118 elements in a grid",
+"log": -10.0,
+"fact": "Dmitri Mendeleev drew it in 1869 and left gaps for elements no one had found yet. They were discovered afterwards, just as he predicted."
+}
+},
+{
+"day": 319,
+"bigger": {
+"name": "Vera Rubin",
+"size": "the missing mass",
+"log": 21.0,
+"fact": "By measuring how stars orbit in galaxies, she found most of the mass is invisible. The Rubin Observatory in Chile is named in her honour."
+},
+"smaller": {
+"name": "Antonie van Leeuwenhoek",
+"size": "the first microbe hunter",
+"log": -5.7,
+"fact": "A Dutch cloth trader who made his own microscopes. In the 1670s he was the first to see bacteria, which he called animalcules."
+}
+},
+{
+"day": 320,
+"bigger": {
+"name": "Ice ages",
+"size": "ice over half the world",
+"log": 7.1,
+"fact": "There have been many ice ages. At the last peak, about 20,000 years ago, ice more than a kilometre thick covered Scotland and much of Britain."
+},
+"smaller": {
+"name": "Atomic clocks",
+"size": "measuring time with atoms",
+"log": -10.0,
+"fact": "They count the vibrations of caesium atoms, 9 billion a second. The best are so accurate that they would not lose a second in billions of years."
+}
+},
+{
+"day": 321,
+"bigger": {
+"name": "Meteors",
+"size": "shooting stars",
+"log": 4.0,
+"fact": "Most are just grains of dust, no bigger than a grain of sand, burning up about 100 km above you at tens of kilometres a second."
+},
+"smaller": {
+"name": "Slime mould",
+"size": "a brain-free problem-solver",
+"log": -2.0,
+"fact": "A single-celled blob that can find the shortest path through a maze. In an experiment it recreated the map of the Tokyo rail network."
+}
+},
+{
+"day": 322,
+"bigger": {
+"name": "A stellar nursery",
+"size": "clouds of gas and dust",
+"log": 17.5,
+"fact": "Stars are born when a cold cloud of gas collapses under its own gravity and heats up until its centre starts fusing hydrogen."
+},
+"smaller": {
+"name": "A carbon nanotube",
+"size": "a rolled-up sheet",
+"log": -8.7,
+"fact": "Graphene rolled into a tube about a nanometre wide. It is incredibly strong and conducts electricity very well."
+}
+},
+{
+"day": 323,
+"bigger": {
+"name": "Photosynthesis",
+"size": "plants eat light",
+"log": 7.1,
+"fact": "Plants and algae turn sunlight, water and carbon dioxide into sugar and oxygen. Almost all life on Earth depends on this."
+},
+"smaller": {
+"name": "Wave-particle duality",
+"size": "both at once",
+"log": -10.0,
+"fact": "Light behaves like a wave and a particle. So do electrons, and even whole molecules. It depends on how you look."
+}
+},
+{
+"day": 324,
+"bigger": {
+"name": "Water on the Moon",
+"size": "ice in the shadows",
+"log": 6.5,
+"fact": "There is ice in craters at the poles that never see sunlight, and it is some of the coldest places in the solar system. Future astronauts might use it."
+},
+"smaller": {
+"name": "A glucose molecule",
+"size": "about 0.9 nanometres",
+"log": -9.0,
+"fact": "The main fuel in your blood. Plants make it from sunlight, and your cells burn it with oxygen to power everything you do."
+}
+},
+{
+"day": 325,
+"bigger": {
+"name": "The Saturn V rocket",
+"size": "110 metres tall",
+"log": 2.04,
+"fact": "The rocket that took astronauts to the Moon was taller than the Statue of Liberty. At launch, it burned about 13 tonnes of fuel every second."
+},
+"smaller": {
+"name": "Niels Bohr",
+"size": "the quantum atom",
+"log": -10.0,
+"fact": "In 1913 he proposed that electrons can only be in certain energy levels and that they give off light when they jump between them."
+}
+},
+{
+"day": 326,
+"bigger": {
+"name": "Sirius",
+"size": "8.6 light-years away",
+"log": 16.9,
+"fact": "The brightest star in our night sky. It is about twice as big as the Sun and 25 times brighter, and it has a faint white dwarf companion."
+},
+"smaller": {
+"name": "A fat cell",
+"size": "an adipocyte",
+"log": -4.0,
+"fact": "These store energy as oil droplets and can grow up to about 0.1 mm. The number you have stays fairly steady in adulthood. They also make hormones."
+}
+},
+{
+"day": 327,
+"bigger": {
+"name": "The Chicxulub impact",
+"size": "66 million years ago",
+"log": 4.0,
+"fact": "An asteroid about 10 km wide hit what is now Mexico, ending the age of dinosaurs. It was about the size of Mount Everest."
+},
+"smaller": {
+"name": "Starch",
+"size": "sugar in a chain",
+"log": -8.5,
+"fact": "Plants store energy as long chains of glucose. When you chew bread, enzymes in your saliva start cutting the chains into sugar."
+}
+},
+{
+"day": 328,
+"bigger": {
+"name": "The Falkirk Wheel",
+"size": "35 metres tall",
+"log": 1.5,
+"fact": "A rotating boat lift in Scotland that joins two canals, lifting boats 24 metres. Each turn uses about as much energy as boiling eight kettles."
+},
+"smaller": {
+"name": "Krill",
+"size": "about 6 cm long",
+"log": -1.2,
+"fact": "Little shrimp-like creatures that swarm in huge numbers in the Southern Ocean. Their total weight is estimated at hundreds of millions of tonnes, and a blue whale eats about four tonnes of them a day."
+}
+},
+{
+"day": 329,
+"bigger": {
+"name": "Biosignatures",
+"size": "signs of life from afar",
+"log": 17.0,
+"fact": "By splitting a planet's light, the Webb telescope can look for gases like oxygen and methane that may hint at life, if they are found together."
+},
+"smaller": {
+"name": "A white blood cell",
+"size": "about 0.012 mm",
+"log": -4.9,
+"fact": "Your immune system's patrol. Some of these cells swallow bacteria whole, like tiny Pac-Man, then break them down."
+}
+},
+{
+"day": 330,
+"bigger": {
+"name": "SETI",
+"size": "listening for aliens",
+"log": 1.0,
+"fact": "Since 1960 scientists have scanned the sky with radio telescopes for messages. So far there has been silence, though we have only searched a small part."
+},
+"smaller": {
+"name": "A base",
+"size": "accepts hydrogen",
+"log": -10.0,
+"fact": "Baking soda and soap are bases. Mix a base with an acid and they cancel each other out, which is how antacid tablets help heartburn."
+}
+},
+{
+"day": 331,
+"bigger": {
+"name": "Callisto",
+"size": "4,821 km across",
+"log": 6.68,
+"fact": "Its surface is covered in craters and has barely changed in billions of years, so it is like a time capsule."
+},
+"smaller": {
+"name": "Touch",
+"size": "pressure and temperature",
+"log": -5.0,
+"fact": "Your skin has different sensors for light touch, pressure, vibration, heat, cold and pain, and the density of them is highest in your fingertips and lips."
+}
+},
+{
+"day": 332,
+"bigger": {
+"name": "Escape velocity",
+"size": "11 km a second",
+"log": 7.1,
+"fact": "To leave Earth for good a rocket needs to reach about 11 km every second, about 40,000 km/h. That is why rockets need so much fuel."
+},
+"smaller": {
+"name": "Iodine",
+"size": "element number 53",
+"log": -9.5,
+"fact": "Your thyroid gland needs it to make hormones. It is why iodine is added to salt in many countries, since it prevents a swollen neck."
+}
+},
+{
+"day": 333,
+"bigger": {
+"name": "Kuiper belt object Arrokoth",
+"size": "a snowman",
+"log": 4.5,
+"fact": "About 36 km long, it is two lobes that gently stuck together four billion years ago. New Horizons flew past it on 1 January 2019."
+},
+"smaller": {
+"name": "J. J. Thomson",
+"size": "the electron",
+"log": -18.0,
+"fact": "In 1897 he found a particle far lighter than any atom, the electron, which proved that atoms have smaller parts."
+}
+},
+{
+"day": 334,
+"bigger": {
+"name": "SN 1987A",
+"size": "168,000 light-years away",
+"log": 21.2,
+"fact": "The closest supernova seen in modern times. Detectors on Earth caught a burst of ghostly neutrinos from it before the light arrived."
+},
+"smaller": {
+"name": "Copper",
+"size": "element number 29",
+"log": -9.6,
+"fact": "One of the first metals ever used by humans, about 10,000 years ago. It conducts electricity so well that it is in most wiring."
+}
+},
+{
+"day": 335,
+"bigger": {
+"name": "The Channel Tunnel",
+"size": "50 km long",
+"log": 4.7,
+"fact": "It links England and France, and a train takes about 35 minutes to make the journey under the sea. It was opened in 1994."
+},
+"smaller": {
+"name": "Graphite",
+"size": "carbon in sheets",
+"log": -9.8,
+"fact": "Pencil lead is carbon in layers that slide easily off each other, so it leaves a mark on paper. It is made of exactly the same atoms as diamond."
+}
+},
+{
+"day": 336,
+"bigger": {
+"name": "Roger Penrose",
+"size": "black holes are real",
+"log": 4.0,
+"fact": "In 1965 he proved that black holes can really form, using elegant maths. He shared the 2020 Nobel Prize in Physics for it."
+},
+"smaller": {
+"name": "Phosphorus",
+"size": "element number 15",
+"log": -10.0,
+"fact": "It is in your DNA, in your bones and in the ATP molecules that carry your cells' energy. It was discovered in 1669 by someone boiling urine."
+}
+},
+{
+"day": 337,
+"bigger": {
+"name": "The cosmic horizon",
+"size": "how far we can see",
+"log": 26.9,
+"fact": "We can only see the part of the universe where light has had time to reach us. There may be much more beyond, and we cannot see it."
+},
+"smaller": {
+"name": "A yeast cell",
+"size": "about 0.008 mm",
+"log": -5.1,
+"fact": "A single-celled fungus. It makes bread rise and turns sugar into alcohol, and it was one of the very first organisms humans tamed."
+}
+},
+{
+"day": 338,
+"bigger": {
+"name": "The seasons",
+"size": "why we have winter",
+"log": 11.2,
+"fact": "Earth's axis is tilted by 23.5 degrees. When your half is tilted towards the Sun, it is summer, and not because we are nearer to it."
+},
+"smaller": {
+"name": "Digestion",
+"size": "a 9 metre tube",
+"log": -1.0,
+"fact": "Food passes through about nine metres of gut and takes 24 to 72 hours. Your stomach acid is strong enough to dissolve metal, but a layer of mucus protects it."
+}
+},
+{
+"day": 339,
+"bigger": {
+"name": "Mars colonies",
+"size": "a long way from home",
+"log": 11.0,
+"fact": "A trip to Mars takes about six to nine months, and a message takes between 3 and 22 minutes to arrive. It is a real challenge, and no human has been there."
+},
+"smaller": {
+"name": "A carbon dioxide molecule",
+"size": "about 0.33 nanometres",
+"log": -9.5,
+"fact": "One carbon atom with an oxygen atom on each side. You breathe out about a kilogram of it each day, and trees breathe it in."
+}
+},
+{
+"day": 340,
+"bigger": {
+"name": "The Moon's far side",
+"size": "never faces us",
+"log": 6.54,
+"fact": "The Moon always shows us the same face because it spins once for every trip round Earth. The other side was first seen in 1959."
+},
+"smaller": {
+"name": "Copying DNA",
+"size": "a molecular photocopier",
+"log": -8.7,
+"fact": "An enzyme zips along the DNA copying each strand, and makes about one mistake in a billion letters, thanks to proofreading."
+}
+},
+{
+"day": 341,
+"bigger": {
+"name": "Dark energy",
+"size": "68 percent of the universe",
+"log": 26.9,
+"fact": "A mysterious something that makes space expand faster and faster. It was discovered in 1998 when astronomers watched distant exploding stars."
+},
+"smaller": {
+"name": "Zinc",
+"size": "element number 30",
+"log": -9.6,
+"fact": "A metal that protects steel from rust and is important in your immune system. Without a little bit of it in your diet you cannot taste properly."
+}
+},
+{
+"day": 342,
+"bigger": {
+"name": "Mauna Kea",
+"size": "10,200 metres from seabed to summit",
+"log": 4.0,
+"fact": "Measured from the ocean floor, this Hawaiian volcano is taller than Everest. Most of it is hidden under the sea."
+},
+"smaller": {
+"name": "Glial cells",
+"size": "the brain's support crew",
+"log": -5.0,
+"fact": "They outnumber neurons about one to one. They feed neurons, clean up waste, and now we know they also help to shape how brain circuits work."
+}
+},
+{
+"day": 343,
+"bigger": {
+"name": "The green flash",
+"size": "a sunset trick",
+"log": 5.0,
+"fact": "Just as the Sun sets over a clear horizon, a green spark can appear for a second. The air acts as a prism and separates the colours."
+},
+"smaller": {
+"name": "A sweat gland",
+"size": "your air conditioner",
+"log": -4.0,
+"fact": "You have 2 to 4 million of them. Sweat cools you down as it evaporates, and a person in the heat can make over a litre an hour."
+}
+},
+{
+"day": 344,
+"bigger": {
+"name": "Extremophiles",
+"size": "life in extreme places",
+"log": 1.0,
+"fact": "Microbes live in boiling springs, deep in rock, in acid and in ice. They show that life can survive in places we once thought were deadly."
+},
+"smaller": {
+"name": "A jellyfish",
+"size": "a bell about 20 cm across",
+"log": -0.7,
+"fact": "It has no brain, no heart and no bones, and is 95 percent water. Jellyfish have drifted in the oceans for over 500 million years."
+}
+},
+{
+"day": 345,
+"bigger": {
+"name": "Rogue planets",
+"size": "planets with no star",
+"log": 16.0,
+"fact": "Some planets drift alone through the dark between stars, thrown out of their home systems. There may be billions in our galaxy."
+},
+"smaller": {
+"name": "Eye colour",
+"size": "a set of genes",
+"log": -7.0,
+"fact": "It depends on how much brown pigment is in your iris, and several genes control it. Blue eyes have very little pigment and no blue dye at all, just scattered light."
+}
+},
+{
+"day": 346,
+"bigger": {
+"name": "Cosmic voids",
+"size": "giant empty spaces",
+"log": 24.0,
+"fact": "Between the threads of the cosmic web are bubbles of nearly empty space, the biggest hundreds of millions of light-years wide."
+},
+"smaller": {
+"name": "Spin",
+"size": "a quantum spin",
+"log": -10.0,
+"fact": "Electrons behave as though they spin, like tiny magnets. Pairs line up in opposite directions, which is part of why atoms are arranged the way they are."
+}
+},
+{
+"day": 347,
+"bigger": {
+"name": "Fast radio bursts",
+"size": "flashes from far away",
+"log": 24.0,
+"fact": "Mysterious flashes of radio waves that last a thousandth of a second. Many come from other galaxies, and some are from magnetars."
+},
+"smaller": {
+"name": "Your heartbeat",
+"size": "a natural pacemaker",
+"log": -4.0,
+"fact": "A small cluster of cells in the top of your heart sets the rhythm, around 100,000 beats a day, with no instructions from your brain."
+}
+},
+{
+"day": 348,
+"bigger": {
+"name": "Ion engines",
+"size": "slow but steady",
+"log": 0.5,
+"fact": "Spacecraft such as Dawn use electricity to shoot out charged atoms. The push is gentle, like the weight of a sheet of paper, but it never runs out."
+},
+"smaller": {
+"name": "A butterfly",
+"size": "wingspan of 5 cm",
+"log": -1.3,
+"fact": "A caterpillar dissolves almost completely inside its chrysalis and rebuilds into a butterfly. Some, like the monarch, migrate thousands of kilometres."
+}
+},
+{
+"day": 349,
+"bigger": {
+"name": "The Hubble tuning fork",
+"size": "sorting galaxies",
+"log": 21.0,
+"fact": "Edwin Hubble sorted galaxies by shape in 1926, into spirals, ovals and irregular ones, a scheme still used today."
+},
+"smaller": {
+"name": "Deinococcus",
+"size": "the toughest bacterium",
+"log": -6.0,
+"fact": "It survives radiation thousands of times stronger than a human could and repairs its shattered DNA within hours. It was found in canned meat that was irradiated."
+}
+},
+{
+"day": 350,
+"bigger": {
+"name": "Kepler's laws",
+"size": "how planets move",
+"log": 11.2,
+"fact": "Johannes Kepler found around 1609 that planets move in ellipses, and go faster when they are closer to the Sun. Newton later explained why."
+},
+"smaller": {
+"name": "Ion channels",
+"size": "electric gates",
+"log": -9.0,
+"fact": "Tiny gates that let sodium, potassium and calcium in and out. Their opening and closing creates every nerve signal in your body."
+}
+},
+{
+"day": 351,
+"bigger": {
+"name": "Jodrell Bank",
+"size": "a Cheshire telescope",
+"log": 1.9,
+"fact": "The Lovell Telescope tracked Sputnik's rocket in 1957. It is still in use and is a UNESCO World Heritage Site."
+},
+"smaller": {
+"name": "Fibre-optic cable",
+"size": "a glass thread",
+"log": -4.0,
+"fact": "A strand of glass thinner than a hair carries light pulses for the internet, and a cable under the Atlantic can carry hundreds of terabits per second."
+}
+},
+{
+"day": 352,
+"bigger": {
+"name": "Uranus",
+"size": "51,000 km across",
+"log": 7.71,
+"fact": "It spins tipped over on its side, like a rolling ball, so each pole gets 42 years of sunlight and then 42 years of darkness."
+},
+"smaller": {
+"name": "Dorothy Hodgkin",
+"size": "molecular architect",
+"log": -9.0,
+"fact": "The British chemist used X-rays to work out the shapes of penicillin, vitamin B12 and insulin. She won the 1964 Nobel Prize in Chemistry."
+}
+},
+{
+"day": 353,
+"bigger": {
+"name": "The Eiffel Tower",
+"size": "330 metres tall",
+"log": 2.5,
+"fact": "It grows by about 15 cm in summer, because the iron expands in the heat. It was meant to be taken down after 20 years."
+},
+"smaller": {
+"name": "The hippocampus",
+"size": "the memory maker",
+"log": -1.5,
+"fact": "A seahorse-shaped structure that turns short-term experiences into lasting memories. London taxi drivers who learn the city's streets have a larger one."
+}
+},
+{
+"day": 354,
+"bigger": {
+"name": "The Pleiades",
+"size": "about 440 light-years away",
+"log": 18.6,
+"fact": "A cluster of hot young blue stars, about 100 million years old. People can see six or seven with the naked eye, and some can see more."
+},
+"smaller": {
+"name": "A lysosome",
+"size": "about 0.0005 mm",
+"log": -6.3,
+"fact": "The cell's recycling bin. It is a small bag of strong acid and enzymes that breaks down worn-out parts and unwanted material."
+}
+},
+{
+"day": 355,
+"bigger": {
+"name": "Olbers' paradox",
+"size": "why is the night dark?",
+"log": 26.9,
+"fact": "If the universe were infinite and unchanging, every line of sight would end on a star and the sky would glow. The dark night shows the universe has a beginning."
+},
+"smaller": {
+"name": "A battery",
+"size": "moving ions",
+"log": -9.0,
+"fact": "When it is charged, lithium ions are packed into one side. When you use it, they flow across and push electrons around your circuit."
+}
+},
+{
+"day": 356,
+"bigger": {
+"name": "A pulsar",
+"size": "a spinning neutron star",
+"log": 4.3,
+"fact": "A neutron star flashing a beam of radio waves like a lighthouse. Some spin hundreds of times a second, and keep better time than clocks."
+},
+"smaller": {
+"name": "X-ray crystallography",
+"size": "how we saw DNA",
+"log": -9.0,
+"fact": "In 1952 Rosalind Franklin's X-ray image, Photo 51, showed the shape of DNA. Watson and Crick used it to build their double helix model."
+}
+},
+{
+"day": 357,
+"bigger": {
+"name": "Earth's inner core",
+"size": "2,440 km across",
+"log": 6.39,
+"fact": "A solid ball of iron and nickel about as hot as the surface of the Sun, kept solid only because of the enormous pressure."
+},
+"smaller": {
+"name": "A flash memory cell",
+"size": "how your phone stores data",
+"log": -8.0,
+"fact": "Each bit is a tiny packet of electrons trapped in an insulating box. A phone can store billions of them on a chip the size of a fingernail."
+}
+},
+{
+"day": 358,
+"bigger": {
+"name": "Isaac Newton",
+"size": "one law for apples and moons",
+"log": 8.58,
+"fact": "In 1687 he published the law of gravity. He also invented a new kind of maths, calculus, and worked out that white light is made of all the colours."
+},
+"smaller": {
+"name": "A ladybird",
+"size": "about 7 mm long",
+"log": -2.2,
+"fact": "Its bright colours warn birds that it tastes bad. A ladybird can eat up to 5,000 aphids in its life and is a gardener's friend."
+}
+},
+{
+"day": 359,
+"bigger": {
+"name": "Venus",
+"size": "12,104 km across",
+"log": 7.08,
+"fact": "Hotter than Mercury, at about 465 degrees, because its thick carbon dioxide air traps heat. It spins backwards, and its day is longer than its year."
+},
+"smaller": {
+"name": "Why oil and water do not mix",
+"size": "they do not stick",
+"log": -9.5,
+"fact": "Water molecules cling to each other more strongly than they cling to oil, so they squeeze the oil out into blobs."
+}
+},
+{
+"day": 360,
+"bigger": {
+"name": "The Square Kilometre Array",
+"size": "thousands of radio dishes",
+"log": 5.7,
+"fact": "A huge radio telescope being built in Australia and South Africa, which will be able to hear the faint signals of the first galaxies."
+},
+"smaller": {
+"name": "Chlorophyll",
+"size": "the green molecule",
+"log": -8.7,
+"fact": "It captures red and blue light, and reflects green, so leaves look green. In autumn it breaks down and shows the yellows and oranges that were already there."
+}
+},
+{
+"day": 361,
+"bigger": {
+"name": "The Sahara Desert",
+"size": "9 million square km",
+"log": 6.5,
+"fact": "Roughly the size of the United States. It was green with lakes and grassland about 6,000 years ago."
+},
+"smaller": {
+"name": "Staphylococcus",
+"size": "a round bacterium",
+"log": -6.0,
+"fact": "About a micrometre across, growing in clusters like grapes. Many of us carry it on our skin or noses without any harm."
+}
+},
+{
+"day": 362,
+"bigger": {
+"name": "The Oort cloud's comets",
+"size": "the long-period travellers",
+"log": 15.2,
+"fact": "Comets such as Hale-Bopp, seen in 1997, come from the far edge of the solar system and take thousands of years for one orbit."
+},
+"smaller": {
+"name": "A spider's web",
+"size": "a delicate trap",
+"log": -3.0,
+"fact": "A thread is sticky with tiny glue droplets, and the web is designed to flex and soak up the energy of a flying insect without breaking."
+}
+},
+{
+"day": 363,
+"bigger": {
+"name": "The ozone hole",
+"size": "over Antarctica",
+"log": 6.5,
+"fact": "Chemicals called CFCs thinned the ozone layer in the 1980s. After they were banned in 1987, it has been slowly healing."
+},
+"smaller": {
+"name": "Gluons",
+"size": "the glue",
+"log": -15.0,
+"fact": "Gluons carry the strong force between quarks. They are weird in that they also carry the thing they are pulling on, so they stick to each other."
+}
+},
+{
+"day": 364,
+"bigger": {
+"name": "Moon rocks",
+"size": "the Apollo samples",
+"log": 8.58,
+"fact": "Apollo astronauts brought back 382 kilograms of rock. They show the Moon formed when a Mars-sized object smashed into the young Earth."
+},
+"smaller": {
+"name": "The Pauli exclusion principle",
+"size": "no two the same",
+"log": -10.0,
+"fact": "Two electrons cannot be in exactly the same state. That is why atoms have layers, why chemistry has patterns, and why you do not fall through the floor."
+}
+},
+{
+"day": 365,
+"bigger": {
+"name": "Uranus's rings",
+"size": "thin and dark",
+"log": 7.5,
+"fact": "Uranus has 13 faint rings, found in 1977 when astronomers saw a star blink on and off as they passed in front of it."
+},
+"smaller": {
+"name": "Why ice floats",
+"size": "an open pattern",
+"log": -9.5,
+"fact": "In ice, the water molecules form an open lattice that takes up more room than liquid water, so ice is lighter and floats."
+}
+}
+]
 }
