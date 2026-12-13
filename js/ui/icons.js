@@ -6,6 +6,7 @@ const P = {
   bins: '<path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/><path d="M10 11v6M14 11v6"/>',
   plane: '<path d="M12 2.5 14 9l7 4.5v2l-7-2-.5 4.5 2 1.5V21l-3.5-1-3.5 1v-1.5l2-1.5-.5-4.5-7 2v-2L10 9z"/>',
   tree: '<path d="M12 3 7 10h3l-4 6h4l-2 3h10l-2-3h4l-4-6h3z"/><path d="M12 19v2.5"/>',
+  planet: '<circle cx="12" cy="12" r="4.5"/><path d="M3 17c-1-2.3 3.7-6.2 10-8.7s11-2.3 12-.1c.9 2.2-3.5 5.3-9.3 7.7" transform="translate(-1 .5) scale(.96)"/>',
   bell: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2H4.5z"/><path d="M10 21h4"/>',
   wifi: '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.7 16a5 5 0 0 1 6.6 0"/><circle cx="12" cy="19.2" r=".6" fill="currentColor"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',

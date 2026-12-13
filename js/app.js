@@ -13,8 +13,8 @@ const cfg = parseHash(location.hash);
 const q = parseQuery(location.search);
 clock.setOverride(q.date, q.time);
 
-const ORDER = ['home', 'calendar', 'weather', 'bins', 'flights', 'christmas'];
-const DOCK_ICON = { home: 'home', calendar: 'calendar', weather: 'weather', bins: 'bins', flights: 'plane', christmas: 'tree' };
+const ORDER = ['home', 'calendar', 'weather', 'bins', 'flights', 'universe', 'christmas'];
+const DOCK_ICON = { home: 'home', calendar: 'calendar', weather: 'weather', bins: 'bins', flights: 'plane', universe: 'planet', christmas: 'tree' };
 const app = document.getElementById('app');
 let toastTimer = 0;
 function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2000); }

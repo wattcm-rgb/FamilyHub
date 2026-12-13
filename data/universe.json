@@ -1,0 +1,456 @@
+{
+ "start": "2026-12-14",
+ "human": 0.23,
+ "days": [
+  {
+   "day": 1,
+   "bigger": {
+    "name": "Mount Everest",
+    "size": "8.8 km tall",
+    "log": 3.95,
+    "fact": "The tallest point on Earth is 8.8 km high, yet jumbo jets cruise higher, at around 11 km. To the planet, Everest is just a tiny wrinkle."
+   },
+   "smaller": {
+    "name": "A human hair",
+    "size": "0.07 mm wide",
+    "log": -4.15,
+    "fact": "About 14 hairs side by side would fit across one millimetre. A hair is already far smaller than anything most of us can measure by eye."
+   }
+  },
+  {
+   "day": 2,
+   "bigger": {
+    "name": "The Earth",
+    "size": "12,742 km across",
+    "log": 7.1,
+    "fact": "Drive right round the equator without stopping at 100 km/h and it would take about 17 days. And that is just our home."
+   },
+   "smaller": {
+    "name": "A human cell",
+    "size": "about 0.02 mm wide",
+    "log": -4.7,
+    "fact": "Your body has about 30 trillion human cells. Each one is a tiny, busy city with its own power station, post office and recycling centre."
+   }
+  },
+  {
+   "day": 3,
+   "bigger": {
+    "name": "The Moon",
+    "size": "384,400 km away",
+    "log": 8.58,
+    "fact": "About 30 Earths could fit in a row between us and the Moon. Light makes the trip in 1.3 seconds. The Apollo astronauts needed about three days."
+   },
+   "smaller": {
+    "name": "A red blood cell",
+    "size": "0.0075 mm wide",
+    "log": -5.12,
+    "fact": "Your bone marrow makes about 2 million new red blood cells every single second. Each one lives for about four months."
+   }
+  },
+  {
+   "day": 4,
+   "bigger": {
+    "name": "The Sun",
+    "size": "1.39 million km across",
+    "log": 9.14,
+    "fact": "About 109 Earths would fit across the Sun, and over a million Earths would fit inside it. It is a pretty ordinary star."
+   },
+   "smaller": {
+    "name": "A bacterium",
+    "size": "0.002 mm long",
+    "log": -5.7,
+    "fact": "There are about as many bacteria living in and on you as there are human cells. Most of them live in your gut and are helpful."
+   }
+  },
+  {
+   "day": 5,
+   "bigger": {
+    "name": "Sunlight to Neptune",
+    "size": "4.5 billion km away",
+    "log": 12.65,
+    "fact": "Sunlight takes 8 minutes to reach Earth, but about 4 hours to reach Neptune, the farthest planet from the Sun."
+   },
+   "smaller": {
+    "name": "A mitochondrion",
+    "size": "about 0.001 mm long",
+    "log": -6.0,
+    "fact": "The powerhouse of the cell. It turns food and oxygen into energy, and it has its own DNA, passed down from your mother."
+   }
+  },
+  {
+   "day": 6,
+   "bigger": {
+    "name": "Voyager 1",
+    "size": "about 1 light-day away",
+    "log": 13.4,
+    "fact": "Launched in 1977, it is now so far away that a radio message at the speed of light takes about a whole day to get there."
+   },
+   "smaller": {
+    "name": "A virus",
+    "size": "about 100 nanometres",
+    "log": -7.0,
+    "fact": "Much smaller than a bacterium, and not quite alive. It can do nothing until it gets inside a cell and takes over."
+   }
+  },
+  {
+   "day": 7,
+   "bigger": {
+    "name": "Proxima Centauri",
+    "size": "4.2 light-years away",
+    "log": 16.6,
+    "fact": "A light-year is how far light travels in a year: about 9.5 trillion km. The nearest star is 4.2 of them away, so we see it as it was 4.2 years ago."
+   },
+   "smaller": {
+    "name": "A protein",
+    "size": "haemoglobin, 6 nanometres",
+    "log": -8.2,
+    "fact": "Proteins are tiny folded machines. Each red blood cell carries about 270 million haemoglobin molecules, all grabbing oxygen to deliver round your body."
+   }
+  },
+  {
+   "day": 8,
+   "bigger": {
+    "name": "Betelgeuse",
+    "size": "about 550 light-years away",
+    "log": 18.7,
+    "fact": "This red supergiant is so big that, put where the Sun is, it would swallow Mercury, Venus, Earth and Mars and reach into the asteroid belt."
+   },
+   "smaller": {
+    "name": "DNA",
+    "size": "2 nanometres wide",
+    "log": -8.7,
+    "fact": "The DNA in one cell would stretch to about 2 metres. Lined up end to end, all of yours would reach the Sun and back around 200 times."
+   }
+  },
+  {
+   "day": 9,
+   "bigger": {
+    "name": "The Milky Way",
+    "size": "100,000 light-years across",
+    "log": 20.98,
+    "fact": "Our galaxy holds 100 to 400 billion stars. The Sun takes about 230 million years to go round its centre just once."
+   },
+   "smaller": {
+    "name": "A water molecule",
+    "size": "0.28 nanometres",
+    "log": -9.55,
+    "fact": "One glass of water holds roughly 8 trillion trillion of them. Two hydrogen atoms and one oxygen atom: that is all water is."
+   }
+  },
+  {
+   "day": 10,
+   "bigger": {
+    "name": "Andromeda Galaxy",
+    "size": "2.5 million light-years away",
+    "log": 22.4,
+    "fact": "You can see it with your own eyes on a dark night. The light reaching you left before humans existed. It is heading our way, and we will merge in about 4 to 5 billion years."
+   },
+   "smaller": {
+    "name": "An atom",
+    "size": "0.1 nanometres",
+    "log": -10.0,
+    "fact": "Atoms are almost entirely empty space. If an atom were a football stadium, its nucleus would be a pea in the middle."
+   }
+  },
+  {
+   "day": 11,
+   "bigger": {
+    "name": "The Virgo Cluster",
+    "size": "about 54 million light-years away",
+    "log": 23.7,
+    "fact": "A crowd of over a thousand galaxies, and the centre of the huge supercluster that our own galaxy belongs to."
+   },
+   "smaller": {
+    "name": "The electron cloud",
+    "size": "a cloud, not an orbit",
+    "log": -10.0,
+    "fact": "Electrons do not circle the nucleus like planets. They are fuzzy clouds showing where an electron is most likely to be found."
+   }
+  },
+  {
+   "day": 12,
+   "bigger": {
+    "name": "The cosmic web",
+    "size": "hundreds of millions of light-years",
+    "log": 24.7,
+    "fact": "Galaxies are not spread out evenly. They sit along giant threads around enormous empty voids, a bit like the film on soap bubbles."
+   },
+   "smaller": {
+    "name": "The nucleus",
+    "size": "about 0.00001 nanometres",
+    "log": -14.2,
+    "fact": "A tiny core holding over 99.9% of the atom's mass, packed together by the strongest force in nature."
+   }
+  },
+  {
+   "day": 13,
+   "bigger": {
+    "name": "The observable universe",
+    "size": "93 billion light-years across",
+    "log": 26.9,
+    "fact": "Everything we could ever see from Earth. It holds at least a couple of hundred billion galaxies, each with billions of stars."
+   },
+   "smaller": {
+    "name": "A proton",
+    "size": "about 1 femtometre",
+    "log": -14.8,
+    "fact": "A femtometre is a millionth of a billionth of a metre. Every proton is made of three smaller particles called quarks."
+   }
+  },
+  {
+   "day": 14,
+   "bigger": {
+    "name": "The Webb telescope",
+    "size": "1.5 million km from Earth",
+    "log": 26.1,
+    "fact": "It sees in infrared and spots galaxies as they were only a few hundred million years after the Big Bang. Looking far away is looking back in time."
+   },
+   "smaller": {
+    "name": "Quarks",
+    "size": "too small to measure",
+    "log": -18.0,
+    "fact": "Most of a proton's mass is not the quarks at all. It is the energy of the force holding them together, because E=mc squared."
+   }
+  },
+  {
+   "day": 15,
+   "bigger": {
+    "name": "The cosmic calendar",
+    "size": "13.8 billion years",
+    "log": 26.9,
+    "fact": "Squash the universe's age into one year. Earth appears in early September, dinosaurs around Christmas, and humans in the last dozen minutes of New Year's Eve."
+   },
+   "smaller": {
+    "name": "The electron",
+    "size": "a single point",
+    "log": -18.0,
+    "fact": "As far as we can tell, an electron has no size at all. It is a point, and yet it decides how all of chemistry works."
+   }
+  },
+  {
+   "day": 16,
+   "bigger": {
+    "name": "Gravity",
+    "size": "bends space and time",
+    "log": 7.1,
+    "fact": "Einstein said mass bends space-time, like a bowling ball on a trampoline. Planets are not pulled, they roll along the curves."
+   },
+   "smaller": {
+    "name": "The neutrino",
+    "size": "almost no mass",
+    "log": -18.0,
+    "fact": "About 65 billion neutrinos from the Sun pass through every square centimetre of you each second, and nearly all of them go straight through."
+   }
+  },
+  {
+   "day": 17,
+   "bigger": {
+    "name": "Time and speed",
+    "size": "GPS satellites, 20,200 km up",
+    "log": 7.4,
+    "fact": "Time runs slightly faster where gravity is weaker. GPS clocks gain about 38 millionths of a second a day, and without correction GPS would drift by about 10 km daily."
+   },
+   "smaller": {
+    "name": "The Planck length",
+    "size": "1.6 x 10^-35 metres",
+    "log": -34.8,
+    "fact": "The smallest length that physics can make sense of. Below it, our best theories break down, and nobody knows what is there."
+   }
+  },
+  {
+   "day": 18,
+   "bigger": {
+    "name": "A black hole",
+    "size": "Sagittarius A*, 26,000 light-years away",
+    "log": 20.4,
+    "fact": "At the heart of our galaxy sits a black hole with the mass of 4 million Suns. Inside its edge, not even light can escape."
+   },
+   "smaller": {
+    "name": "The atoms in you",
+    "size": "about 7 octillion",
+    "log": -10.0,
+    "fact": "That is 7 followed by 27 zeros. Nearly all of you is just four kinds: hydrogen, oxygen, carbon and nitrogen."
+   }
+  },
+  {
+   "day": 19,
+   "bigger": {
+    "name": "A neutron star",
+    "size": "about 20 km across",
+    "log": 4.3,
+    "fact": "When a huge star dies, its core can crush into a ball the size of a city. One teaspoon of it would weigh billions of tonnes."
+   },
+   "smaller": {
+    "name": "Stardust",
+    "size": "made in stars",
+    "log": -10.0,
+    "fact": "The hydrogen in you dates from the Big Bang. Carbon, oxygen and iron were made inside stars and flung out when they died."
+   }
+  },
+  {
+   "day": 20,
+   "bigger": {
+    "name": "Dark matter and dark energy",
+    "size": "most of the universe",
+    "log": 21.3,
+    "fact": "Everything we can see makes up only about 5% of the universe. About 27% is dark matter and 68% dark energy, and nobody knows what they really are."
+   },
+   "smaller": {
+    "name": "Banana antimatter",
+    "size": "1 positron every 75 minutes",
+    "log": -18.0,
+    "fact": "Bananas contain a little radioactive potassium. About every 75 minutes one atom in a banana gives off a positron, a bit of antimatter."
+   }
+  },
+  {
+   "day": 21,
+   "bigger": {
+    "name": "The expanding universe",
+    "size": "space itself is stretching",
+    "log": 26.9,
+    "fact": "Far-off galaxies are moving away from us, and the farther away, the faster. Since 1998 we know the stretching is speeding up."
+   },
+   "smaller": {
+    "name": "The cell membrane",
+    "size": "7.5 nanometres thick",
+    "log": -8.1,
+    "fact": "A skin made of two layers of fat, with gates and guards built in. It decides what goes in and out of every cell."
+   }
+  },
+  {
+   "day": 22,
+   "bigger": {
+    "name": "The oldest light",
+    "size": "380,000 years after the Big Bang",
+    "log": 26.6,
+    "fact": "Light from the early universe still fills the sky as faint microwaves, at about 2.7 degrees above absolute zero. A little of the fuzz on old analogue TVs was this."
+   },
+   "smaller": {
+    "name": "A neuron",
+    "size": "one of 86 billion",
+    "log": -4.7,
+    "fact": "Your brain has about 86 billion nerve cells. Their signals can travel at up to 120 metres a second, about 430 km/h."
+   }
+  },
+  {
+   "day": 23,
+   "bigger": {
+    "name": "Planets around other stars",
+    "size": "TRAPPIST-1, 40 light-years away",
+    "log": 17.6,
+    "fact": "We have confirmed over 6,000 planets around other stars. TRAPPIST-1 has seven Earth-sized worlds, and some might be able to hold liquid water."
+   },
+   "smaller": {
+    "name": "A synapse",
+    "size": "a gap of 20 nanometres",
+    "log": -7.7,
+    "fact": "Where one neuron talks to the next. A chemical messenger crosses the gap in under a millisecond, and that is how thoughts happen."
+   }
+  },
+  {
+   "day": 24,
+   "bigger": {
+    "name": "The cosmic speed limit",
+    "size": "Parker Solar Probe, 690,000 km/h",
+    "log": 16.6,
+    "fact": "The fastest thing humans ever made. Even at that speed, it would take about 6,500 years to reach Proxima Centauri."
+   },
+   "smaller": {
+    "name": "A ribosome",
+    "size": "25 nanometres",
+    "log": -7.6,
+    "fact": "A tiny machine that reads instructions and builds proteins, adding a few building blocks every second. One cell can have millions of them."
+   }
+  },
+  {
+   "day": 25,
+   "bigger": {
+    "name": "Kardashev scale",
+    "size": "ranking civilisations",
+    "log": 11.2,
+    "fact": "In 1964 Nikolai Kardashev ranked civilisations by energy: Type I uses a whole planet's, Type II a whole star's, Type III a whole galaxy's. Humans are around 0.7."
+   },
+   "smaller": {
+    "name": "ATP",
+    "size": "the energy coin",
+    "log": -9.0,
+    "fact": "Your cells make and use about your own body weight in ATP every day, recycling the same molecules again and again."
+   }
+  },
+  {
+   "day": 26,
+   "bigger": {
+    "name": "Where is everybody?",
+    "size": "the Fermi paradox",
+    "log": 20.98,
+    "fact": "With hundreds of billions of stars, some far older than the Sun, there should be other civilisations. So why haven't we heard from any? Nobody knows."
+   },
+   "smaller": {
+    "name": "Your genome",
+    "size": "3 billion letters",
+    "log": -5.2,
+    "fact": "Your instruction book has about 20,000 genes, and any two people on Earth have DNA that is about 99.9% identical."
+   }
+  },
+  {
+   "day": 27,
+   "bigger": {
+    "name": "Seeing the past",
+    "size": "everything is old news",
+    "log": 11.2,
+    "fact": "Light takes time to travel. You see the Moon as it was 1.3 seconds ago, the Sun 8 minutes ago and Andromeda 2.5 million years ago."
+   },
+   "smaller": {
+    "name": "Quantum tunnelling",
+    "size": "particles that cheat",
+    "log": -10.0,
+    "fact": "The Sun's core is too cool for protons to collide head-on. They sneak through the barrier by quantum tunnelling, and that is why the Sun shines."
+   }
+  },
+  {
+   "day": 28,
+   "bigger": {
+    "name": "The edge of the universe",
+    "size": "no edge found",
+    "log": 26.9,
+    "fact": "Measurements say the universe is very close to flat, with no edge that we can find. The observable universe is just as far as light has had time to travel."
+   },
+   "smaller": {
+    "name": "Wave or particle?",
+    "size": "the double slit",
+    "log": -10.0,
+    "fact": "Fire electrons one at a time at two slits and they land as dots, yet the dots build up a wave pattern. Tiny things act like both."
+   }
+  },
+  {
+   "day": 29,
+   "bigger": {
+    "name": "The far future",
+    "size": "trillions of years away",
+    "log": 26.9,
+    "fact": "The Sun will swell into a red giant in about 5 billion years. In the very distant future the last stars fade and the universe goes cold and dark."
+   },
+   "smaller": {
+    "name": "Nothing ever touches",
+    "size": "atoms push, never meet",
+    "log": -10.0,
+    "fact": "When you sit on a chair, the electrons in your atoms push away the electrons in the chair. In a way you hover above it."
+   }
+  },
+  {
+   "day": 30,
+   "bigger": {
+    "name": "The Great Attractor",
+    "size": "hundreds of millions of light-years away",
+    "log": 24.4,
+    "fact": "Our whole galaxy is drifting towards it at about 2 million km/h. Much of it is hidden behind the dusty disc of the Milky Way."
+   },
+   "smaller": {
+    "name": "The middle of everything",
+    "size": "about 0.1 mm",
+    "log": -3.9,
+    "fact": "Halfway between the biggest and smallest scales is about a hair's width. At 1.7 metres, we are surprisingly close to the middle of it all."
+   }
+  }
+ ]
+}
