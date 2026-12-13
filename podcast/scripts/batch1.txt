@@ -28,33 +28,58 @@ J: Bye for now.
 
 === DAY 2 | The Earth and a human cell
 J: Morning, and welcome back to Universe University. I'm James.
-F: And I'm Fiona. Right, yesterday we met orders of magnitude, each step being ten times bigger or smaller, and we compared Everest to a hair.
-J: And today we're going to be a bit more ambitious. We're going up to the whole Earth.
-F: The whole Earth. About twelve thousand, seven hundred kilometres across. And around the equator, about forty thousand.
-J: Now, those are numbers that don't mean a lot, so let's try something. Imagine getting in a car and driving round the equator. A hundred kilometres an hour, no stops, no sleep, no loo break.
-F: How long?
-J: About seventeen days.
-F: Seventeen days of driving. And that's just the circumference.
-J: And remember Everest from yesterday? Put it on the Earth, and it's about a thousandth of the Earth's width. If the Earth were a football, Everest would be a grain of sand stuck to it.
-F: Which makes it quite weird that the Earth is almost perfectly round. It's actually a little squashed, fatter round the middle because it spins, but only by about one part in three hundred. You'd never spot it.
-J: And what's inside? There's a thin crust, which is where we live. Under that, a thick layer of hot rock called the mantle. And at the very centre, a core of iron and nickel.
-F: Most of what we know about the core comes from earthquakes. The waves travel right through the planet and come out the other side, a bit like tapping a bell and listening to how it rings.
-J: So the Earth is, in the end, a big ball of rock and metal, held together by its own gravity. And we'll come back to gravity in a couple of weeks, because it's the star of the show.
-F: Now, smaller. A human cell. A typical one is about twenty micrometres across.
-J: Remember, a hair was seventy. So a cell is about a third of a hair's width.
-F: And you have about thirty trillion of them.
-J: Thirty million million. A number that sounds fake.
-F: Here's a way to feel it. There are about eight billion people on Earth. If every person was a cell, you'd need nearly four thousand Earths to make one body.
-J: Hang on, say that again.
-F: Nearly four thousand planets full of people, to equal the number of cells in you.
-J: So you are, on the inside, a bigger crowd than humanity has ever been.
-F: And each cell isn't a bag of jelly. It's more like a tiny city. There's a control centre, the nucleus, with your DNA. There are power stations, which we'll meet in a few days. There are recycling plants, a postal system, and a wall around the whole thing.
-J: All of that, in something a third of a hair wide.
-F: And here's a link between the two. The Earth is held together by gravity. The cell is held together by a skin called a membrane. Two very different things, doing the same basic job.
-J: And in terms of the ladder, the Earth is about seven orders of magnitude above you. A cell is about five below.
-F: So go and look at a map of the world today, and know that something a third of a hair wide is just as full of detail.
-J: Tomorrow, we go to the Moon, and the smaller side takes us to the cells that whizz round your veins.
-F: See you then.
+F: And I'm Fiona. Right, yesterday we met orders of magnitude, which is just a fancy way of saying each step is ten times bigger or ten times smaller than the last. And we put Mount Everest next to a human hair.
+J: Which, I'll admit, I thought about all day. A hair next to a mountain. It does something to your head.
+F: Good. Because today we're going up another big jump, to the whole Earth, and down to the building block of you, a single human cell.
+J: Let's start with the Earth. It's about twelve thousand, seven hundred kilometres across. And if you go round the middle, around the equator, it's about forty thousand kilometres.
+F: Now, forty thousand kilometres is one of those numbers that just slides past your brain. So let's make it real. Imagine you get in a car and drive round the equator. Let's say a hundred kilometres an hour, which is a nice motorway pace. No stops, no sleep, no loo breaks, no arguments about the radio.
+J: How long does it take?
+F: About seventeen days. Seventeen days, nonstop, to go once round.
+J: Seventeen days, with the kids in the back. I'd not make it to Glasgow.
+F: And that's the thing about scale. A journey that feels huge to us is a single lap of the planet. Now, remember Everest from yesterday, about nine kilometres from the ocean floor to the summit if you're being generous?
+J: Eight point eight kilometres above sea level, yes.
+F: Put that against the Earth's width and it's roughly one part in fourteen hundred. If the Earth were a football, Everest would be less than a grain of sand stuck to it. The biggest mountain on the planet is basically a wrinkle.
+J: That's a lovely thing to hold onto. So the Earth is almost perfectly smooth, if you shrank it down.
+F: Almost. In fact, it's very slightly squashed. Because it spins, it bulges a bit round the middle, about one part in three hundred. You'd never see it with your eyes, but if you measured with a tape measure, the Earth is a little fatter across the equator than pole to pole, by about forty-three kilometres.
+J: So what's actually inside it? Because we live on the very top, don't we.
+F: We do. We live on the crust, which is a thin skin. On land it's maybe thirty or forty kilometres thick. Compare that to the whole planet and it's like the skin on an apple.
+J: And underneath?
+F: A very thick layer of hot rock called the mantle. It's solid, but over millions of years it slowly flows, a bit like very, very thick treacle. That slow flow is what moves the continents around.
+J: And in the middle?
+F: A core, mostly iron and nickel. The outer part is liquid metal, and the very centre is solid, squeezed so hard by the weight above it that it can't melt, even though it's about as hot as the surface of the Sun.
+J: Hang on. Hot as the surface of the Sun, and under our feet?
+F: Roughly, yes. About five thousand degrees or more. And here's the cool bit. Nobody has ever been there. The deepest hole ever drilled is about twelve kilometres, which sounds a lot, but that's barely a scratch on the crust, let alone the way to the core.
+J: So how do we know any of this?
+F: Earthquakes. When the ground shakes, waves travel right through the planet and come out the other side. Some waves can go through solid, but some can't go through liquid. So by listening to how they arrive around the world, scientists worked out there's a liquid layer in the middle. It's a bit like tapping a bell, or a wine glass, and working out what it's made of just from the ring.
+J: That's incredible. We've mapped the centre of the planet with sound.
+F: And what holds this whole ball of rock and metal together? Gravity. Which we're going to spend a lot of time on in a couple of weeks, because it's the star of the show. For now, just know that the Earth is the shape of a ball, because gravity pulls everything toward the middle equally.
+J: Right. That's the big. Let's go small. A human cell.
+F: Here's your number. A typical cell is about twenty micrometres across. A micrometre is a thousandth of a millimetre.
+J: And yesterday, a hair was about seventy micrometres. So a typical cell is roughly a third of the width of a hair.
+F: Exactly. So if you pull one hair out and look at it end on, you could line up about three or four cells across it.
+J: That's tiny. And how many of them are there in me?
+F: About thirty trillion. That's thirty million million. A three with thirteen zeros after it.
+J: Which, again, is a number that sounds made up.
+F: So let's make it real again. There are about eight billion people on Earth. Imagine each person is one cell. To make one human body's worth of cells, you'd need nearly four thousand planets full of people.
+J: Say that again.
+F: Nearly four thousand Earths, each one fully packed with every person alive, to equal the number of cells in just one of you.
+J: So I'm a bigger crowd, on the inside, than humanity has ever been in total.
+F: Pretty much, yes. And the amazing thing is, every one of those is doing a job. Each cell isn't a bag of jelly. It's closer to a tiny, busy city.
+J: Go on, what's in the city?
+F: There's a control centre, called the nucleus, where your DNA is kept. That's the instruction manual for building you. There are power stations, called mitochondria, which we'll meet properly in a few days. There are recycling plants, a postal system that moves proteins around, and a wall around the whole thing, called the membrane.
+J: All that, in something a third of a hair wide.
+F: And the membrane's a clever bit of kit. It's made of a double layer of fatty molecules, and it decides what gets in and what gets out. So the cell can keep its insides different from the outside world.
+J: I like this link. The Earth is held together by gravity. The cell is held together by this skin, the membrane. Two completely different things, but the same basic job, keeping a thing together as one thing.
+F: Lovely. And there's another link. The Earth has layers, crust, mantle, core. A cell has layers too, a wall, a jelly-like middle, and a core of its own. Nature loves nested structure, in the very big and the very small.
+J: Now let's put them on our ladder. If you're about one and a half metres or so, then the Earth is about seven orders of magnitude above you. That's ten million times bigger.
+F: And a cell is about five orders of magnitude below. A hundred thousand times smaller.
+J: So you're not far off the middle of those two. A bit closer to the cell, actually.
+F: Which is a fun thought. In a sense, you're nearer in size to a cell than to the Earth.
+J: And here's a question to take with you today. When you walk down the street, you're a city of thirty trillion citizens, walking across the skin of a ball of rock, floating in space.
+F: And you're spinning at about a thousand miles an hour at the equator, though we'll skip that for now, because we're coming back to motion later in the course.
+J: Tomorrow, we go up to the Moon, and down to the cells that whizz round your veins, the red blood cells. And we'll use the Moon to answer a surprising question. Why can we see it in the daytime?
+F: Good one. See you then.
+J: Bye for now.
 
 === DAY 3 | The Moon and a red blood cell
 F: Good morning! Day three of Universe University. I'm Fiona.

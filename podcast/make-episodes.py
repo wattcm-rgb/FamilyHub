@@ -11,5 +11,5 @@ for f in sorted(glob.glob('scripts/batch*.txt')):
         l=days[d-1]
         eps.append(dict(day=d,title=t,summary=f"Bigger than you: {l['bigger']['name']} ({l['bigger']['size']}). Smaller than you: {l['smaller']['name']} ({l['smaller']['size']}).",bytes=os.path.getsize(p),seconds=round(sec)))
 eps.sort(key=lambda e:e['day'])
-json.dump(dict(start=u['start'],episodes=eps),open('episodes.json','w'),indent=1)
+json.dump(dict(start='2026-12-13',episodes=eps),open('episodes.json','w'),indent=1)
 print(len(eps),[e['seconds'] for e in eps])

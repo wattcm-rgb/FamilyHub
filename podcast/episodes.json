@@ -1,5 +1,5 @@
 {
- "start": "2026-12-14",
+ "start": "2026-12-13",
  "episodes": [
   {
    "day": 1,
@@ -12,8 +12,8 @@
    "day": 2,
    "title": "The Earth and a human cell",
    "summary": "Bigger than you: The Earth (12,742 km across). Smaller than you: A human cell (about 0.02 mm wide).",
-   "bytes": 1087293,
-   "seconds": 181
+   "bytes": 2469261,
+   "seconds": 412
   },
   {
    "day": 3,

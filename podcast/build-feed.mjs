@@ -13,7 +13,7 @@ const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00:00Z') + n * 864000
 const hms = (sec) => { const m = Math.floor(sec / 60), s = Math.round(sec % 60); return `${m}:${String(s).padStart(2, '0')}`; };
 
 export function released(episodes, start, todayISO) {
-  return episodes.map((e) => ({ ...e, date: addDays(start, e.day === 1 ? -1 : e.day - 1) })).filter((e) => e.date <= todayISO);
+  return episodes.map((e) => ({ ...e, date: addDays(start, e.day - 1) })).filter((e) => e.date <= todayISO);
 }
 const list = released(cfg.episodes, cfg.start, today).sort((a, b) => b.day - a.day);
 
