@@ -1,0 +1,139 @@
+=== DAY 7 | Proxima Centauri and a protein
+J: Morning, and welcome to day seven of Universe University. I'm James.
+F: And I'm Fiona. We're a week in. So far we've climbed from Everest to the Sun, then out to Voyager, a light-day from home. And we've gone down from a hair to cells, mitochondria and viruses.
+J: Today is a big jump, because we leave the solar system. And a quick warning: the numbers are about to get properly silly.
+F: Let's start with the unit that makes them manageable. The light-year. It is not a measure of time. It's a distance. It's how far light travels in one year.
+J: And remember, light covers about three hundred thousand kilometres every second. Do the sums for a whole year and you get nearly nine and a half trillion kilometres. That's one light-year.
+F: Nine and a half trillion. Voyager, our farthest craft, has been flying for nearly fifty years and has only covered about one three-hundred-and-sixtieth of it. That's the light-day we mentioned, against three hundred and sixty-five of them in a light-year.
+J: Now, the nearest star to the Sun is called Proxima Centauri. It's a small, dim red star, and it's about four point two light-years away.
+F: That means the light you'd see from it tonight, if you could see it, which you can't without a telescope, left it just over four years ago. You're seeing it as it was four years back.
+J: Even the speed we've managed doesn't help much. The fastest spacecraft ever built would still take thousands of years to get there. We'll come back to that, because it's one of the great frustrations of space.
+F: And what's remarkable is that this is our nearest neighbour. Between us and Proxima there's almost nothing. Just cold, empty space. The Sun is the only bright thing within trillions of kilometres.
+J: Which is a good moment to say, space is mostly space. Stars are tiny dots separated by distances so large that, if you shrank the Sun to the size of a grapefruit, Proxima would be another grapefruit about three thousand kilometres away. Roughly London to Cairo.
+F: Now, down to the small side. A protein. Specifically a famous one, haemoglobin, which carries oxygen in your red blood cells, from day three.
+J: A haemoglobin molecule is about six nanometres across. And remember, a virus was about a hundred. So you could line up about sixteen of these proteins across a single virus.
+F: Proteins are the machines of your body. They're long chains of simple building blocks, called amino acids, which fold up into very specific three-dimensional shapes. The shape is the whole point. Change the shape and it stops working.
+J: Haemoglobin has a little pocket that grabs an oxygen molecule in the lungs and lets it go in the tissues. Each molecule can hold four. And each red blood cell is packed with about two hundred and seventy million of them.
+F: Do the arithmetic. Each cell carries over a billion oxygen molecules, and there are about twenty-five trillion red blood cells in you. That's why you can run for a bus.
+J: And that's your link for today. Proxima is far out, in the vastness. Haemoglobin is far in, in the machinery. And both are about how things get from one place to another. Light taking four years to cross a gap, and an oxygen molecule taking a fraction of a second.
+F: The ladder, by the way. Proxima is about sixteen orders of magnitude up from you. Haemoglobin is about eight down. We're a long way from the middle now.
+J: Tomorrow, we look at a giant star, big enough to swallow four planets, and the molecule that holds all your instructions.
+F: See you then.
+
+=== DAY 8 | Betelgeuse and DNA
+F: Hello and welcome to day eight of Universe University. I'm Fiona.
+J: And I'm James. Yesterday we introduced the light-year, nine and a half trillion kilometres, and met Proxima Centauri, our nearest star, at four point two of them. And we met the protein, the little machine that carries your oxygen.
+F: Today's big thing is a star called Betelgeuse. If you've looked at the constellation Orion, it's the bright reddish star at his shoulder, top left. You can see it with your own eyes.
+J: Betelgeuse is about five hundred and fifty light-years away. That means the light reaching you left it in the fourteen hundreds. When Betelgeuse's light left, Columbus hadn't yet sailed.
+F: And it's a red supergiant. That's a star in the late part of its life, which has swollen up to an enormous size.
+J: How enormous? If you put Betelgeuse where our Sun is, its surface would reach somewhere out in the asteroid belt. It would swallow Mercury, Venus, Earth and Mars.
+F: A few days ago we said the Sun was about a hundred and nine Earths across. Betelgeuse is several hundred times wider than the Sun.
+J: Here's a thing about big stars. They live fast and die young. Our Sun will shine for about ten billion years. A giant like Betelgeuse will last perhaps ten million, because it burns through its fuel so quickly.
+F: And that means Betelgeuse is on its way out. At some point, perhaps in the next hundred thousand years, which is a blink for a star, it will explode as a supernova. For a few weeks it would shine as bright as the full Moon in our sky.
+J: And no danger to us. It's far too far away.
+F: Now, the small side. DNA. This is the molecule that holds the instructions for building you.
+J: It's famously shaped like a twisted ladder, a double helix, and it is about two nanometres wide. That's three times thinner than the protein from yesterday.
+F: What stops DNA being just a curiosity is its length. If you took the DNA out of one of your cells and stretched it out, it would be about two metres long.
+J: Two metres, packed into a nucleus about a hundredth of a millimetre across. That's like packing about thirteen kilometres of very fine thread into a tennis ball, neatly, so that it can still be read.
+F: And you have about thirty trillion cells. Multiply it out, and the DNA in your whole body would stretch to something like sixty billion kilometres. That's about two hundred round trips to the Sun.
+J: The instruction code itself is simple. Four chemical letters, usually written A, C, G and T. Your whole genome is about three billion of those letters. Three billion letters, in a book that every cell carries a copy of.
+F: And here's something that always gets me. Any two people on Earth share about ninety-nine point nine percent of their DNA. All the differences between us come down to that last tenth of one percent.
+J: There's a real link today, because both are about the story of a life cycle. Betelgeuse burns, swells, and dies. DNA copies itself, builds a body, and passes on.
+F: And the star's death matters to us. When stars like Betelgeuse explode, they scatter the heavier elements they made inside. Carbon, oxygen, iron. We'll be coming back to that, because those atoms end up in you.
+J: So today's ladder. Betelgeuse is about nineteen orders of magnitude up. DNA's width about nine down.
+F: Tomorrow, we go to our entire galaxy, and the smallest molecule you can't live without.
+J: See you then.
+
+=== DAY 9 | The Milky Way and a water molecule
+J: Good morning, and welcome to day nine. I'm James.
+F: And I'm Fiona. Yesterday we had Betelgeuse, a star big enough to fill the inner solar system, and DNA, the two-metre thread folded inside each cell.
+J: Today we step back to see our whole galaxy. The Milky Way.
+F: On a clear night, away from towns, you can see it as a pale band across the sky. That's us, looking edge-on into our own galaxy. The band is made of billions of stars too faint to pick out one by one.
+J: It's about a hundred thousand light-years across. Remember, a light-year is nine and a half trillion kilometres, so you can see why we stopped using kilometres.
+F: It holds somewhere between a hundred billion and four hundred billion stars. And it's shaped like a flattened disc with spiral arms, a bit like a Catherine wheel, with a bulging middle.
+J: Our Sun sits about halfway out from the centre, in one of the spiral arms. Not special, not central, a suburban address.
+F: And the whole thing rotates. The Sun goes around the centre at about two hundred and thirty kilometres a second, which is fast, and yet one lap takes around two hundred and thirty million years.
+J: That means the last time the Sun was at this point in its orbit, the dinosaurs were only just beginning. It's one galactic year, and we've done about twenty of them since the Sun formed.
+F: There's something else. The stars in the outer parts are moving much faster than they should, if the only thing holding the galaxy together was the visible matter. That's a clue to something called dark matter, which we'll get to in a few weeks.
+J: Now, the small side. A water molecule. About zero point three of a nanometre across, roughly a seventh of the width of DNA.
+F: It's very simple. Two atoms of hydrogen and one of oxygen. H two O. And we keep talking about atoms, so this is a nice one to start with. An atom is the basic building block of ordinary matter, and a molecule is a group of atoms stuck together.
+J: A single glass of water holds about eight trillion trillion water molecules. That's an eight followed by twenty-four zeros.
+F: And now compare that to the Milky Way. A few hundred billion stars. Your glass of water has about ten trillion times more molecules than the galaxy has stars.
+J: Which I think is one of those facts that stops you. A glass of water on the table holds vastly more things than there are stars in the galaxy.
+F: And water is strange. The molecule is bent, like a boomerang, with the oxygen at the bend. That gives it a slightly positive end and a slightly negative end, so molecules cling to each other.
+J: That's why ice floats, which is rare. Most solids sink in their own liquid. Ice floats because water molecules line up into an open pattern as they freeze. If it didn't, lakes would freeze from the bottom up, and life would find it much harder.
+F: Today's link. The Milky Way and water are both held together by attraction. Stars by gravity, molecules by those tiny electrical tugs between the ends.
+J: And water's everywhere in the galaxy. Telescopes have found it in clouds of gas between stars, in disks around newborn stars, even on distant planets.
+F: So the ingredients for life, at least the water part, are not rare. They are spread across all hundred thousand light-years.
+J: Tomorrow, the neighbour next door. And the atom.
+F: See you then.
+
+=== DAY 10 | The Andromeda Galaxy and an atom
+F: Morning and welcome to day ten of Universe University. I'm Fiona.
+J: And I'm James. Yesterday: the Milky Way, a hundred thousand light-years across, and the water molecule with its two hydrogens and one oxygen.
+F: Today's big one is our nearest large galaxy. Andromeda. About two and a half million light-years away.
+J: It's the farthest thing most people can see with their own eyes. On a dark night, away from lights, look for a faint smudge in the constellation of Andromeda. It looks like a small cloud, but it's a whole galaxy of a trillion stars.
+F: And the light you're seeing left it two and a half million years ago. That's before our species existed. Early humans were only just appearing then.
+J: Andromeda is bigger than the Milky Way, probably about twice as wide. And here's something dramatic. It's moving towards us at about a hundred and ten kilometres per second.
+F: So in around four to five billion years, the two galaxies will collide and merge, into one big oval galaxy sometimes called Milkomeda.
+J: Don't panic. Stars are so far apart that very few will actually hit each other. It'll be more like two swarms of bees passing through each other. The Sun will still be here, though the night sky will look very different.
+F: Now, the small side, which is the one the whole course has been heading for. The atom.
+J: About a tenth of a nanometre across. Zero point one. A water molecule, from yesterday, is three atoms, so about three times that.
+F: The word atom comes from the Greek for uncuttable, because the Greeks thought it was the smallest thing there was. We now know it isn't. But atoms are the building blocks of every ordinary thing you can see or touch.
+J: Here's the shock. An atom is almost entirely empty space. At the middle is a tiny nucleus, about a hundred thousand times smaller than the whole atom. Around it are even tinier electrons.
+F: If an atom were a football stadium, the nucleus would be a pea sitting in the middle of the pitch. And the electrons would be specks somewhere out in the stands.
+J: So if you are mostly made of atoms, and atoms are mostly empty space, then you are mostly empty space.
+F: Which seems absurd, since when you knock on a table, it feels solid.
+J: The reason for that is another thing we'll come to, which is the electrons repelling each other. For now, just hold onto the picture. A pea in a stadium.
+F: And there are different types of atom. Hydrogen is the simplest. Oxygen, carbon, iron, gold, each a different type, called an element. There are about a hundred and eighteen known, and the first ninety or so occur in nature.
+J: Here's the link between today's two. Andromeda and the Milky Way are both mostly empty space, with a few bright things scattered through. An atom is the same. A few specks in a huge volume.
+F: The ladder now. Andromeda is about twenty-two orders of magnitude up. The atom is ten down.
+J: Tomorrow, we meet a swarm of galaxies, and see what electrons really get up to.
+F: See you then.
+
+=== DAY 11 | The Virgo Cluster and the electron cloud
+J: Good morning, welcome to day eleven of Universe University. I'm James.
+F: And I'm Fiona. Quick recap. Yesterday gave us Andromeda, our big neighbour two and a half million light-years away, heading our way. And the atom, a pea in a stadium, almost entirely empty.
+J: Today we zoom out to a whole crowd of galaxies. The Virgo Cluster.
+F: It's about fifty-four million light-years away, and it holds over a thousand galaxies. Some estimates say more than two thousand.
+J: A galaxy is a collection of stars. A cluster is a collection of galaxies, held together by gravity. And that's the next step on the ladder.
+F: Virgo is the heart of a much larger structure called the Local Supercluster, and our own Milky Way, and Andromeda, and a few dozen smaller galaxies, are on its outskirts. Our group is called the Local Group.
+J: So we have an address. Earth, the solar system, the Milky Way, the Local Group, the Local Supercluster. It's a bit like a postal address for the universe.
+F: The galaxies in the cluster are not sitting still. They're all swirling around each other, pulled by the combined gravity. And the gas between them is incredibly hot, millions of degrees, glowing in X-rays.
+J: And that gas weighs more than all the stars put together. A cluster is mostly hot gas and, as we'll see later, dark matter.
+F: In the middle of Virgo sits a giant galaxy called Messier eighty-seven. In two thousand and nineteen, astronomers produced the first ever picture of a black hole, and it was the black hole at the heart of that galaxy.
+J: We'll meet black holes properly in a couple of weeks. For now, just know that Virgo has one with the mass of about six billion Suns.
+F: Now, the small side. The electron cloud. Yesterday, we said the atom is mostly empty, with a nucleus in the middle and electrons somewhere around it.
+J: The honest picture is stranger. Electrons don't orbit the nucleus like planets going round the Sun. That was the picture people had a hundred years ago, and it turned out to be wrong.
+F: Instead, an electron around an atom behaves less like a ball and more like a wave. You can't say exactly where it is. You can only say where it's likely to be, and that's described by a fuzzy shape called a cloud.
+J: Imagine a long-exposure photo of a bee buzzing around a flower. You'd see a blur, denser in some places and thinner in others. That's the idea. The blur shows probability, not a path.
+F: And that's the first taste of what's called quantum physics, the rules that apply to very small things. It's a field where common sense stops working, but where the maths works extraordinarily well.
+J: It's also behind everything about chemistry. The shapes of these clouds decide how atoms stick together, which decides the whole of chemistry, and therefore biology, and therefore you.
+F: Today's link is the idea of a cloud, rather than a solid. A galaxy cluster is a cloud of galaxies and hot gas. An atom has a cloud of electrons. In both, it's about where things are likely to be found, and the pull holding them together.
+J: The ladder now. Virgo is about twenty-four orders of magnitude up. The electron cloud is about ten down.
+F: Tomorrow, the largest structure there is, a web, and the dense core of every atom.
+J: See you then.
+
+=== DAY 12 | The cosmic web and the nucleus
+F: Welcome to day twelve of Universe University. I'm Fiona.
+J: And I'm James. Yesterday we met Virgo, a cluster of over a thousand galaxies, and the electron cloud, where we learned that tiny things are better described by probability than by paths.
+F: Today we climb to the biggest pattern in the universe. The cosmic web.
+J: When astronomers mapped the positions of millions of galaxies in three dimensions, they found they aren't scattered evenly. Instead they're strung along enormous threads and sheets, with huge empty gaps between them.
+F: It looks like a sponge, or the film on soap bubbles. Galaxies sit along the threads, clusters like Virgo sit where threads meet, and in between are the voids.
+J: And the scale is mind-boggling. The empty voids can be hundreds of millions of light-years across. One of them, called the Boötes void, is about three hundred and thirty million light-years wide, and has hardly any galaxies in it.
+F: How did this happen? Shortly after the Big Bang, matter was spread almost perfectly smoothly, but with tiny ripples, slightly denser in some places. Gravity then pulled matter towards the denser parts, over billions of years, and slowly the web formed.
+J: So the web is a kind of fossil of the early universe. We can run computer simulations that start with those tiny ripples, and out comes a web that looks just like the real thing.
+F: And we'll come back to that when we talk about the oldest light in the universe, in a couple of weeks.
+J: Our own galaxy is a little speck on one of the threads. The giant supercluster we belong to is called Laniakea, which means immense heaven in Hawaiian. It spans about five hundred million light-years.
+F: Now, the small side. The nucleus. This is the core of the atom, the pea in the stadium. It's about one hundred-thousandth of a nanometre across, which is a few femtometres. A femtometre is a millionth of a billionth of a metre.
+J: And yet it contains over ninety-nine point nine percent of the mass of the whole atom. All the weight is in the pea, and almost none in the stadium.
+F: It's made of two kinds of particle. Protons, which carry a positive electric charge, and neutrons, which carry no charge. They're packed together tightly.
+J: Now, that should puzzle you. Positive charges repel each other. So why doesn't the nucleus fly apart?
+F: Because there's another force, called the strong nuclear force, which is far stronger than electricity at very short distances. It glues protons and neutrons together, but only when they're really close.
+J: And the number of protons decides what element you are. One proton is hydrogen. Six is carbon. Eight is oxygen. Twenty-six is iron. Seventy-nine is gold.
+F: It's a very tidy idea. Just count the protons and you know the element.
+J: Today's link is structure from the pull of a force. The cosmic web is held together by gravity, pulling matter into threads. The nucleus is held together by the strong force, pulling protons and neutrons into a tight knot.
+F: Two very different forces, at opposite ends of the ladder, doing the same job: building things from scattered pieces.
+J: And the ladder. The cosmic web is about twenty-five orders of magnitude up, the nucleus about fifteen down. If you add those up, we've already covered forty orders of magnitude, and we're not even halfway through the course.
+F: Tomorrow, we look at the whole observable universe, and we peek inside a proton.
+J: See you then.

@@ -2,6 +2,9 @@ name: Deploy Family Hub
 on:
   push:
     branches: [main]
+  schedule:
+    # Daily redeploy so the podcast feed releases one new episode each morning
+    - cron: '30 5 * * *'
   workflow_dispatch:
     inputs:
       ref:
@@ -40,6 +43,9 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html css js data assets _site/
+          # Podcast: audio, cover art, plus a feed and player listing only the episodes released so far
+          mkdir -p _site/podcast && cp -r podcast/audio podcast/cover.png _site/podcast/
+          node podcast/build-feed.mjs _site/podcast
           V=${GITHUB_SHA::8}
           echo "{\"v\":\"$V\"}" > _site/version.json
           # Cache-bust every module/stylesheet URL so the tablet never serves stale files

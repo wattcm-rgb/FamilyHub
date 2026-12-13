@@ -1,0 +1,155 @@
+=== DAY 1 | Mount Everest and a human hair
+F: Hello, and welcome to Universe University. I'm Fiona.
+J: And I'm James. And the idea of this show is very simple. Every morning, a few minutes, we go one step up the ladder of size, and one step down. And the ladder starts with you.
+F: You. About a metre and a half to two metres tall. That's our zero point. And over the next thirty days, we'll climb from there up to the edge of the universe, and down to the smallest length that physics can even talk about.
+J: And the rule is, nothing gets thrown at you cold. Each day builds on the one before. If a big word turns up, we'll have earned it first.
+F: So. Today, up first. Mount Everest.
+J: Everest. Eight point eight kilometres above sea level. Which is huge. Roughly eighty football pitches laid end to end.
+F: Right. But here's the twist. A jumbo jet on its way to Spain cruises at about eleven kilometres. So when you fly on holiday, you are sitting higher than the top of the highest mountain on Earth.
+J: Next time you're on a plane, look out of the window. Everest is down there, below you.
+F: Which is already a bit of a surprise. But here's the thing I love. The Earth is nearly thirteen thousand kilometres across. And against that, Everest is a tiny wrinkle.
+J: If you shrank the Earth down to the size of a school globe, you could run your finger over Everest, and you'd barely feel it. The globe would feel perfectly smooth.
+F: So that's the first big idea. Things that feel enormous to us are often a rounding error to the next size up.
+J: And scientists have a neat way to count how big things are. Each time something is ten times bigger, we call it one order of magnitude. Ten metres is one order above a metre. A hundred is two. A thousand is three.
+F: Everest is about nine thousand metres. So that's about four orders of magnitude above a metre. Keep that phrase in your pocket, because it's how we'll count our way up.
+J: Okay, so, down. A human hair.
+F: A human hair is about seventy micrometres wide. A micrometre is a millionth of a metre. Or if you like, a thousandth of a millimetre.
+J: So you could line up about fourteen hairs side by side across one millimetre. Next time you look at a ruler, the little gap between two lines is wider than a hair.
+F: And this is roughly the limit of what your eye can do. A speck of dust that you can just about see on a dark table is about the width of a hair. Anything much smaller than that, and your eyes just give up.
+J: Which is a really important thing to realise for this show. Almost everything we'll talk about on the small side, cells, viruses, atoms, you can't see. Not because they're hidden. It's because your eyes only work in a narrow window of sizes.
+F: A tiny window onto a huge range.
+J: Yes. And look, it's worth noticing where you sit in all this. From a hair up to you is about four orders of magnitude. From you up to Everest, it's about four again.
+F: So you're in the middle of a little ladder. Four steps down to a hair, four steps up to Everest.
+J: Which is a nice cosy place to start.
+F: And that's the whole pattern for the course. We'll keep climbing both ways, and the surprise is how far each direction goes. Tomorrow, the big step is the whole planet, and the small step takes us inside your own body.
+J: Do one thing today. If you see a plane, remember it's flying higher than Everest. And if you pull out a hair, hold it up to the light, and remember it's about the smallest thing you can see.
+F: That's day one. See you tomorrow.
+J: Bye for now.
+
+=== DAY 2 | The Earth and a human cell
+J: Morning, and welcome back to Universe University. I'm James.
+F: And I'm Fiona. Right, yesterday we met orders of magnitude, each step being ten times bigger or smaller, and we compared Everest to a hair.
+J: And today we're going to be a bit more ambitious. We're going up to the whole Earth.
+F: The whole Earth. About twelve thousand, seven hundred kilometres across. And around the equator, about forty thousand.
+J: Now, those are numbers that don't mean a lot, so let's try something. Imagine getting in a car and driving round the equator. A hundred kilometres an hour, no stops, no sleep, no loo break.
+F: How long?
+J: About seventeen days.
+F: Seventeen days of driving. And that's just the circumference.
+J: And remember Everest from yesterday? Put it on the Earth, and it's about a thousandth of the Earth's width. If the Earth were a football, Everest would be a grain of sand stuck to it.
+F: Which makes it quite weird that the Earth is almost perfectly round. It's actually a little squashed, fatter round the middle because it spins, but only by about one part in three hundred. You'd never spot it.
+J: And what's inside? There's a thin crust, which is where we live. Under that, a thick layer of hot rock called the mantle. And at the very centre, a core of iron and nickel.
+F: Most of what we know about the core comes from earthquakes. The waves travel right through the planet and come out the other side, a bit like tapping a bell and listening to how it rings.
+J: So the Earth is, in the end, a big ball of rock and metal, held together by its own gravity. And we'll come back to gravity in a couple of weeks, because it's the star of the show.
+F: Now, smaller. A human cell. A typical one is about twenty micrometres across.
+J: Remember, a hair was seventy. So a cell is about a third of a hair's width.
+F: And you have about thirty trillion of them.
+J: Thirty million million. A number that sounds fake.
+F: Here's a way to feel it. There are about eight billion people on Earth. If every person was a cell, you'd need nearly four thousand Earths to make one body.
+J: Hang on, say that again.
+F: Nearly four thousand planets full of people, to equal the number of cells in you.
+J: So you are, on the inside, a bigger crowd than humanity has ever been.
+F: And each cell isn't a bag of jelly. It's more like a tiny city. There's a control centre, the nucleus, with your DNA. There are power stations, which we'll meet in a few days. There are recycling plants, a postal system, and a wall around the whole thing.
+J: All of that, in something a third of a hair wide.
+F: And here's a link between the two. The Earth is held together by gravity. The cell is held together by a skin called a membrane. Two very different things, doing the same basic job.
+J: And in terms of the ladder, the Earth is about seven orders of magnitude above you. A cell is about five below.
+F: So go and look at a map of the world today, and know that something a third of a hair wide is just as full of detail.
+J: Tomorrow, we go to the Moon, and the smaller side takes us to the cells that whizz round your veins.
+F: See you then.
+
+=== DAY 3 | The Moon and a red blood cell
+F: Good morning! Day three of Universe University. I'm Fiona.
+J: And I'm James. Quick recap, for anyone who's just joined. We've been climbing a ladder of size. Day one was Everest against a hair. Day two was the whole Earth, and a single cell about a third of a hair wide.
+F: And today, we're leaving home. We're going to the Moon.
+J: The Moon is about three hundred and eighty-four thousand kilometres away. And I want to give you a picture of that. You could line up about thirty Earths, side by side, in the gap between us and the Moon.
+F: Thirty planets.
+J: Thirty Earths. And remember, driving round one Earth, nonstop, took seventeen days. To drive to the Moon at the same speed would take around a hundred and sixty days. Five months.
+F: Imagine the service stations.
+J: There aren't any.
+F: And light, the fastest thing there is, does the journey in just over a second. One point three seconds.
+J: Which is actually how we measured the distance incredibly accurately. In the nineteen sixties and seventies, astronauts left mirrors on the Moon. Scientists on Earth fire lasers at them, time how long the light takes to come back, and from that we know the distance to within a few millimetres.
+F: The Apollo astronauts took about three days to get there. Which is rather quicker than the drive.
+J: And the Moon is slowly drifting away from us, by about three point eight centimetres a year. About the speed your fingernails grow.
+F: So, down. A red blood cell. About seven and a half micrometres across. That's about a tenth of a hair's width.
+J: And it has a very particular shape. Like a doughnut that hasn't had its hole cut right through. A disc, pushed in on both sides.
+F: That shape gives it a large surface to carry oxygen, and lets it squeeze through very narrow blood vessels.
+J: And they don't have a nucleus. They threw it out, to make more space for the protein that carries oxygen. It's called haemoglobin, and we'll meet it properly soon.
+F: And here's the fact that gets me. Your bone marrow makes about two million new red blood cells every second.
+J: Every second. While we're talking.
+F: Two million. And each one lives about four months before being recycled.
+J: Which is a nice contrast with the Moon. The Moon will be there, more or less, for billions of years. A red blood cell for a few months. So, size isn't the only thing that changes as we go up and down the ladder. Time does too. And that's something we'll come back to.
+F: And now an astonishing sum. The distance to the Moon is about fifty trillion times the width of a red blood cell. That's about fourteen orders of magnitude between them.
+J: A huge gulf, and yet you have the smaller thing inside you, right now, and you can look up at the bigger one at night.
+F: And that's the thing that I love about this show. You never have to go anywhere. Both ends of the ladder are right here.
+J: Tomorrow, we go up to the Sun, and down to bacteria.
+F: See you then.
+
+=== DAY 4 | The Sun and a bacterium
+J: Morning, and welcome to day four of Universe University. I'm James.
+F: And I'm Fiona. We've been climbing from Everest to the Earth to the Moon. Today we reach the thing that makes life on Earth possible. The Sun.
+J: And I'll start by deflating it a little, because astronomers call the Sun an ordinary star.
+F: Ordinary! It's one point four million kilometres across. About a hundred and nine Earths side by side. And by volume, you could fit over a million Earths inside it.
+J: It's ordinary because there are hundreds of billions of stars in our galaxy, and plenty are far bigger. But for us, it's everything. The light you see, the heat on your face, the food you eat, which grew using sunlight.
+F: And what is it? Mostly hydrogen, the simplest atom, plus some helium. In the very middle, hydrogen atoms are squeezed so hard that they fuse together into helium. And a tiny bit of mass is turned into energy. That's nuclear fusion.
+J: Don't worry about the details yet. We'll come back to the pieces of an atom. For now, hold on to the picture. The Sun is a gigantic fusion engine, and it's been running for about four and a half billion years.
+F: And it takes about eight minutes for its light to reach us. We'll build on that tomorrow.
+J: Okay, down. A bacterium. A typical one is about two micrometres long. Compare that to the red blood cell from yesterday, seven and a half. So a bacterium is about a quarter the size of a red blood cell.
+F: And bacteria are among the oldest living things on Earth. They were here for billions of years before anything bigger turned up. They're single cells, with no nucleus, and they thrive in places that would kill us. Boiling springs, deep ice, even deep inside rocks.
+J: And you're covered in them. There are about as many bacteria living in and on you as there are human cells in you. Roughly thirty to forty trillion, most of them in your gut.
+F: And mostly they're helping. They digest food, make some vitamins, and crowd out the nasty ones. Only a tiny minority cause disease.
+J: So you're not really one creature. You're a walking neighbourhood.
+F: A lovely thought. Now here's today's link, and I love this one. Bacteria were the first living things to work out how to use the Sun. Some of the earliest ones learned photosynthesis, turning sunlight into food. And in doing so, they released oxygen.
+J: Over hundreds of millions of years, that oxygen filled our atmosphere.
+F: So every breath you take owes something to the Sun, and to a very small, very old cell.
+J: And in terms of the ladder, the Sun is about nine orders of magnitude above you. A bacterium is about six below.
+F: So here's today's tip. When the sun hits your face, remember it's a fusion engine, a million Earths across, eight minutes away.
+J: Tomorrow, we reach the edge of the solar system, and meet a tiny machine that makes your energy.
+F: See you then.
+
+=== DAY 5 | Sunlight to Neptune and the mitochondrion
+F: Morning! Day five of Universe University. I'm Fiona.
+J: And I'm James. Yesterday we had the Sun, a million Earths across, and the bacterium. Today, we're following the sunlight outwards.
+F: We said the light takes about eight minutes to reach the Earth. The Earth is a hundred and fifty million kilometres from the Sun. Light covers that in eight minutes and twenty seconds.
+J: Which means, when you look at the Sun, you're seeing it as it was eight minutes ago.
+F: And Neptune, the farthest planet, is about thirty times further out. Light takes about four hours to get there.
+J: So this is the first time we're measuring distance in time. Light travels about three hundred thousand kilometres every second. And that makes a very handy ruler. The Moon is one point three light-seconds away. The Sun, eight light-minutes. Neptune, about four light-hours.
+F: At Neptune, noon is about as bright as the twilight just after sunset here. The Sun is just a very bright star.
+J: And the planets move slowly out there. The Earth takes a year to go round. Neptune takes a hundred and sixty-five. It was discovered in eighteen forty-six, and it only finished its first orbit since then in twenty eleven.
+F: That's the sort of timescale that makes you feel small. Okay, down. Mitochondria.
+J: Mitochondria are about one micrometre long. So about half the length of a bacterium.
+F: And every cell in your body, apart from red blood cells, has hundreds or thousands of them. They're the power stations. They take food molecules and oxygen, and turn them into a form of energy that the cell can use.
+J: And here's the astonishing thing. Mitochondria used to be bacteria.
+F: Say what?
+J: About two billion years ago, one cell swallowed a bacterium. And instead of digesting it, they struck up a partnership. The bacterium got a safe home, and the cell got a power supply. And they've been together ever since.
+F: What's the proof?
+J: Mitochondria still have their own small ring of DNA, separate from the DNA in the nucleus. And you inherit it from your mother, not your father.
+F: So right now, inside you, are trillions of descendants of ancient bacteria, working for you.
+J: Which is a bit of a thought.
+F: The link today is energy. The Sun's energy spreads out through the solar system, and reaches Neptune after four hours, very dim. And the mitochondrion turns the food we eat, which is stored sunlight, into usable energy in our cells.
+J: It's a relay. Fusion in the Sun, light crossing space, a plant catching it, you eating the plant, and a mitochondrion releasing it for your muscles.
+F: So there are two numbers to take away today. Four hours, to the edge of the planets. And one micrometre, to the power station in each cell.
+J: Tomorrow, the furthest thing humans have ever sent into space, and something that isn't quite alive.
+F: See you then.
+
+=== DAY 6 | Voyager 1 and a virus
+J: Morning, welcome to day six of Universe University. I'm James.
+F: And I'm Fiona. Yesterday we measured distance in light-time. Neptune is four light-hours away. And we met the mitochondrion, the power station that used to be a bacterium.
+J: And today we go further. Much further. Voyager One.
+F: Launched in nineteen seventy-seven. It's the most distant human-made object, and it's now about a light-day away.
+J: A light-day. So if we sent a message at breakfast, travelling at the speed of light, it would arrive at breakfast tomorrow. And the reply would be back the morning after.
+F: Remember, Neptune was four light-hours. Voyager is six times further than that.
+J: And it's not exactly dawdling. About seventeen kilometres a second. That's about sixty-one thousand kilometres an hour. It could cross the Atlantic in about five minutes.
+F: And yet it's taken nearly fifty years to get here. Which tells you how big the solar system is. Even our own back garden.
+J: It's now in interstellar space, outside the bubble of particles streaming from the Sun. And it carries a golden record, with greetings in lots of languages, music and sounds from Earth. A message in a bottle, floating off into the dark.
+F: It's powered by a small lump of radioactive material that slowly gives off heat, and that's running down. Engineers are switching off instruments one by one to keep the rest going.
+J: It'll probably fall silent in the next ten years or so. But it'll keep travelling. Nothing stops it. It'll drift through the galaxy for billions of years.
+F: I find that quite moving, actually. Okay, small. A virus.
+J: A typical virus is about a hundred nanometres across. A nanometre is a billionth of a metre, a thousand times smaller than a micrometre.
+F: So a virus is a tenth of a micrometre. A bacterium is about twenty times bigger. You could fit loads of viruses across the width of one bacterium.
+J: And viruses are weird, because they're not really alive. They can't eat or grow or make energy on their own. All a virus is, really, is a set of instructions wrapped in a protein coat.
+F: To do anything, it has to get inside a living cell and hijack it. The cell reads the virus's instructions and starts making copies of the virus. Sometimes thousands, until the cell is exhausted or bursts.
+J: Which is why they spread so well, and why they're hard to treat. Antibiotics attack bacteria, which are living cells. They don't work on viruses. We need other tools, like vaccines, which teach your immune system what to look out for.
+F: Today's link is delivery. Voyager carries a message into the dark. A virus carries a message into a cell. One travels thousands of millions of kilometres. The other, a tenth of a micrometre.
+J: Both are about information, and how it travels. And we'll soon look at the most famous information store in the body, DNA.
+F: In ladder terms, Voyager is about thirteen orders of magnitude above you, and a virus about seven below.
+J: Tomorrow, we leave the solar system for good and measure the distance to the nearest star. And we go inside a protein.
+F: See you then.
