@@ -4,7 +4,10 @@ on:
     branches: [main]
   schedule:
     # Daily redeploy so the podcast feed releases one new episode each morning
+    # GitHub often skips or delays scheduled runs, so redeploy several times before the 7am notification
+    - cron: '30 4 * * *'
     - cron: '30 5 * * *'
+    - cron: '30 6 * * *'
   workflow_dispatch:
     inputs:
       ref:
