@@ -1,0 +1,39 @@
+name: Gemini podcast voices
+# Re-records the episodes a few at a time within Gemini's free daily limit.
+# Delete this file once podcast/gemini/done.txt lists all 30 days.
+on:
+  push:
+    branches: [main]
+    paths: ['podcast/gemini/render.py', '.github/workflows/gemini-voices.yml']
+  schedule:
+    - cron: '23 8 * * *'   # just after the daily quota resets
+    - cron: '23 14 * * *'
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: gemini-voices
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Record pending episodes
+        id: rec
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -u podcast/gemini/render.py
+      - name: Republish the site
+        if: always() && steps.rec.outputs.saved != '' && steps.rec.outputs.saved != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml
