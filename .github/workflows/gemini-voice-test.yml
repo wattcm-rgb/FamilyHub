@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Render day 5
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
