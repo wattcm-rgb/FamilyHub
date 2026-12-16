@@ -1,0 +1,23 @@
+name: Gemini voice test
+on:
+  push:
+    branches: [gemini-voice-test]
+    paths: ['podcast/gemini/*.py', '.github/workflows/gemini-voice-test.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render day 5
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 podcast/gemini/render.py 5
+      - name: Save result to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podcast/gemini/out
+          git commit -m "Gemini voice test result" && git push
