@@ -13,7 +13,7 @@
    "title": "The Earth and a human cell",
    "summary": "Bigger than you: The Earth (12,742 km across). Smaller than you: A human cell (about 0.02 mm wide).",
    "bytes": 2469261,
-   "seconds": 412
+   "seconds": 411
   },
   {
    "day": 3,
@@ -40,8 +40,8 @@
    "day": 6,
    "title": "Voyager 1 and a virus",
    "summary": "Bigger than you: Voyager 1 (about 1 light-day away). Smaller than you: A virus (about 100 nanometres).",
-   "bytes": 2140797,
-   "seconds": 357
+   "bytes": 3109868,
+   "seconds": 389
   },
   {
    "day": 7,
@@ -62,7 +62,7 @@
    "title": "The Milky Way and a water molecule",
    "summary": "Bigger than you: The Milky Way (100,000 light-years across). Smaller than you: A water molecule (0.28 nanometres).",
    "bytes": 2115309,
-   "seconds": 353
+   "seconds": 352
   },
   {
    "day": 10,
@@ -153,7 +153,7 @@
    "title": "The oldest light and the neuron",
    "summary": "Bigger than you: The oldest light (380,000 years after the Big Bang). Smaller than you: A neuron (one of 86 billion).",
    "bytes": 2145405,
-   "seconds": 358
+   "seconds": 357
   },
   {
    "day": 23,
