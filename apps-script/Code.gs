@@ -388,3 +388,71 @@ function proxy_(u) {
   if (res.getResponseCode() === 404) return json_({ error: 'not found', status: 404 });
   return ContentService.createTextOutput(text).setMimeType(ContentService.MimeType.JSON);
 }
+
+// ---------------------------------------------------------------- Tidy-up: collapse duplicate child events
+
+/**
+ * Pure logic. items: [{ id, person, title, key }] where key is the same for events on the same
+ * day/time/place. Returns [{ keep, drop: [ids], person }] for each set that can become one group event:
+ * Alexa + Violet -> "Alexa & Violet"; Lily + Alexa + Violet (or a twins event + Lily) -> "All children".
+ */
+function planCollapse_(items) {
+  const buckets = {};
+  items.forEach(function (it) {
+    const k = it.key + '|' + it.title.toLowerCase();
+    (buckets[k] = buckets[k] || []).push(it);
+  });
+  const plans = [];
+  Object.keys(buckets).forEach(function (k) {
+    const list = buckets[k], has = {};
+    list.forEach(function (it) {
+      if (it.person === 'All children') { has.Lily = has.Alexa = has.Violet = true; }
+      else if (it.person === 'Alexa & Violet') { has.Alexa = has.Violet = true; }
+      else if (it.person) has[it.person] = true;
+    });
+    const group = has.Lily && has.Alexa && has.Violet ? 'All children' : has.Alexa && has.Violet ? 'Alexa & Violet' : null;
+    if (!group) return;
+    // Only merge events that are part of the group (leave a Chris or Family event of the same name alone).
+    const members = list.filter(function (it) { return ['Lily', 'Alexa', 'Violet', 'Alexa & Violet', 'All children'].indexOf(it.person) !== -1; });
+    const covered = group === 'All children' ? 3 : 2;
+    // Lily + twins events where Lily's alone is not a group: only collapse when the group is fully covered.
+    if (members.length < 2) return;
+    const exact = members.filter(function (it) { return it.person === group; });
+    const keep = exact.length ? exact[0] : members[0];
+    const drop = members.filter(function (it) { return it !== keep; }).map(function (it) { return it.id; });
+    if (!drop.length && keep.person === group) return;
+    plans.push({ keep: keep.id, drop: drop, person: group, title: keep.title, covered: covered });
+  });
+  return plans;
+}
+
+/** Run this first: it only logs what it WOULD merge. View > Logs (or the Execution log). */
+function previewCollapseDuplicates() { collapseDuplicates_(false); }
+
+/** Run this once you are happy with the preview: retitles one event and moves the others to the bin. */
+function applyCollapseDuplicates() { collapseDuplicates_(true); }
+
+function collapseDuplicates_(apply) {
+  const cal = CalendarApp.getCalendarsByName(CONFIG.familyCalendar)[0];
+  const from = new Date(), to = new Date(from.getTime() + 400 * 24 * 3600 * 1000);
+  from.setDate(from.getDate() - 30);
+  const events = {}, items = [];
+  cal.getEvents(from, to).forEach(function (ev) {
+    const p = splitPerson_(ev.getTitle());
+    if (!p.person) return;
+    const allDay = ev.isAllDayEvent();
+    const key = (allDay ? 'D' + ev.getAllDayStartDate().getTime() + '-' + ev.getAllDayEndDate().getTime()
+                        : 'T' + ev.getStartTime().getTime() + '-' + ev.getEndTime().getTime()) + '|' + (ev.getLocation() || '').toLowerCase();
+    events[ev.getId()] = ev;
+    items.push({ id: ev.getId(), person: p.person, title: p.title, key: key });
+  });
+  const plans = planCollapse_(items);
+  plans.forEach(function (pl) {
+    const keep = events[pl.keep];
+    Logger.log((apply ? 'MERGED: ' : 'WOULD MERGE: ') + keep.getTitle() + ' (+' + pl.drop.length + ' duplicate) -> ' + pl.person + ' - ' + pl.title + ' on ' + keep.getStartTime());
+    if (!apply) return;
+    keep.setTitle(pl.person + ' - ' + pl.title);
+    pl.drop.forEach(function (id) { events[id].deleteEvent(); });
+  });
+  Logger.log(plans.length + ' set(s) ' + (apply ? 'merged' : 'found. Nothing changed; run applyCollapseDuplicates to merge'));
+}
