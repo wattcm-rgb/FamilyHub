@@ -1,7 +1,7 @@
 import { makeSource } from '../core/scheduler.js';
 import * as cache from '../core/cache.js';
 import { getJSON, hubUrl } from '../core/api.js';
-import { eventsByDay, monthGrid, personColour, splitSuggested, shiftMonth } from '../logic/calendar.js';
+import { eventsByDay, monthGrid, personColour, splitSuggested, shiftMonth, involves } from '../logic/calendar.js';
 import { addDaysISO as shiftDay } from '../core/clock.js';
 import { PEOPLE_ORDER } from '../logic/addEvent.js';
 import { esc, tint, onTap } from '../ui/util.js';
@@ -12,7 +12,8 @@ const dayOf = (s) => s.slice(0, 10);
 const longDay = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); };
 const monthName = (iso) => { const [y, m] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' }); };
 
-const matches = (e, filter) => !filter || !filter.size || filter.has(e.person || 'Family');
+// Choosing a child also shows the group events that include them (Alexa -> "Alexa & Violet" and "All children").
+const matches = (e, filter) => !filter || !filter.size || [...filter].some((p) => involves(e.person, p));
 
 function pill(e, iso, col) {
   const c = personColour(e.person), multi = dayOf(e.end || e.start) !== dayOf(e.start);

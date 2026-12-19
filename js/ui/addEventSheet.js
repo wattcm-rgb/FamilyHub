@@ -1,4 +1,4 @@
-import { PEOPLE_ORDER, DURATIONS, nextDays, buildEvent, createPayload } from '../logic/addEvent.js';
+import { WHO_ORDER, DURATIONS, nextDays, buildEvent, createPayload } from '../logic/addEvent.js';
 import { personColour } from '../logic/calendar.js';
 import { esc, tint, onTap } from './util.js';
 import { ui } from './icons.js';
@@ -16,7 +16,7 @@ export function openAddEvent(ctx) {
   root.innerHTML = `<div class="sh-dim"></div><div class="sh-panel" role="dialog" aria-label="New event">
     <div class="sh-top"><div class="sh-h">New event</div><button class="sh-x" data-x aria-label="Close">${ui('x', 26)}</button></div>
     <div class="sh-body">
-      <div class="sh-sec"><div class="label">Who</div><div class="sh-chips" id="sh-who">${PEOPLE_ORDER.map((p) => `<button class="sh-chip" data-person="${p}"><i style="background:${personColour(p)}"></i>${p}</button>`).join('')}</div></div>
+      <div class="sh-sec"><div class="label">Who</div><div class="sh-chips" id="sh-who">${WHO_ORDER.map((p) => `<button class="sh-chip" data-person="${esc(p)}"><i style="background:${personColour(p)}"></i>${esc(p)}</button>`).join('')}</div></div>
       <div class="sh-sec"><div class="label">What</div><input id="sh-title" class="sh-in" type="text" maxlength="60" placeholder="e.g. Swimming gala" autocomplete="off"></div>
       <div class="sh-sec"><div class="label">When</div>
         <div class="sh-days" id="sh-days">${days.map((d) => `<button class="sh-day" data-date="${d.iso}">${d.label}</button>`).join('')}<label class="sh-day pick" id="sh-pick"><span id="sh-picktxt">Pick date</span><input id="sh-date" type="date" min="${t.iso}"></label></div>
@@ -39,7 +39,7 @@ export function openAddEvent(ctx) {
     $('#sh-times').style.display = form.allDay ? 'none' : 'flex';
     root.querySelectorAll('[data-dur]').forEach((b) => { const on = b.dataset.dur === 'custom' ? form.custom : (!form.custom && +b.dataset.dur === form.dur); b.classList.toggle('on', on); b.style.background = on ? tint(c, 0.25) : ''; b.style.borderColor = on ? c : ''; });
     $('#sh-end').style.display = form.custom ? 'block' : 'none';
-    $('#sh-save').style.background = c; $('#sh-save').style.color = form.person === 'Family' || form.person === 'Violet' || form.person === 'Heather' ? '#08080A' : '#fff';
+    $('#sh-save').style.background = c; $('#sh-save').style.color = ['Family', 'Violet', 'Heather', 'Alexa & Violet', 'All children'].includes(form.person) ? '#08080A' : '#fff';
   };
   const close = () => { root.classList.remove('open'); root.innerHTML = ''; ctx.sheetOpen = false; };
   let saving = false;
@@ -52,7 +52,7 @@ export function openAddEvent(ctx) {
       if (!ctx.cfg.api || !ctx.cfg.key) throw new Error('Hub not connected');
       const res = await fetch(ctx.cfg.api, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(createPayload(ctx.cfg.key, r.event)) });
       const j = await res.json(); if (j.error) throw new Error(j.error);
-      close(); ctx.toast?.(j.duplicate ? 'Already on the calendar' : 'Added to the calendar'); ctx.refreshCalendar?.();
+      close(); ctx.toast?.(j.person && j.person !== r.event.person ? `Saved as ${j.person} (hub script needs updating)` : j.duplicate ? 'Already on the calendar' : 'Added to the calendar'); ctx.refreshCalendar?.();
     } catch (e) { err.textContent = `Couldn’t save: ${esc(e.message || 'network problem')}`; btn.textContent = 'Retry'; btn.disabled = false; }
     saving = false;
   }

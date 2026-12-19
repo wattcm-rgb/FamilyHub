@@ -1,7 +1,14 @@
 import { addDaysISO } from '../core/clock.js';
 
-export const PEOPLE = { Chris: '#0A84FF', Heather: '#40C8E0', Lily: '#BF5AF2', Alexa: '#FF375F', Violet: '#FF9F0A', Family: '#FFD60A' };
+export const PEOPLE = { Chris: '#0A84FF', Heather: '#40C8E0', Lily: '#BF5AF2', Alexa: '#FF375F', Violet: '#FF9F0A', 'Alexa & Violet': '#FF6B35', 'All children': '#30D158', Family: '#FFD60A' };
 export const personColour = (p) => PEOPLE[p] || PEOPLE.Family;
+
+/** Group categories: one event for several children, so it need not be entered once each. */
+export const GROUPS = { 'Alexa & Violet': ['Alexa', 'Violet'], 'All children': ['Lily', 'Alexa', 'Violet'] };
+const INITIALS = { 'Alexa & Violet': 'A&V', 'All children': 'All' };
+export const initials = (p) => INITIALS[p] || (p || 'F')[0];
+/** Does an event for `person` involve `who`? ("All children" involves Lily, Alexa and Violet.) */
+export const involves = (person, who) => (person || 'Family') === who || (GROUPS[person] || []).includes(who);
 
 const dayOf = (s) => s.slice(0, 10);
 const timeOf = (s) => (s.length > 10 ? s.slice(11, 16) : null);

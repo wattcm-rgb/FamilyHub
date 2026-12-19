@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { eventsByDay, monthGrid, monthTitle, splitSuggested, personColour } from '../js/logic/calendar.js';
+import { eventsByDay, monthGrid, monthTitle, splitSuggested, personColour, involves, initials } from '../js/logic/calendar.js';
 import { renderCalendar } from '../js/pages/calendar.js';
 test('month grid is Monday-first, whole weeks', () => {
   const g = monthGrid('2026-12-05'); // 1 Dec 2026 is a Tuesday
@@ -32,4 +32,21 @@ test('renderCalendar shows the viewed month with arrows, Today and search', () =
   assert.match(h, /February/); assert.match(h, /data-nav="-1"/); assert.match(h, /data-today/); assert.match(h, /class="sin"/);
   const now = renderCalendar({ events: [] }, { filter: new Set(), sel: null }, '2026-12-08');
   assert.doesNotMatch(now, /data-today/);
+});
+
+test('group categories include the children they cover', () => {
+  assert.ok(involves('Alexa & Violet', 'Alexa') && involves('Alexa & Violet', 'Violet'));
+  assert.ok(!involves('Alexa & Violet', 'Lily'));
+  assert.ok(['Lily', 'Alexa', 'Violet'].every((c) => involves('All children', c)));
+  assert.ok(!involves('All children', 'Chris') && involves(null, 'Family') && !involves('Lily', 'Alexa'));
+  assert.equal(initials('Alexa & Violet'), 'A&V'); assert.equal(initials('All children'), 'All'); assert.equal(initials('Lily'), 'L'); assert.equal(initials(null), 'F');
+  assert.notEqual(personColour('All children'), personColour('Family'));
+});
+import { renderMonth } from '../js/pages/calendar.js';
+test('filtering by a child also shows their group events', () => {
+  const ev = [{ id: '1', cal: 'family', title: 'Pantomime', person: 'All children', allDay: true, start: '2026-12-21', end: '2026-12-21' }, { id: '2', cal: 'family', title: 'Swim', person: 'Alexa & Violet', allDay: true, start: '2026-12-22', end: '2026-12-22' }, { id: '3', cal: 'family', title: 'Dentist', person: 'Lily', allDay: true, start: '2026-12-23', end: '2026-12-23' }];
+  const html = (f) => renderMonth(ev, '2026-12-19', { filter: new Set(f) });
+  assert.match(html(['Alexa']), /Pantomime/); assert.match(html(['Alexa']), /Swim/); assert.doesNotMatch(html(['Alexa']), /Dentist/);
+  assert.match(html(['Lily']), /Pantomime/); assert.doesNotMatch(html(['Lily']), /Swim/);
+  assert.match(html([]), /Dentist/);
 });

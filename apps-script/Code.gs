@@ -32,6 +32,7 @@ const CONFIG = {
     error: 'CalendarError',
   },
   people: ['Chris', 'Heather', 'Lily', 'Alexa', 'Violet'], // used to prefix titles, e.g. "Lily - Dentist"
+  groups: ['Alexa & Violet', 'All children'], // one event for several children, e.g. "All children - Non-uniform day"
   maxThreadsPerRun: 10,
   maxBodyChars: 15000,
   defaultEventMinutes: 60,
@@ -106,9 +107,10 @@ function extractEvents_(message, isSchool) {
   const system = [
     'You extract calendar events from emails for a family in Scotland (timezone ' + CONFIG.timezone + ').',
     'Family members: ' + CONFIG.people.join(', ') + '. Lily is at Lenzie Academy; Alexa and Violet (twins) are at Lenzie Meadow primary.',
+    'For something that applies to several children, use one of these group names as the person: "Alexa & Violet" (both twins, e.g. a Lenzie Meadow P6 event) or "All children" (Lily, Alexa and Violet).',
     'Return ONLY a JSON array, no prose. Each item:',
     '{"title": string, "date": "YYYY-MM-DD", "start": "HH:MM" or null, "end": "HH:MM" or null,',
-    ' "allDay": boolean, "person": one of the family names or null, "location": string or null, "notes": string or null}',
+    ' "allDay": boolean, "person": one of the family names, a group name, or null, "location": string or null, "notes": string or null}',
     'Rules:',
     '- Be relaxed about formats: dates and times can be written any informal way ("Mon 7 Dec", "7/12", "Monday 7 December 2026", "9am-3pm", "09:00-15:00"). A list with one event per line is common: return one item per line.',
     '- Person may appear before or after the title ("Alexa - P6 party" or "P6 party (Alexa)"). Put it in the person field, not the title.',
@@ -332,7 +334,7 @@ function createFromHub_(ev) {
   if (!ev || typeof ev !== 'object') throw new Error('missing event');
   const title = String(ev.title || '').trim().slice(0, 60);
   if (!title) throw new Error('title required');
-  const person = CONFIG.people.concat(['Family']).indexOf(ev.person) !== -1 ? ev.person : 'Family';
+  const person = CONFIG.people.concat(CONFIG.groups, ['Family']).indexOf(ev.person) !== -1 ? ev.person : 'Family';
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ev.date || ''))) throw new Error('bad date');
   const allDay = !!ev.allDay || !ev.start;
   if (!allDay && !/^\d{2}:\d{2}$/.test(ev.start)) throw new Error('bad start time');
@@ -343,12 +345,12 @@ function createFromHub_(ev) {
     start: allDay ? null : ev.start, end: allDay ? null : (ev.end || null),
     location: String(ev.location || '').slice(0, 120),
   }, null);
-  return r ? { ok: true, id: r.id } : { ok: true, id: null, duplicate: true };
+  return r ? { ok: true, id: r.id, person: person } : { ok: true, id: null, duplicate: true, person: person };
 }
 
 function splitPerson_(title) {
-  const names = CONFIG.people.concat(['Family']);
-  const m = /^([A-Za-z]+) - (.+)$/.exec(title);
+  const names = CONFIG.people.concat(CONFIG.groups, ['Family']);
+  const m = /^(.+?) - (.+)$/.exec(title);
   if (m && names.indexOf(m[1]) !== -1) return { person: m[1], title: m[2] };
   return { person: null, title: title };
 }

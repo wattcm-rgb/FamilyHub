@@ -26,3 +26,8 @@ test('payload', () => {
   const p = createPayload('k', buildEvent(base).event);
   assert.equal(p.action, 'create'); assert.equal(p.key, 'k'); assert.equal(p.event.title, 'Swimming gala');
 });
+
+test('group categories are accepted', () => {
+  assert.equal(buildEvent({ ...base, person: 'Alexa & Violet' }).event.person, 'Alexa & Violet');
+  assert.equal(buildEvent({ ...base, person: 'All children' }).event.person, 'All children');
+});

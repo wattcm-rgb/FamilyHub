@@ -1,6 +1,6 @@
 import * as cache from '../core/cache.js';
 import { addDaysISO, hhmm } from '../core/clock.js';
-import { eventsByDay, personColour } from '../logic/calendar.js';
+import { eventsByDay, personColour, initials } from '../logic/calendar.js';
 import { nextCollection, whenLabel, daysAway, dayName, joinNames, nightBefore } from '../logic/binsSchedule.js';
 import { sleepsUntil, inSeason } from '../logic/christmas.js';
 import { nextBirthday, joinNames as joinBn } from '../logic/birthdays.js';
@@ -46,7 +46,7 @@ function agendaBlock(t, nowMin, calendar) {
     const day = e.first === t.iso ? 'Today' : e.first === addDaysISO(t.iso, 1) ? 'Tomorrow' : dow(e.first);
     const span = e.last !== e.first ? `${dowShort(e.first)} – ${dowShort(e.last)}` : day;
     const when = e.allDay ? span : `${day} · ${e.time}${e.end && e.end.slice(0, 10) === e.first ? ' – ' + e.end.slice(11, 16) : ''}`;
-    return `<div class="ag-row${isNext ? ' next' : ''}" style="${isNext ? `background:${tint(c, 0.12)}` : ''}"><div class="av" style="background:${tint(c, 0.22)};color:${c}">${esc((e.person || 'F')[0])}</div><div class="ag-t"><b>${esc(e.title)}</b><span>${when}${e.location ? ' · ' + esc(e.location) : ''}</span></div>${isNext ? `<div class="ag-in" style="color:${c}">${inLabel(mins(e.time) - nowMin)}</div>` : ''}</div>`;
+    return `<div class="ag-row${isNext ? ' next' : ''}" style="${isNext ? `background:${tint(c, 0.12)}` : ''}"><div class="av" style="background:${tint(c, 0.22)};color:${c}">${esc(initials(e.person))}</div><div class="ag-t"><b>${esc(e.title)}</b><span>${when}${e.location ? ' · ' + esc(e.location) : ''}</span></div>${isNext ? `<div class="ag-in" style="color:${c}">${inLabel(mins(e.time) - nowMin)}</div>` : ''}</div>`;
   }).join('') || '<div class="h-none">Nothing planned this week</div>';
   const more = items.length > MAX ? `<div class="ag-more">+${items.length - MAX} more this week</div>` : '';
   const sub = `${items.length} event${items.length === 1 ? '' : 's'}${review ? ` · ${review} to review` : ''}`;

@@ -1,6 +1,7 @@
 // Add-event form: day strip, time maths, validation and the POST payload.
 import { addDaysISO } from '../core/clock.js';
-export const PEOPLE_ORDER = ['Chris', 'Heather', 'Lily', 'Alexa', 'Violet', 'Family'];
+export const PEOPLE_ORDER = ['Chris', 'Heather', 'Lily', 'Alexa', 'Violet', 'Family']; // calendar filter chips
+export const WHO_ORDER = ['Chris', 'Heather', 'Lily', 'Alexa', 'Violet', 'Alexa & Violet', 'All children', 'Family']; // New event choices
 export const DURATIONS = [{ min: 30, label: '30 min' }, { min: 60, label: '1 h' }, { min: 120, label: '2 h' }];
 
 /** Next `n` days as [{ iso, label }]: "Today", "Tomorrow", then "Mon 8". */
@@ -24,7 +25,7 @@ export function buildEvent(form) {
   const title = String(form.title || '').trim();
   if (!title) return { error: 'Add a title' };
   if (title.length > 60) return { error: 'Title is too long (60 characters max)' };
-  const person = PEOPLE_ORDER.includes(form.person) ? form.person : 'Family';
+  const person = WHO_ORDER.includes(form.person) ? form.person : 'Family';
   if (!/^\d{4}-\d{2}-\d{2}$/.test(form.date || '')) return { error: 'Pick a date' };
   const location = String(form.location || '').trim().slice(0, 120);
   if (form.allDay) return { event: { person, title, date: form.date, start: null, end: null, allDay: true, location } };
